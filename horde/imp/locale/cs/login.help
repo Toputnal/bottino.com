@@ -1,0 +1,34 @@
+<?php
+/*
+login.help
+
+This is the help for the login screen.
+
+*/
+$help->add(
+	LOGIN_HELP_USERNAME,
+	'Jméno',
+	'Toto je u¾ivatelské jméno (napø. jméno úètu), které Vás identifikuje v systému (napø. jorcutt)'
+);
+$help->add(
+	LOGIN_HELP_PASSWORD,
+	'Heslo',
+	'Toto je "tajné" slovo, které zabezpeèuje Vá¹ úèet. Nesdìlujte ho nikomu. Bez znalosti hesla nelze pøistoupit k po¹tì.'
+);
+$help->add(
+	LOGIN_HELP_SERVER,
+	'Server',
+	'Toto je vzdálený IMAP server, na kterém máte po¹tu. Port (pokud je tøeba) je internetový portem, na kterém imapd poslouchá (napø. 143)'
+);
+$help->add(
+	LOGIN_HELP_FOLDERS,
+	'Schránky',
+	'"Schránky" je místo, ve kterém máte ulo¾enu po¹tu, relativnì k domovskému adresáøi. Pokud jsou Va¹e po¹tovní schránky ulo¾eny v $HOME/Mail/, tak v¹e, co potøebujete zadat je Mail/. (v unixu zále¾í na velikosti písmen)'
+);
+$help->add(
+        LOGIN_HELP_LANGUAGE,
+        'Jazyk',
+        'Jazyk, pou¾itý bìhem spojení je urèen polo¾kou "Jazyk"',
+);
+
+?>

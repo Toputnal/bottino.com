@@ -1,0 +1,36 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->alert_no_compose = 'Du kan kun nytte "Sett inn" funksjonen når du er i vindauget "Ny melding"';
+
+$lang->no_ldap_server = 'Ingen LDAP tenar er spesifisert.';
+$lang->no_ldap_connection = 'Fekk ikkje kontakt med LDAP tenaren.';
+$lang->no_ldap_bind = 'Kunne ikkje kople til LDAP tenaren.';
+
+$lang->too_many_results = 'Beklager - for mange resultat. Prøv å korte inn søket ditt.';
+
+$lang->ldap_add = ' Legg til ';
+$lang->ldap_clear = ' Nullstill ';
+$lang->ldap_insert = ' Overfør adressa til Til-feltet: ';
+$lang->ldap_insertcc = ' Overfør adressa til Kopi-feltet: ';
+$lang->ldap_insertbcc = ' Overfør til Bcc: ';
+$lang->ldap_insertaddr = ' Overfør til adresseboka ';
+
+$lang->ldap_no_results = 'Søket fann ingenting som som stemte med søkekriteria.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'Epost adresse';
+$lang->sn = 'Etternamn';
+$lang->givenname = 'Fornamn';
+$lang->ou = 'Organisaseining';
+$lang->cn = 'Namn';
+$lang->begins = 'byrjar med';
+$lang->contains = 'inneheld';
+$lang->ends = 'sluttar med';
+$lang->is_strict = 'er (presis)';
+$lang->is = 'er';
+$lang->sounds = 'høres ut som';
+
+?>

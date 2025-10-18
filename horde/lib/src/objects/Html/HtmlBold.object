@@ -1,0 +1,18 @@
+class HtmlBold {
+
+   Function generate_bold() {
+   echo( '<b>' );
+   }
+
+   Function start() {
+      $this->generate_bold();
+   }
+
+   Function stop() {
+      $this->end();
+   }
+
+   Function end() {
+      echo( '</b>' );
+   }
+}

@@ -1,0 +1,3 @@
+function create_session_object () {
+   return ($tmp = new ImpCookies());
+}

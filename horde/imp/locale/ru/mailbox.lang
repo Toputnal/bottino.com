@@ -1,0 +1,81 @@
+<?php
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "$current_mbox: Ошибка: Message $action_text Failed";
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Messages';
+      else $messages = 'Message';
+      
+      $action_text = $lang->$action;
+      return "$current_mbox: $action_text $num $messages";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Messages';
+      else $messages = 'Message';
+      
+      $action_text = $lang->$action;
+      return "$current_mbox: $action_text $num $messages из $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      return "[Страница <input type=\"text\" name=\"page\" value=\"$page\" size=\"1\"> из всего $page_count страниц]";
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+      return "$begin - $end из всего $nummsgs сообщений";
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang;
+require('./locale/ru/openwin.lang');
+
+$lang->imp->selected_messages = 'это сообщение в:';
+
+$lang->delete_link = '[Удалить]';
+$lang->undelete_link = '[Восстановить]';
+$lang->move_link = '[Переместить]';
+$lang->copy_link = '[Копировать]';
+$lang->selected_mail = 'выбранные сообщения';
+
+$lang->date_label = 'Дата';
+$lang->from_label = 'Отправитель';
+$lang->subject_label = 'Тема';
+$lang->size_label = 'Размер';
+$lang->to_label = 'Получатель';
+
+$lang->select_all = 'выбрать все';
+$lang->select_none = 'выбрать ничего';
+$lang->empty_trash = 'очистить корзину';
+
+$lang->no_subject = '[без темы]';
+$lang->undisclosed_recipients = 'скрытые получатели';
+$lang->mailbox = '';
+
+$lang->deletion = 'Удаление';
+$lang->deleted = 'Удалено';
+$lang->undeletion = 'Восстановление';
+$lang->undeleted = 'Восстановлено';
+$lang->move = 'Перемещение';
+$lang->moved = 'Перемещено';
+$lang->copy = 'Копирование';
+$lang->copied = 'Копировано';
+$lang->expunge = 'Стереть';
+$lang->expunged = '';
+
+$lang->reverse_sort = 'обратить порядок сортировки по выделенному столбцу';
+
+?>

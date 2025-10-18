@@ -1,0 +1,23 @@
+<?php
+
+/*
+ 
+ File: spelling.lang
+ $Author: rkrusty $
+ $Revision: 1.3.2.1 $
+ $Date: 1999/05/12 01:02:35 $
+ 
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+ 
+ */
+
+$lang = new HordeLocaleLang();
+
+
+$lang->spelling_title = ' Doporuèené opravy ';
+
+$lang->select_lang_for_ispell = 'Jazyk';
+
+$lang->no_errors = 'Neboli nájdené &#382;iadne chyby.';
+?>

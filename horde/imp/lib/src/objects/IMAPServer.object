@@ -1,0 +1,17 @@
+class IMAPServer {
+   
+   var $name;
+   var $server;
+   var $port;
+   var $folders;
+   var $preferred;
+   
+   function IMAPServer ($name, $server, $port = 143, $folders = '', $preferred = '') {
+      $this->name = $name;
+      $this->server = $server;
+      $this->port = $port;
+      $this->folders = $folders;
+      $this->preferred = $preferred;
+   }
+   
+}

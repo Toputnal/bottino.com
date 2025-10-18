@@ -1,0 +1,33 @@
+<?php
+/*
+folders.help
+
+This is the help for the folders screen.
+
+*/
+$help->add(
+	FOLDERS_HELP_SUBSCRIBE,
+	'Pøihlásit',
+	'Touto volbou pøihlásíte IMAP schránku na vzdáleném po¹tovním serveru. Toto je u¾iteèné k organizování zpráv podle významu a uklání do oddìlených schránek. Pro automatické tøídìní potøebujete nástroj na serveru, napø. procmail èi maildrop. Bli¾¹í informace vám jistì poskytne správce serveru'
+);
+$help->add(
+	FOLDERS_HELP_UNSUBSCRIBE,
+	'Odhlá¹ení',
+	'Touto volbou odhlásíte IMAP schránku na vzdáleném po¹tovním serveru'
+);
+$help->add(
+	FOLDERS_HELP_CREATE,
+	'Vytvoøit',
+	'Touto volbou vytvoøíte IMAP schránku na vzdáleném po¹tovním serveru'
+);
+$help->add(
+	FOLDERS_HELP_RENAME,
+	'Pøejmenování',
+	'Touto volbou pøejmenujete existující IMAP schránku na vzdáleném po¹tovním serveru'
+);
+$help->add(
+	FOLDERS_HELP_DELETE,
+	'Smazat',
+	'Touto volbou sma¾ete existující IMAP schránku na vzdáleném po¹tovním serveru'
+);
+?>

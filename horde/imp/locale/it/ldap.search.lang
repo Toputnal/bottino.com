@@ -1,0 +1,36 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->alert_no_compose = 'Attenzione, puoi utilizzare il comando "Inserisci" solo quando stai componendo un nuovo messaggio.';
+
+$lang->no_ldap_server = 'Nessun server LDAP specificato.';
+$lang->no_ldap_connection = 'Impossibile stabilire la connessione al server LDAP.';
+$lang->no_ldap_bind = 'Impossibile collegarsi al server LDAP.';
+
+$lang->too_many_results = 'Spiacente, la ricerca ha prodotto troppi risultati.';
+
+$lang->ldap_add = ' Aggiungi ';
+$lang->ldap_clear = ' Annulla ';
+$lang->ldap_insert = ' Inserisci come A: ';
+$lang->ldap_insertcc = ' Inserisci come Cc: ';
+$lang->ldap_insertbcc = ' Inserisci come Bcc: ';
+$lang->ldap_insertaddr = ' Inserisci nella Rubrica ';
+
+$lang->ldap_no_results = 'Nessun valore trovato.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'Indirizzo email';
+$lang->sn = 'Cognome';
+$lang->givenname = 'Nome';
+$lang->ou = 'Azienda';
+$lang->cn = 'Nome';
+$lang->begins = 'inizia con';
+$lang->contains = 'contiene';
+$lang->ends = 'finisce con';
+$lang->is_strict = 'uguale a (identico)';
+$lang->is = 'uguale a';
+$lang->sounds = 'simile a';
+
+?>

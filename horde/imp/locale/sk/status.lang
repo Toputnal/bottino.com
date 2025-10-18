@@ -1,0 +1,31 @@
+<?php
+
+/*
+ 
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+ 
+ */
+
+
+class StatusLocaleLang extends HordeLocaleLang {
+   
+   function StatusLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function mailbox_status ($message, $unread, $recent) {
+      return "$message&nbsp;&nbsp;|&nbsp;&nbsp;$unread nepreèítaných, $recent nových správ";
+   }
+   
+}
+
+
+$lang = new StatusLocaleLang();
+
+
+$lang->status_title = 'Stavová li&#353;ta';
+$lang->newmail_msg = 'Máte novú správu!';
+$lang->login_msg = 'Víta Vás po&#353;tový klient IMP. Prihláste sa prosím.';
+
+?>

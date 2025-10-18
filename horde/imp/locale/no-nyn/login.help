@@ -1,0 +1,39 @@
+<?php
+/*
+login.help
+
+This is the help for the login screen.
+
+*/
+$help->add(
+	LOGIN_HELP_USERNAME,
+	'Brukarnamn',
+	'Dette er brukarnamnet ditt, dette identifiserar deg unikt på denne epost tenaren. Eit brukarnamn er gjerne på 3 til 8 teikn.'
+
+);
+$help->add(
+	LOGIN_HELP_PASSWORD,
+	'Passord',
+	'Passordet ditt er "nøkkelen" for å låse seg inn på ditt e-post område. Eit passord skal vere vanskeleg for andre å anten gjette eller få tak i på andre måtar.'
+
+);
+$help->add(
+	LOGIN_HELP_SERVER,
+	'Tenar',
+	'Dette vel kva tenar e-posten din ligg på. Dersom du ikkje veit kva du skal velje her, ta kontakt med din systemadminstrator. Eit tenarnamn er på forma tenar.domene.land'
+	
+);
+$help->add(
+	LOGIN_HELP_FOLDERS,
+	'Mapper',
+	'Dette fortel kva e-posten lagrast på e-post tenaren. Ofte er dette "mail/" på ein del innstallasjonar.'
+);
+
+$help->add(
+        LOGIN_HELP_LANGUAGE,
+        'Språk',
+	'Du kan velje språk på brukargrensesnittet i e-post lesaren. Dersom eit uttrykk kan synast merkeleg på nynorsk, prøv å skifte språk til engelsk.'
+
+);
+
+?>

@@ -1,0 +1,38 @@
+<?php
+
+$lang = new HordeLocaleLang;
+
+$lang->alert_no_compose = 'Veuillez noter que la fonction "Insérer" n\'est utilisable que depuis la fenêtre de Rédaction.';
+
+$lang->no_ldap_server = 'Aucun serveur LDAP n\'a été sélectionné.';
+$lang->no_ldap_connection = 'Connection au serveur LDAP impossible.';
+$lang->no_ldap_bind = 'Communication avec le serveur LDAP impossible.';
+
+$lang->too_many_results = 'Désolé, trop de résultats. Veuillez affiner votre requête.';
+
+$lang->ldap_add = ' Ajouter ';
+$lang->ldap_clear = ' Initialiser ';
+$lang->ldap_insert = ' Insérer ';
+$lang->ldap_insertcc = ' Ajouter en copie ';
+$lang->ldap_insertbcc = ' Ajouter en copie discrète ';
+$lang->ldap_insertaddr = ' Insert into Contacts ';
+
+$lang->ldap_no_results = 'Aucun résultat à votre requête.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'Adresse électronique';
+$lang->sn = 'Nom de Famille';
+$lang->givenname = 'Prénom';
+$lang->ou = 'Unité Organisationnelle';
+$lang->cn = 'Nom';
+$lang->begins = 'commence par';
+$lang->contains = 'contient';
+$lang->ends = 'se termine par';
+$lang->is_strict = 'est (strict)';
+$lang->is = 'est';
+$lang->sounds = 'ressemble à';
+
+
+
+?>

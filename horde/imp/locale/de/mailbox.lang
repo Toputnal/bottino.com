@@ -1,0 +1,113 @@
+<?php
+
+/*
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+*/
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function MailboxLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: Fehler: Nachricht $action_text fehlgeschlagen";   # sounds funny
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Nachrichten';
+      else $messages = 'Nachricht';
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: $action_text $num $messages";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Nachrichten';
+      else $messages = 'Nachricht';
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: $action_text $num $messages nach $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      global $this_client;
+      if ( $this_client == '' ) { $this_client = new WebClient; }
+
+      if ( $this_client->lynx ) {
+      return "Seite $page von $page_count";
+      } else {
+      return "[Seite <input type=\"text\" name=\"page\" value=\"$page\" size=\"1\"> von $page_count]";
+      }
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+       if($nummsgs == 0) {
+	   return "0 Nachrichten";
+       }	elseif($nummsgs == 1) {
+	   return "1 Nachricht";
+       } else {
+           return "$begin - $end von $nummsgs Nachrichten";
+       }
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang();
+require('./locale/de/openwin.lang');
+
+$lang->delete_link = '[L&ouml;schen]';
+$lang->undelete_link = '[Wiederherstellen]';
+$lang->move_link = '[Verschieben]';
+$lang->copy_link = '[Kopieren]';
+$lang->selected_mail = 'selektierte Nachrichten';
+
+$lang->sort_by_label =  'Sortieren nach';
+$lang->date_label = 'Datum';
+$lang->from_label = 'Von';
+$lang->subject_label = 'Betreff';
+$lang->size_label = 'Gr&ouml;&szlig;e';
+$lang->to_label = 'An';
+
+$lang->select_all = 'Alle selektieren';
+$lang->select_none = 'Alle deselektieren';  
+$lang->empty_trash = 'Papierkorb leeren';
+
+$lang->no_subject = '[kein Betreff]';
+$lang->undisclosed_recipients = 'Empf&auml;ngerliste unterdr&uuml;ckt';
+$lang->mailbox = 'Mailbox';
+
+$lang->message = 'Nachricht';
+$lang->messages = 'Nachrichten';
+
+$lang->deletion = 'L&ouml;schen';
+$lang->deleted = 'Gel&ouml;scht';
+$lang->undeletion = 'Wiederherstellen'; 
+$lang->undeleted = 'Wiederhergestellt';
+$lang->move = 'Verschieben';
+$lang->moved = 'Verschoben';
+$lang->copy = 'Kopieren';
+$lang->copied = 'Kopiert';
+$lang->expunge = 'Entfernen';
+$lang->expunged = 'Entfernt';
+
+$lang->reverse_sort = 'Umgekehrte Sortierreihenfolge (neueste oder gr&ouml;sste nach &auml;lteste oder kleinste).';
+
+?>

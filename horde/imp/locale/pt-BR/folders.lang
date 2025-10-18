@@ -1,0 +1,42 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->delete_folder_error = '<tr><th colspan=5>Ocorreu um erro; a pasta não foi excluída.</th></tr>';
+$lang->unsub_folder_error = '<tr><th colspan=5>Ocorreu um erro; a pasta continua ativa</th></tr>';
+$lang->create_folder_error = '<tr><th colspan=5>Ocorreu um erro; a pasta nova não foi criada</th></tr>';
+$lang->subscribe_folder_error = '<tr><th colspan=5>Ocorreu um erro; a pasta não foi ativada</th></tr>';
+$lang->rename_folder_error = '<tr><th colspan=5>Ocorreu um erro; a pasta não foi renomeada</th></tr>';
+$lang->none_selected = '<b>Erro</b>: nenhuma pasta foi selecionada';
+
+$lang->folders_title = 'Pastas de Mensagens';
+$lang->confirm_delete = 'Apagando um pasta apagará também todas as mensagens nela contidas.\nVocê tem certeza de que deseja fazer isto?';
+
+$lang->subscribe_label = 'Selecionar uma pasta';
+$lang->rename_label = 'Renomear uma pasta';
+$lang->delete_label = 'Excluir uma pasta';
+$lang->create_label = 'Criar uma pasta nova';
+$lang->unsub_label = 'Cancelar seleção de uma pasta';
+
+$lang->available = 'Pastas disponiveis:';
+$lang->selected = 'Pastas selecionadas:';
+$lang->add_caption = "Adicionar pasta";
+$lang->remove_caption = "Remover pasta";
+
+$lang->unsub = 'Cancelar Seleção';
+$lang->subscribe = 'Selecionar';
+$lang->rename = 'Renomear';
+$lang->renameTo = 'Para';
+$lang->delete = 'Excluir';
+$lang->create = 'Criar';
+
+$lang->unsub_button = ' Cancelar seleção desta pasta ';
+$lang->subscribe_button = ' Selecionar esta pasta ';
+$lang->rename_button = ' Renomear esta pasta ';
+$lang->delete_button = ' Excluir esta pasta ';
+$lang->create_button = ' Criar esta pasta ';
+
+// must start with at least five (5) hyphens (-)
+$lang->select_spacer = '------------------------------';
+
+?>

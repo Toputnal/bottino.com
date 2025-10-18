@@ -1,0 +1,64 @@
+<?php
+
+class MessageLocaleLang extends HordeLocaleLang {
+   function MessageLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function message_status ($current_mbox, $msg_index, $num) {
+      return "$current_mbox: $msg_index of $num";
+   }
+   
+   function back_to ($current_mbox) {
+      return "retour vers $current_mbox";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      $s = $plural ? 's' : '';
+      return "Dossier: $current_mbox: $num message$s $action_text sur $targetMbox";
+   }
+}
+
+
+$lang = new MessageLocaleLang;
+$lang->imp->selected_messages = 'ce message vers:';
+require("./locale/fr/openwin.lang");
+
+$lang->move_link = 'Déplacer';
+$lang->copy_link = 'Copier';
+$lang->moved = 'déplacé';
+$lang->copied = 'copié';
+
+$lang->attachment = 'pièce jointe';
+$lang->source = '(source)';
+$lang->no_subject = '[pas d\'objet]';
+
+$lang->date = 'Date';
+$lang->to = 'A';
+$lang->from = 'De';
+$lang->cc = 'Cc';
+$lang->bcc = 'Bcc';
+$lang->replyto = 'Répondre à';
+$lang->subject = 'Objet';
+$lang->parts = 'pièces jointes';
+
+$lang->prev = '[prec]';
+$lang->next = '[suiv]';
+$lang->delete = 'supprimer';
+$lang->reply = 'répondre';
+$lang->replyall = 'répondre à tous';
+$lang->forward = 'faire suivre';
+$lang->bounce = 'rediriger';
+$lang->saveas = 'enregistrer sous';
+$lang->compose = 'Compose Message';
+$lang->add_to_contacts = 'enregistrer l\'adresse';
+
+$lang->delete_error = '<tr><th colspan=2>Suite à une erreur, votre message n\'a pas été effacé.</td></tr>';
+
+$lang->copy_error = '<B>La copie a échouée.</B>';
+$lang->move_error = '<B>Le déplacement a échoué.</B>';
+
+?>

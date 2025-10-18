@@ -1,0 +1,57 @@
+# include( "./lib/debug/mime_debug.php3" );  /* Include mime debugging code, use with decompose() */
+
+$mime_types = array (
+		     1 => "text", "text" => 1,
+		     2 => "mail", "mail" => 2,
+		     3 => "application", "application" => 3,
+		     4 => "audio", "audio" => 4,
+		     5 => "image", "image" => 5
+		     );
+
+$mime_encoding = array (
+			0 => "7bit", "7bit" => 0,
+			1 => "8bit", "8bit" => 1,
+			2 => "binary", "binary" => 2,
+			3 => "base64", "base64" => 3,
+			4 => "quoted-printable", "quoted-printable" => 4,
+			5 => "unknown", "unknown" => 5
+			);
+
+$mime_actions = array (
+		       "application/x-gzip" => array("action" => "default",
+						     "view" => false,
+						     "download" => true,
+						     "icon" => "mime_compressed.gif" ),
+		       "application/x-imp-signature" => array("action" => "function",
+							      "function" => "mime_action_ximpsignature",
+							      "view" => false,
+							      "view_function" => "mime_view_ximpsignature",
+							      "download" => false,
+							      "icon" => "mime_imp_signature.gif" ),
+		       "application/" => array("action" => "default",
+					       "view" => false,
+					       "download" => true,
+					       "icon" => "mime_text.gif" ),
+		       "image/" => array("action" => "default",
+					 "view" => true,
+					 "download" => true,
+					 "icon" => "mime_image.gif" ),
+		       "mail/" => array("action" => "default",
+					"view" => true,
+					"download" => true,
+					"icon" => "mime_mail.gif" ),
+		       "text/html" => array("action" => "default",
+					    "view" => true,
+					    "download" => true,
+					    "icon" => "mime_html.gif" ),
+		       "text/plain" => array("action" => "default",
+					     "view" => true,
+					     "download" => true,
+					     "icon" => "mime_text.gif" ),
+		       "/" => array("action" => "default",
+				    "view" => true,
+				    "download" => true,
+				    "icon" => "mime_text.gif" )
+		       );
+
+

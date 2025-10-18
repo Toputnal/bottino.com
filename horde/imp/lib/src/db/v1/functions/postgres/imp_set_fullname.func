@@ -1,0 +1,17 @@
+function imp_set_fullname ($fullname, $user, $server) {
+   global $default;
+   
+   /* post: sets the fullname to $fullname for the database key $user@$server
+    returns true on success and false on failure
+    */
+   if (imp_check_prefs($user,$server)) {
+      $sql = "update $default->db_pref_table set fullname='$fullname' where username='$user@$server'";
+   } else {
+      $sql = "insert into $default->db_pref_table (username,fullname) values ('$user@$server', '$fullname')";
+   }
+   
+   if (!($db = imp_open_pg_db())) { return false; }
+   if (!($result = pg_Exec($db,$sql))) { return false; }
+   pg_Exec($db, "COMMIT");   
+   return true;
+}

@@ -1,0 +1,43 @@
+<?php
+
+/*
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+
+*/
+
+$lang = new HordeLocaleLang();
+
+$lang->alert_no_compose = 'Funkciu "Prida&#357;" mo&#382;no pou&#382;i&#357; len pri písaní novej správy po vo&#318;be "Napísanie".';
+
+$lang->no_ldap_server = 'Nebol zadaný &#382;iadny LDAP server.';
+$lang->no_ldap_connection = 'Nepodarilo sa spojenie s LDAP serverom.';
+$lang->no_ldap_bind = 'Naviazanie k LDAP serveru bolo neúspe&#353;né.';
+
+$lang->too_many_results = 'Príli&#353; mnoho výsledkov. Skúste spresni&#357; vyh&#318;adávacie údaje.';
+
+$lang->ldap_add = ' Prida&#357; ';
+$lang->ldap_clear = ' Vymaza&#357; ';
+$lang->ldap_insert = ' Vlo&#382;i&#357; do Príjemca: ';
+$lang->ldap_insertcc = ' Vlo&#382;i&#357; do Kópia: ';
+$lang->ldap_insertbcc = ' Vlo&#382;i&#357; do Skrytá kópia: ';
+$lang->ldap_insertaddr = ' Vlo&#382;i&#357; do Kontaktov: ';
+
+$lang->ldap_no_results = 'Neboli nájdené &#382;iadne odpovedajúce záznamy.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'E-Mail Adresa';
+$lang->sn = 'Priezvisko';
+$lang->givenname = 'Krstné meno';
+$lang->ou = 'Organizácia';
+$lang->cn = 'Meno';
+$lang->begins = 'zaèína na';
+$lang->contains = 'obsahuje';
+$lang->ends = 'konèí na';
+$lang->is_strict = 'presne zodpovedá';
+$lang->is = 'zodpovedá';
+$lang->sounds = 'znie ako';
+
+?>

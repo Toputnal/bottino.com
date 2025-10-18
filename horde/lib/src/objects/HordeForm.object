@@ -1,0 +1,27 @@
+class HordeForm {
+
+   /*
+      Function          : form_title
+      Parameters        : Title,    [ Colspan ]
+      Description       : Prints out a table row containing the specified title.
+   */
+   Function form_title( $title , $colspan = 0 ) {
+      global $default;
+      
+      $temp_cell     =     new HtmlTableCell;
+      $temp_bold     =     new HtmlBold;
+
+      if ( $colspan != 0 ) { $default->table->title->colspan = $colspan; }
+
+      $default->table->title->start();              /* <tr> */
+         $temp_cell->start();                       /* <td> */
+         $default->table->title->font->start();     /* <font> */
+         $temp_bold->start();                       /* <b> */
+            echo( $title );
+         $temp_bold->end();                         /* </b> */
+         $default->table->title->font->stop();      /* </font> */
+         $temp_cell->end();                         /* </td> */
+      $default->table->title->end();                /* </tr> */
+
+   }
+}

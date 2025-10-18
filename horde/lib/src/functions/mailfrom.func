@@ -1,0 +1,33 @@
+function mailfrom ($to, $from, $barefrom, $subject, $hdrs, $msg) {
+    global $default;
+    
+    $hdrs .= "Sender: $barefrom\n";
+    if ($default->append_header) {
+	$header_array = @file('./config/header.txt');
+	for($j = 0; $j < count($header_array); $j++) {
+	    $hdrs .= set_env_in_string($header_array[$j]);
+	}
+    }
+    
+    if (is_executable($default->path_to_sendmail)) {
+	$mail = popen("$default->path_to_sendmail -t -i -f '$barefrom'", 'w');
+	
+	$result  = fputs($mail, "From: $from\n");
+	$result += fputs($mail, "To: $to\n");
+	$result += fputs($mail, $hdrs);
+	$result += fputs($mail, "Subject: $subject\n\n");
+	$result += fputs($mail, $msg);
+	
+	if (pclose($mail) != 0) $result = 0;
+	
+    } else {
+	
+	$hdrs = "From: $from\n" . $hdrs;
+	
+	if (mail($to, $subject, $msg, $hdrs)) { $result = 1; }
+	else { $result = 0; }
+    }
+    
+    if ($result > 0) { return 1; }
+    else { return 0; }
+}

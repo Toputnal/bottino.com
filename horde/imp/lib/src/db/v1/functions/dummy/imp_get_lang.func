@@ -1,0 +1,3 @@
+function imp_get_lang ($user, $server) {
+   return false;
+}

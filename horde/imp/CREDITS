@@ -1,0 +1,59 @@
+=------------------------------=
+IMP Version 2.0 Development Team
+=------------------------------=
+
+Core Developers
+===============
+
+Chuck Hagenbuch (chuck@horde.org)
+
+* original Horde design
+* darn near everything (thanks Mike <g>)
+* spell checking 
+
+Jason "ZeroDiViDe" Orcutt (zerodiv@zerodivide.net)
+
+* a ton of library objects
+* library building script
+* setup wizard
+* help system
+* v2 database design
+
+Mike Hardy (mike@itsprojects.com)
+
+* check for new mail
+* problem report form
+* stable tree monitoring / maintenence
+* probably a few bugs
+
+Ivan E. Moore II (rkrusty@tdyc.com)
+
+* Contacts section reworking including:
+    fixing inserting into compose message
+    inserting from ldap search into addressbook
+* Add to contacts option while reading e-mail
+* pseudo fix for adding to addressbook (didn't verify if entry existed)
+* Debian package
+* verious clean up work
+* Documentation, documentation, documentation, and more documentation
+* Localization stuff
+* Extendable menus
+
+Localization
+============
+
+Petr Cech <cech@atrey.karlin.mff.cuni.cz> - Czech
+Juraj Bednar <bednar@isternet.sk> - Slovak
+Mino Toth <99cd064@netlab.sk> - Slovak
+Antonio Dias <accdias@sst.com.br> - Brazilian Portuguese
+RaTao von J <ratao@globalrede.com> - Portuguese
+Noe Lugo Rojas (noelugo@ife.org.mx) - Spanish
+Jette Lyon <jettelyon@post2.tele.dk> - Danish
+Justinus Andjarwirawan <justin@peter.petra.ac.id> - Bahasa Indonesia
+
+
+Database Specific Code
+======================
+
+Oracle - Vadim Kolontsov <sb@123.org>
+DBM files - Stephan Lagerholm <stephan@unilog.se>

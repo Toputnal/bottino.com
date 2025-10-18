@@ -1,0 +1,124 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->title                = 'IMP Setup Wizard Step';
+$lang->local_server         = 'Local Server Name';
+$lang->server_specific      = 'Server Specific Configuration';
+$lang->local_server_info    = 'The actual server name for this machine.';
+$lang->setup_title          = 'IMP Setup Program - ';
+
+$lang->cookie_timeout       = 'Cookie Timeout';
+$lang->cookie_timout_desc   = 'Time in seconds before the cookie times out and is no longer valid.';
+$lang->session_enabled      = 'Session enabled';
+$lang->session_timeout      = 'Session timeout';
+$lang->cookie_config        = 'Cookie Configuration';
+
+$lang->use_database         = 'Use Database';
+$lang->database_type        = 'Database Type';
+$lang->username             = 'User Name';
+$lang->password             = 'Password';
+$lang->db_name              = 'Database Name';
+$lang->server_name          = 'Server Name';
+$lang->pref_table           = 'Preferences Table';
+$lang->addr_table           = 'Address Table';
+$lang->db_config            = 'Database Configuration';
+
+$lang->sendmail             = 'Sendmail';
+$lang->ispell               = 'ISpell';
+$lang->mswordview           = 'MSWordView';
+$lang->gnu_tar              = 'GNU Tar';
+$lang->external_config      = 'External Binaries Configuration';
+
+$lang->true                 = 'True';
+$lang->false                = 'False';
+
+$lang->language_type        = 'Default Language Type';
+$lang->italian		    = 'Italian';
+$lang->czech                = 'Czech';
+$lang->danish               = 'Danish';
+$lang->german               = 'German';
+$lang->english              = 'English';
+$lang->spanish              = 'Spanish';
+$lang->dutch                = 'Dutch';
+$lang->french               = 'French';
+$lang->belgium_dutch        = 'Belgium Dutch';
+$lang->norwegian            = 'Norwegian';
+$lang->portuguese           = 'Portuguese';
+$lang->brazilian_portuguese = 'Brazilian Portuguese';
+$lang->russian              = 'Russian';
+$lang->swedish              = 'Swedish';
+$lang->slovak               = 'Slovak';
+$lang->language_config      = 'Language Configuration';
+
+$lang->imap_server          = 'Default IMAP Server';
+$lang->from_address         = 'Default from address append';
+$lang->from_addres_desc     = 'The address that completes the username@thisvalue combination.';
+$lang->imap_port            = 'Default IMAP Port';
+$lang->imap_port_desc       = 'The port that the imap server is on i.e. 143';
+
+$lang->cyrus_imap_config    = 'Cyrus IMAP Configuration';
+$lang->cyrus_imap           = 'Cyrus IMAP Server';
+$lang->cyrus_imap_desc      = 'Are you using a Cyrus IMAP Server';
+$lang->pers_folders         = 'Personal Folders';
+$lang->pers_folders_desc    = 'Cyrus IMAP Personal Folders Name';
+
+$lang->mail_folder_config   = 'Mail Folder Configuration';
+$lang->folder_root          = 'Mail Folder Root';
+$lang->folder_root_desc     = 'This is the base of where your mail folders live, it is relative to your user directory. I.E. mail/';
+$lang->use_imap_sub         = 'Use IMAP Subscribe';
+$lang->show_dotfiles        = 'Show Dot Files';
+$lang->show_dotfiles_desc   = 'Show files starting with a period in your folder list.';
+$lang->save_sent            = 'Save Sent Mail';
+$lang->mail_server_config   = 'Mail Server Configuration';
+
+$lang->pre_header           = 'Prepend Header';
+$lang->pre_header_desc      = 'Prepends config/header.txt to every outgoing message.';
+$lang->app_trailer          = 'Append Trailer';
+$lang->app_trailer_desc     = 'Appends config/trailer.txt to every outgoing message.';
+$lang->view_mime            = 'View MIME text';
+$lang->view_mime_desc       = 'View MIME text parts in main window.';
+$lang->message_config       = 'Message Configuration';
+
+$lang->new_popup            = 'New mail popup';
+$lang->new_popup_desc       = 'Turns on/off the refresh of the new mail popup.';
+$lang->refresh_delay        = 'Refresh Delay';
+$lang->refresh_delay_desc   = 'The time in seconds in between checks for new mail. Upon new mail arrival it tells you.';
+$lang->new_mail_config      = 'New Mail Notification Configuration';
+
+$lang->reset_form           = 'Reset Form';
+$lang->back                 = 'Back';
+$lang->next                 = 'Next';
+
+$lang->change_server        = 'Change Server';
+$lang->change_server_desc   = 'User is able to choose a different IMAP server.';
+$lang->change_folder        = 'Change Folder';
+$lang->change_folder_desc   = 'User is able to choose a different IMAP folder root.';
+$lang->change_from          = 'Change From';
+$lang->change_from_desc     = 'User is able to change who the outbound mail is stamped as, don\'t use this if you don\'t trust your users to not forge mail.';
+$lang->change_fullname      = 'Change Fullname';
+$lang->change_fullname_desc = 'User is able to change outbound fullname e.g. John Smith.';
+$lang->use_ldap             = 'Use LDAP Search';
+$lang->use_ldap_desc        = 'Search for addresses using an LDAP server such as BigFoot.';
+$lang->use_addy             = 'Use Addressbook';
+$lang->use_addy_desc        = 'User is able to use the addressbook.';
+$lang->user_ability_config  = 'User abilities Configuration';
+
+$lang->confirm_write        = 'Confirm File Write - This is what your defaults.php3 will look like.';
+$lang->write                = 'Write File';
+
+$lang->root_url             = 'Root Base URL';
+$lang->root_url_desc        = 'Base url for imp i.e. /cvs/imp';
+$lang->graphics_url         = 'Graphics Base URL';
+$lang->graphics_url_desc    = 'Base url for imp\'s graphics i.e. /cvs/imp/graphics ';
+$lang->web_serv_config      = 'Web Server Configuration';
+
+$lang->config_complete      = 'Configuration Complete!';
+$lang->go_run               = 'You need to go and run the following command:';
+$lang->go_run_unix          = 'UNIX People :';
+$lang->output               = 'output : ';
+
+$lang->chose_language       = 'Change Session Language';
+$lang->chose_language_desc  = 'Choose the language you want to use for this session';
+
+?>

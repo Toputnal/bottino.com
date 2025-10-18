@@ -1,0 +1,25 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>Ocurrió un error; tu firma no fué actualizada.</th></tr>';
+$lang->language_error = '<tr><th>Ocurrió un error; tu idioma no fué actualizado.</th></tr>';
+$lang->from_error = '<tr><th>Ocurrió un error; tu "De" no fué actualizado.</th></tr>';
+$lang->fullname_error = '<tr><th>Ocurrió un error; tu nombre completo no fué actualizado.</th></tr>';
+
+$lang->save_button = ' Guardar preferencias ';
+
+$lang->edit_from = 'Edita tu linea "De:"';
+$lang->edit_fullname = 'Edita tu nombre completo';
+$lang->edit_lang = 'Elige tu idioma preferido';
+$lang->edit_sig = 'Edita tu firma';
+
+$lang->prefs_title = 'Preferencias';
+
+?>

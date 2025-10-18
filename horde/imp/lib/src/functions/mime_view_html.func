@@ -1,0 +1,31 @@
+function mime_view_html( $mime ) {
+   global $mbox, $default;
+   $mime->fetch_contents();
+   
+   /* reformat the message */
+   if ($mime->encoding == 4) {
+      $data = imap_qprint( $mime->contents );
+   } else {
+      $data = $mime->contents;
+   }
+
+   /* now render impotent evil client-side-executable code */
+   $data = eregi_replace("<script", "<imp_cleaned_script_tag", $data);
+   $data = eregi_replace("</script", "</imp_cleaned_script_tag", $data);
+   
+   $data = eregi_replace("<embed", "<imp_cleaned_embed_tag", $data);
+   $data = eregi_replace("</embed", "</imp_cleaned_embed_tag", $data);
+
+   $data = eregi_replace("<java", "<imp_cleaned_java_tag", $data);
+   $data = eregi_replace("</java", "</imp_cleaned_java_tag", $data);
+
+   $data = eregi_replace("<object", "<imp_cleaned_object_tag", $data);
+   $data = eregi_replace("</object", "</imp_cleaned_object_tag", $data);
+
+   $data = eregi_replace("<style", "<imp_cleaned_style_tag", $data);
+   $data = eregi_replace("</style", "</imp_cleaned_style_tag", $data);
+
+   $data = eregi_replace("href=\"(.*)script:", "href=\"imp_cleaned_\\1script:", $data);
+   
+   return $data;
+}

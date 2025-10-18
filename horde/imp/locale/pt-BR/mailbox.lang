@@ -1,0 +1,95 @@
+<?php
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function MailboxLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "Pasta: $current_mbox: Erro: Mensagem $action_text Falhou";
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Mensagens';
+      else $messages = 'Mensagem';
+      
+      $action_text = $lang->$action;
+      return "Pasta: $current_mbox: $action_text $num $messages";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Mensagens';
+      else $messages = 'Mensagem';
+      
+      $action_text = $lang->$action;
+      return "Pasta: $current_mbox: $action_text $num $messages para $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      global $this_client;
+      if ( $this_client == '' ) { $this_client = new WebClient; }
+
+      if ( $this_client->lynx ) {
+      return "Página $page de $page_count";
+      } else {
+      return "página <input type=\"text\" name=\"page\" value=\"$page\" size=\"1\"> de $page_count";
+      }
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+      return "$begin - $end de $nummsgs Mensagens";
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang();
+require('./locale/pt-BR/openwin.lang');
+
+$lang->delete_link = 'Excluir';
+$lang->undelete_link = 'Recuperar';
+$lang->move_link = 'Mover';
+$lang->copy_link = 'Copiar';
+$lang->selected_mail = 'mensagem selecionada';
+
+$lang->sort_by_label = 'Ordenar Por';
+$lang->date_label = 'Data';
+$lang->from_label = 'De';
+$lang->subject_label = 'Assunto';
+$lang->size_label = 'Tamanho';
+$lang->to_label = 'Para';
+
+$lang->select_all = 'Marcar todas';
+$lang->select_none = 'Desmarcar todas';
+$lang->empty_trash = 'Esvaziar lixeira';
+
+$lang->no_subject = '[Sem assunto]';
+$lang->undisclosed_recipients = 'Destinatários Não Divulgados';
+$lang->mailbox = 'Pasta';
+
+$lang->message = 'Mensagem';
+$lang->messages = 'Mensagens';
+
+
+$lang->deletion = 'Exclusão';
+$lang->deleted = 'Excluída';
+$lang->undeletion = 'Recuperação';
+$lang->undeleted = 'Recuperada';
+$lang->move = 'Mover';
+$lang->moved = 'Movida';
+$lang->copy = 'Copiar';
+$lang->copied = 'Copiada';
+$lang->expunge = 'Compactação';
+$lang->expunged = 'Compactado';
+
+$lang->reverse_sort = 'Mudar ordem (da mais recente ou maior para a mais antiga ou menor).';
+
+?>

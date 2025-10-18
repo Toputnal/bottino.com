@@ -1,0 +1,81 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><thOcorreu um erro; o registro não foi excluído da sua lista de contatos.</th></tr>';
+$lang->error_address_chars = '<tr><th>Você utilizou um caracter ilegal no endereço de email. O registro foi gravado sem ele; edite o registre se quiser alterar o endereço de email gravado.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Você utilizou um caracter ilegal no apelido. O registro foi gravado sem ele; edite o registro se você quiser alterar o apelido gravado.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Você utilizou um caracter ilegal no nome completo. O registro foi adicionado sem ele; edite o registro se quiser alterar o nome completo gravado.</th></tr>';
+$lang->error_create_address = '<tr><th>Ocorreu um erro; o registro não foi criado.</th></tr>';
+$lang->error_update_address = '<tr><th>Ocorreu um erro; o registro não foi modificado.</th></tr>';
+
+$lang->addressbook_title = 'Lista de Contatos';
+$lang->address_string = 'Endereço';
+$lang->nickname_string = 'Apelido';
+$lang->fullname_string = 'Nome Completo';
+$lang->new_address_string = 'Endereço Novo';
+$lang->new_nickname_string = 'Apelido Novo';
+$lang->new_fullname_string = 'Nome Completo Novo';
+$lang->delete_string = 'Excluir';
+$lang->change_string = 'Alterar este registro';
+
+$lang->insert_into_to = ' Inserir no campo Para: ';
+$lang->insert_into_cc = ' Inserir no campo Cc: ';
+$lang->insert_into_bcc = ' Inserir no campo Cco: ';
+$lang->close_window = ' Fechar Janela ';
+$lang->before_search = 'Os resultados da pesquisa LDAP serão listados aqui.';
+
+$lang->action_add_address = 'Inclui um registro na lista de contatos';
+$lang->action_update_address = 'Edita um registro da sua lista de contatos';
+$lang->action_delete_address = 'Exlui um registro da sua lista de contatos';
+$lang->action_insert_address = 'Inclui um contato na sua janela de composição';
+
+$lang->button_add_address = 'Incluir este endereço';
+$lang->button_update_address = 'Editar este endereço';
+$lang->button_delete_address = 'Excluir este contato';
+$lang->button_insert_address = 'Inserir este contato';
+
+$lang->alert_no_compose = 'Por favor note que você só pode utilizar a função "Inserir" quando acessar os "Contatos" a partir da Janela de Composição.';
+
+$lang->no_ldap_server = 'Não foi especificado um servidor LDAP.';
+$lang->no_ldap_connection = 'Não foi possível estabelecer uma conexão com o servidor LDAP.';
+$lang->no_ldap_bind = 'Não foi possível acessar o servidor LDAP.';
+
+$lang->too_many_results = 'Lamento, resultados em excesso. Por favor, tente diminuir o escopo da pesquisa.';
+
+$lang->ldap_add = ' Incluir ';
+$lang->ldap_clear = ' Limpar ';
+$lang->ldap_insertaddr = ' Inserir nos Contatos ';
+
+$lang->ldap_no_results = 'Não foi encontrado nenhum registro apropriado.';
+
+$lang->search = 'Pesquisar o';
+$lang->directory = 'diretório';
+$lang->where = 'onde o (a)';
+$lang->uid = 'ID';
+$lang->mail = 'Endereço de E-Mail';
+$lang->sn = 'Sobrenome';
+$lang->givenname = 'Primeiro Nome';
+$lang->ou = 'Unidade Organizacional';
+$lang->cn = 'Nome';
+$lang->begins = 'começa com';
+$lang->contains = 'contém';
+$lang->ends = 'termina com';
+$lang->is_strict = 'é (exatamente)';
+$lang->is = 'é';
+$lang->sounds = 'se parece com';
+$lang->submit_button = ' Iniciar Pesquisa ';
+
+$lang->add_contact = ' Incluir Contato ';
+$lang->del_contact = ' Excluir Contato ';
+$lang->update_contact = ' Editar Contato ';
+$lang->contacts = 'Contatos';
+$lang->ldapsearch = 'Pesquisa LDAP';
+$lang->ldapresults = 'Resultados LDAP';
+$lang->select = 'Selecione ';
+$lang->add_to_contacts = 'Adicionar aos Contatos';
+$lang->submit = 'enviar' ;
+
+?>

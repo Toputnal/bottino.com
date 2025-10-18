@@ -1,0 +1,22 @@
+function imp_get_addresses ($user, $server) {
+  global $default;
+  $databasename = $default->db_address_table . $user;
+  $dbm = dbmopen( $databasename, "r");
+  if( !$dbm) {
+    dbmclose($dbm);
+    return false;
+  }
+  $key = dbmfirstkey($dbm);
+  $i = 0; 
+  while ($key) {
+    $fullstring = unserialize(dbmfetch($dbm, $key));
+    $return[$i] = array($key, $fullstring[0], $fullstring[1]);
+    $key = dbmnextkey($dbm, $key);
+    $i ++;
+  }
+  dbmclose( $dbm);
+  if(isset($return))
+    return($return);
+  else
+    return false;
+}

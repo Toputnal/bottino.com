@@ -1,0 +1,53 @@
+<?php
+
+/*
+ 
+ File: folders.lang
+ $Author: mhardy $
+ $Revision: 1.4.2.1 $
+ $Date: 1999/06/07 20:05:18 $
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+ This language is by K.Karlson <karlson@ncport.ru>
+ 
+ */
+
+
+$lang = new HordeLocaleLang;
+
+$lang->delete_folder_error = '<tr><th colspan=5>Произошла ошибка; папку сообщений не удалось удалить.</th></tr>';
+$lang->unsub_folder_error = '<tr><th colspan=5>Произошла ошибка; не удалось отписаться на папку сообщений.</th></tr>';
+$lang->create_folder_error = '<tr><th colspan=5>Произошла ошибка; новую папку сообщений не удалось создать.</th></tr>';
+$lang->subscribe_folder_error = '<tr><th colspan=5>Произошла ошибка; на папку сообщений не удалось подписаться.</th></tr>';
+$lang->rename_folder_error = '<tr><th colspan=5>Произошла ошибка; папку сообщений не удалось переименовать.</th></tr>';
+
+$lang->folders_title = 'Папки сообщений';
+
+$lang->unsub_label = 'Отписаться от папки сообщений';
+$lang->subscribe_label = 'Подписаться на папку сообщений';
+$lang->rename_label = 'Переименовать папку';
+$lang->delete_label = 'Удалить папку';
+$lang->create_label = 'Создать новую папку';
+
+$lang->unsub = 'Отписаться';
+$lang->subscribe = 'Подписаться';
+$lang->rename = 'Переименовать';
+$lang->renameTo = 'To';
+$lang->delete = 'Удалить';
+$lang->create = 'Создать';
+
+$lang->unsub_button = ' отписаться от этой папки сообщений ';
+$lang->subscribe_button = ' подписаться на эту папку сообщений ';
+$lang->rename_button = ' переименовать эту папку ';
+$lang->delete_button = ' удалить эту папку ';
+$lang->create_button = ' создать эту папку ';
+
+$lang->select_spacer = '------------------------------';
+
+?>

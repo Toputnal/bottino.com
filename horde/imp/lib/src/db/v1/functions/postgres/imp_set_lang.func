@@ -1,0 +1,18 @@
+function imp_set_lang ($lang, $user, $server) {
+   global $default;
+ 
+   /* post: sets the language to $lang for the database key $user@$server      
+    returns true on success and false on failure
+    */
+ 
+   if (imp_check_prefs($user, $server)) {
+      $sql = "update $default->db_pref_table set lang='$lang' where username='$user@$server'";
+   } else {
+      $sql = "insert into $default->db_pref_table (username, lang) values ('$user@$server', '$lang')";
+   }
+    
+   if (!($db = imp_open_pg_db())) { return false; }
+   if (!($result = pg_Exec($db,$sql))) { return false; } 
+   pg_Exec($db, "COMMIT");   
+   return true;
+} 

@@ -1,0 +1,100 @@
+<?php
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function MailboxLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "Postmappe: $current_mbox: Fejl: Meddelelse $action_text Fejlet";
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Meddelelser';
+      else $messages = 'Meddelelse';
+      
+      $action_text = $lang->$action;
+      return "Postmappe: $current_mbox: $action_text $num $messages";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Meddelelser';
+      else $messages = 'Meddelelse';
+      
+      $action_text = $lang->$action;
+      return "Postmappe: $current_mbox: $action_text $num $messages til $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      global $this_client;
+      if ($this_client == '') { $this_client = new WebClient; }
+
+      if ($this_client->lynx) {
+	 return "Side $page af $page_count";
+      } else {
+	 return "Side <input type=\"text\" name=\"page\" value=\"$page\" size=\"2\"> af $page_count";
+      }
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+       if ($nummsgs == 0) {
+	  return "0 Meddelelser";
+       } elseif ($nummsgs == 1) {
+	  return "1 Meddelelse";
+       } else {
+	  return "$begin - $end af $nummsgs Meddelelser";
+       }
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang();
+require('./locale/en/openwin.lang');
+
+$lang->delete_link = 'Slet';
+$lang->undelete_link = 'Gendan';
+$lang->move_link = 'Flyt';
+$lang->copy_link = 'Kopiér';
+$lang->selected_mail = 'markeret mail(s)';
+
+$lang->sort_by_label =  'Sortér efter';
+$lang->date_label = 'Dato';
+$lang->from_label = 'Fra';
+$lang->subject_label = 'Emne';
+$lang->size_label = 'Størrelse';
+$lang->to_label = 'Til';
+
+$lang->select_all = 'Marker alle';
+$lang->select_none = 'Fjern markering';
+$lang->empty_trash = 'Tøm skraldespand';
+
+$lang->no_subject = '[Intet emne]';
+$lang->undisclosed_recipients = 'Modtager ej fundet';
+$lang->mailbox = 'Postmappe';
+
+$lang->message = 'Meddelelse';
+$lang->messages = 'Meddelelser';
+
+$lang->deletion = 'Sletning';
+$lang->deleted = 'Slettet';
+$lang->undeletion = 'Fortryd sletning';
+$lang->undeleted = 'Uslettet';
+$lang->move = 'Flytning';
+$lang->moved = 'Flyttet';
+$lang->copy = 'Kopiering';
+$lang->copied = 'Kopieret';
+$lang->expunge = 'Slette';
+$lang->expunged = 'Renset';
+
+$lang->reverse_sort = 'Omvendt (nyest eller størst til ældst eller mindst) sorteringsmåde.';
+
+?>

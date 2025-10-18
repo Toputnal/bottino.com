@@ -1,0 +1,20 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>En fejl opstod; din underskrift blev ikke opdateret.</th></tr>';
+$lang->language_error = '<tr><th>en fejl opstod, dit sprog blev ikke opdateret.</th></tr>';
+$lang->from_error = '<tr><th>En fejl opstod, dit Fra-felt blev ikke opdateret.</th></tr>';
+$lang->fullname_error = '<tr><th>En fejl opstod, dir fulde navn blev ikke opdateret.</th></tr>';
+
+$lang->save_button = ' Gem foretrukne ';
+
+$lang->edit_from = ' Redigér din Fra: linie';
+$lang->edit_fullname = 'Redigér i hele dit navn ';
+$lang->edit_lang = 'Vælg dit foretrukne sprog';
+$lang->edit_sig = 'Redigér din underskrift';
+
+$lang->prefs_title = 'IMP foretrukne';
+
+?>

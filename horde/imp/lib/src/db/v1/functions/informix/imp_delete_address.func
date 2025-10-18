@@ -1,0 +1,12 @@
+function imp_delete_address ($address, $user, $server) {
+   global $default;
+   
+   /* post: deletes $address from the addressbook of $user@$server
+    returns true on success and false on failure
+    */
+   
+   if (!($db=ifx_pconnect ($default->db_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($result = ifx_query($db, "delete from $default->db_address_table where user='$user@$server' and address='$address'"))) { return false; }
+   
+   return true;
+}

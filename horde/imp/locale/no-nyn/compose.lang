@@ -1,0 +1,79 @@
+<?php
+
+class ComposeLocaleLang extends HordeLocaleLang {
+   
+   function ComposeLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function forwarded_from ($message_source) {
+      return "----- Forwarded message from $message_source -----";
+   }
+   
+}
+
+
+$lang = new ComposeLocaleLang();
+require('./config/lang.php3');
+require('./locale/en/openwin.lang');
+/* plain strings */
+
+$lang->action_send = 'Send meldinga';
+$lang->action_postpone = 'Avbryt meldinga';
+$lang->action_reply = 'Svar:';
+$lang->action_reply_all = 'Svar til alle:';
+$lang->action_forward = 'Vidaresend:';
+$lang->action_add_attach = 'Ny melding: La til et vedlegg...';
+$lang->action_del_attach = 'Ny melding: Fjerna et vedlegg...';
+$lang->action_compose = 'Ny melding';
+$lang->action_bounce = 'Bounce denne meldinga';
+
+$lang->quoting_string = '';
+$lang->date_string = 'Dato';
+$lang->from_string = 'Frå';
+$lang->reply_to_string = 'Svar-Til';
+$lang->subject_string = 'Emne';
+$lang->to_string = 'Til';
+$lang->cc_string = 'Kopi til';
+$lang->bcc_string= 'Skjult kopi til';
+$lang->attach_string = 'Vedlegg';
+$lang->attach_string_plural = 'Vedlegg';
+
+$lang->file_name = 'Filnamn';
+$lang->file_size = 'Filstorleik';
+$lang->total_size = 'Total storleik';
+$lang->options = 'Opsjonar';
+$lang->sign_message = 'Legg til digital signatur?';
+
+$lang->button_attach = 'Vedlegg';
+$lang->button_cancel = 'Avbryt meldinga';
+$lang->button_delete_attach = 'Slett vedlegga';
+$lang->button_spellcheck = 'Stavekontroll';
+$lang->spell_in=' i';
+$lang->button_postpone = 'Avbryt meldinga';
+$lang->button_send = 'Send meldinga';
+$lang->button_bounce = 'Bounce meldinga';
+
+$lang->fwd_string = 'Fwd:';
+$lang->forward_end_string = 'End forwarded message';
+
+$lang->alert_specify_file = 'Du må oppgi kva fil som skal leggast ved..';
+$lang->alert_select_attach_delete = 'Du må velge kva vedlegg som skal slettast.';
+$lang->alert_need_text = 'Du må ha tekst i meldingsvinduet før du sender meldinga.';
+$lang->alert_no_signing_support = 'Signing is only supported in Netscape v4.03+';
+
+$lang->sig_valid_error = "<h2><font color=red>Signature validation Failed. </font> Message <u>NOT</u> Sent!<h2>";
+$lang->status_bounce_success = 'Meldinga bounca.';
+$lang->status_send_success = 'Meldinga sendt.';
+$lang->status_send_save_error = 'Meldinga sendt, FEIL: ikkje lagra i ';
+$lang->status_error_fequired_field = 'Eitt eller fleire nødvendige felt ikkje fylt ut.';
+$lang->status_postpone_error = 'Feil: Message Postponement failed';
+$lang->status_message_postponed = 'Meldinga vart avbroten';
+$lang->status_composition = 'Ny melding';
+
+$lang->contacts = 'Adressebøker';
+
+$lang->alert_attach_file = 'Trykk vedleggsknappen for å legge ved denne filen';
+$lang->alert_need_recipient = 'Du må oppgi ein mottakar.';
+
+?>

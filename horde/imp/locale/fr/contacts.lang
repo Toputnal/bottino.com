@@ -1,0 +1,84 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><th>Suite à une erreur, l\'enregistrement n\'a pas été supprimé de votre carnet d\'adresse.</th></tr>';
+$lang->error_address_chars = '<tr><th>Vous avez utilisé un caractère illégal dans l\'adresse e-mail. L\'enregistrement a été effectué sans tenir compte de l\'adresse; Vous pouvez modifier l\'enregistrement afin de saisir une adresse correcte.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Vous avez utilisé un caractère illégal dans le surnom. L\'enregistrement a été effectué sans tenir compte de l\'adresse; Vous pouvez modifier l\'enregistrement afin de saisir un surnom correcte.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Vous avez utilisé un caractère illégal dans le nom. L\'enregistrement a été effectué sans tenir compte de l\'adresse; Vous pouvez modifier l\'enregistrement afin de saisir un nom correcte.</th></tr>';
+$lang->error_create_address = '<tr><th>Suite à une erreur, l\'enregistrement n\'a pu être créé.</th></tr>';
+$lang->error_update_address = '<tr><th>Suite à une erreur, l\'enregistrement n\'a pu être modifié.</th></tr>';
+
+$lang->submit = 'Go';
+$lang->addressbook_title = 'Carnet d\'adresses';
+$lang->address_string = 'Adresse';
+$lang->nickname_string = 'Surnom';
+$lang->fullname_string = 'Nom';
+$lang->new_address_string = 'Nouvelle adresse';
+$lang->new_nickname_string = 'Nouveau surnom';
+$lang->new_fullname_string = 'Nouveau nom';
+$lang->delete_string = 'Supprime';
+$lang->change_string = 'Modifier cette adresse';
+
+$lang->insert_into_to = ' Ajouter aux destinataires ';
+$lang->insert_into_cc = ' Ajouter en copie ';
+$lang->insert_into_bcc = ' Ajouter en copie discrète ';
+$lang->close_window = ' Fermer la fenêtre ';
+$lang->before_search = 'Les résultats de la recherche LDAP seront donnés ici.';
+
+$lang->action_add_address = 'Ajouter une entrée au carnet d\'adresse';
+$lang->action_update_address = 'Mettre à jour une entrée du carnet d\'adresse';
+$lang->action_delete_address = 'Supprimer une entrée du carnet d\'adresse';
+$lang->action_insert_address = 'Insérer une entrée dans la fenêtre de composition';
+
+$lang->button_add_address = 'Ajouter cette adresse';
+$lang->button_update_address = 'Modifier cette entrée';
+$lang->button_delete_address = 'Supprimer cette entrée';
+$lang->button_insert_address = 'Insérer cette entrée';
+
+$lang->alert_no_compose = 'Attention, vous ne pouvez utiliser la fonction "Insérer" que lorsque vous avez lancer le "carnet d\\\'adresse" depuis la fenêtre de composition.';
+
+$lang->no_ldap_server = 'Aucun serveur LDAP n\'a été spécifié.';
+$lang->no_ldap_connection = 'Impossible d\'établir la connexion au serveur LDAP.';
+$lang->no_ldap_bind = 'Impossible de communiquer avec le serveur LDAP.';
+
+$lang->too_many_results = 'Il y a trop de résultats. Essayez de préciser les critères de recherche.  Please try to narrow the search scope.';
+
+$lang->ldap_add = ' Ajouter ';
+$lang->ldap_clear = ' Réinitialiser le formulaire ';
+$lang->ldap_insertaddr = ' Insérer dans le carnet d\'adresse ';
+
+$lang->ldap_no_results = 'Aucune réponse n\'a été trouvée.';
+
+$lang->search = 'Chercher dans';
+$lang->directory = 'répertoire';
+$lang->where = 'où';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'adresse e-mail';
+$lang->sn = 'surnom';
+$lang->givenname = 'prénom';
+$lang->ou = 'organisation';
+$lang->cn = 'nom';
+$lang->begins = 'commence par';
+$lang->contains = 'contient';
+$lang->ends = 'fini par';
+$lang->is_strict = 'est (strictement)';
+$lang->is = 'est';
+$lang->sounds = 'ressemble à';
+$lang->submit_button = ' Lancer la recherche ';
+
+$lang->add_contact = ' Ajouter ';
+$lang->del_contact = ' Supprimer ';
+$lang->update_contact = ' Modifier ';
+$lang->contacts = 'Contacts';
+
+$lang->ldapsearch = 'Recherche LDAP';
+$lang->ldapresults = 'Résultats de la recherche LDAP';
+$lang->select = 'Selectionner ';
+$lang->add_to_contacts = 'Ajouter une adresse';
+
+?>

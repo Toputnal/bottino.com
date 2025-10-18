@@ -1,0 +1,107 @@
+<?php
+
+/*
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+
+*/
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function MailboxLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "Prieèinok: $current_mbox: Chybové hlásenie: $action_text zlyhalo";
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'správ';
+      else $messages = 'správa';
+      
+      $action_text = $lang->$action;
+      return "Prieèinok: $current_mbox: $action_text $num $messages";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'správ';
+      else $messages = 'správa';
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: $action_text $num $messages nach $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      global $this_client;
+      if ( $this_client == '' ) { $this_client = new WebClient; }
+
+      if ( $this_client->lynx ) {
+      return "Strana $page z $page_count";
+      } else {
+      return "[Strana <input type=\"text\" name=\"page\" value=\"$page\" size=\"1\"> z $page_count]";
+      }
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+       if($nummsgs == 0) {
+	   return "0 správ";
+       }	elseif($nummsgs == 1) {
+	   return "1 správa";
+       } else {
+           return "$begin - $end z $nummsgs správ";
+       }
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang();
+require('./locale/sk/openwin.lang');
+
+$lang->delete_link = '[Odstráni&#357;]';
+$lang->undelete_link = '[Obnovi&#357;]';
+$lang->move_link = '[Presunú&#357;]';
+$lang->copy_link = '[Skopírova&#357;]';
+$lang->selected_mail = 'vybrané správy';
+
+$lang->sort_by_label =  'Triedi&#357; pod&#318;a';
+$lang->date_label = 'Dátum';
+$lang->from_label = 'Odosielate&#318;';
+$lang->subject_label = 'Predmet';
+$lang->size_label = 'Ve&#318;kos&#357;';
+$lang->to_label = 'Príjemca';
+
+$lang->select_all = 'Vybra&#357; v&#353;etko';
+$lang->select_none = 'Odznaèi&#357; v&#353;etko';  
+$lang->empty_trash = 'Vyprázdni&#357; kô&#353;';
+
+$lang->no_subject = '[Nevyplnenı predmet správy]';
+$lang->undisclosed_recipients = 'Skrytí príjemcovia';
+$lang->mailbox = 'Prieèinok';
+
+$lang->message = 'správa';
+$lang->messages = 'správ';
+
+$lang->deletion = 'Odstráni&#357;';
+$lang->deleted = 'Odstránené';
+$lang->undeletion = 'Obnovi&#357;'; 
+$lang->undeleted = 'Obnovené';
+$lang->move = 'Presunú&#357;';
+$lang->moved = 'Presunuté';
+$lang->copy = 'Kopírova&#357;';
+$lang->copied = 'Skopírované';
+$lang->expunge = 'Zru&#353;i&#357;';
+$lang->expunged = 'Zru&#353;ené';
+
+$lang->reverse_sort = 'Obráti&#357; usporiadanie (od najnov&#353;ích alebo najväè&#353;ích k najstar&#353;ím alebo najmen&#353;ím).';
+
+?>

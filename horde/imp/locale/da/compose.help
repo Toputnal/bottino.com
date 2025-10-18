@@ -1,0 +1,43 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Fre: Felt',
+	'Den adresse der kommer frem i modtagerens Fra: felt, skal være din egen email adresse.'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'Til: Felt',
+	'Adressen/adresserne på den/de forventede modtagere. Flere adresser kan sættes på. Meddelelsen sendes til alle på listen.'
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Cc: Felt',
+	'Cc-feltet specificerer, hvem der skal have en kopi af den sendte mail, foruden de adresser i "Til-feltet".'
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Bcc: Felt',
+	'Dette felt er "blind kopi felt". Har samme funktion som "Cc-feltet", bortset fra at de andre modtagere ikke kan se hvem, der står i "Bcc feltet", i den endelige mail.'
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Emne: Felt',
+	'Dette felt indeholder beskedens emne.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Vedhæftelser',
+	'Denne liste viser de vedhæftelser, der er til beskeden. For at vedhæfte noget til denne besked, vælger du en fil via "Gennemse" knappen og klikker på vedhæft.'
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Tekst: Felt',
+	'Selve tekstmeddelelsen opstilles her.'
+);
+?>

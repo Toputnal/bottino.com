@@ -1,0 +1,10 @@
+function imp_check_prefs ($user, $server) {
+   global $default;   
+   $sql="select username from $default->db_pref_table where username='$user@$server'";
+   if (!($db = imp_open_pg_db())) { return false; }
+   if (($result = pg_Exec($db,$sql)) && (pg_NumRows($result) > 0 )) { 
+	return true;
+   } else {
+	return false;
+   }
+}

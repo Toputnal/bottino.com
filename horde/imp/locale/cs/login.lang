@@ -1,0 +1,24 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->welcome_to_imp           = 'vítejte v IMPu';
+$lang->javascript_needed	= 'IMP vy¾aduje JavaScript k provedení nìkterých operací se zprávami.';
+$lang->user_name		= 'Jméno';
+$lang->password			= 'Heslo';
+$lang->server			= 'Server';
+$lang->server_port		= 'Port';
+$lang->folders                  = 'Schránky';
+$lang->log_in			= 'Pøihlásit';
+$lang->language                 = 'Jazyk';
+
+$lang->login = '';
+$lang->timeout = 'Zadáno ¹patné heslo, nebo vypr¹elo pøihlá¹ení. Pøihla¹te se, prosím, znovu.';
+$lang->logout = 'Byl jste odhlá¹en od IMPa. Dìkuji za pou¾ití. Pro opìtné pøihlá¹ení pou¾ijte pøíslu¹ná políèka.';
+$lang->nocert = 'Potøebujete platný certifikát pro pøístup k tomuto serveru.';
+
+$lang->newuser_link = 'Informace pro nové u¾ivatele.';
+$lang->alert_user_pass = 'Prosím zadejte jméno a heslo.';
+
+?>

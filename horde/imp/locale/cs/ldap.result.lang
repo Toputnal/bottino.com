@@ -1,0 +1,7 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->before_search = 'Po provedení vyhledání pomocí LDAP, bude toto okno obsahovat výsledek hledání.';
+
+?>

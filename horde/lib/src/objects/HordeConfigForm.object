@@ -1,0 +1,196 @@
+class HordeConfigForm {
+   var $full_colspan;
+
+   Function gen_single_item( $item_content, $align_left = true, $fullspan = false, $text_color ) {
+   global $default;
+   if ( $text_color == undef ) { $default->text_on_light; }
+   $td = '<td';
+   $align = '';
+   if ( $align_left == true ) {
+   $align = ' align="left"';
+   }
+   if ( $align_left == false ) {
+   $align = ' align="right"';
+   }
+   $span = '';
+   if ( $fullspan == true ) {
+   $span = ' colspan="' . $this->full_colspan . '"';
+   }
+   $td .= $align . $span . '>';
+   echo( $td );
+   echo( '<font face="Arial,Helvetica" color="' . $text_color . '">' );
+   echo( $item_content );
+   echo( '</font>' );
+   echo( '</td>' );
+   }
+   /* gen_textbox --- compat --- */
+   Function gen_textbox( $english_name, $item_name, $item_value, $desc, $size ) {
+      $this->gen_text_option( $english_name, $item_name, $size, $item_value, $desc );
+   }
+      
+   Function gen_text_option(
+      $item_english_name,  $item_name,
+      $item_size = 15,          $item_value = '', 
+      $item_desc
+      ) {
+   global $default;
+   echo( '<tr bgcolor="' . $default->light_bg . '">' );
+   $this->gen_single_item( '<b>' . $item_english_name . '</b>' );
+   $this->gen_single_item(
+      '<input type="text" name="' . $item_name . 
+      '" size="' . $item_size . '" value="' . $item_value . '">',
+      true );
+   echo( '</tr>' );
+   echo( '<tr bgcolor="' . $default->light_bg . '">' );
+   $this->gen_single_item( '<ul><li><b>' . $item_desc . '</b></ul>' );
+   echo( '</tr>' );
+   echo( "\n" );
+   }
+
+   Function gen_doc_config( $tag, $base_obj ) {
+      $this->gen_textbox(
+      'Background Color :',
+      'html_' . $tag . '_bg_color',
+      $base_obj->bg_color,
+      'The color for the background.',
+      15
+   );
+      $this->gen_textbox(
+      'Background File :',
+      'html_' . $tag . '_bg_file',
+      $base_obj->bg_file,
+      'The image file for the background.',
+      50
+   );
+      $this->gen_textbox(
+      'Text color :',
+      'html_' . $tag . '_text_color',
+      $base_obj->text_color,
+      'The text color.',
+      15
+   );
+      $this->gen_textbox(
+      'Link color :',
+      'html_' . $tag . '_link_color',
+      $base_obj->link_color,
+      'The hyperlink color',
+      15
+   );
+      $this->gen_textbox(
+      'Visted link color :',
+      'html_' . $tag . '_vlink_color',
+      $base_obj->vlink_color,
+      'The visted hyperlink color.',
+      15
+   );
+      $this->gen_textbox(
+      'Active link color :',
+      'html_' . $tag . '_alink_color',
+      $base_obj->alink_color,
+      'Active hyperlink color.',
+      15
+   );
+
+   }
+
+   Function gen_title_bar( $title_text, $colspan ) {
+
+   global $default;
+
+   echo( '<tr bgcolor="' . $default->dark_bg . '">' );
+   $this->gen_single_item(
+      '<font size="+2">' . $title_text . '</font>', undef, true,
+      $default->text_on_dark );
+   echo( '</tr>' );
+   echo( "\n" );
+
+   }
+
+Function gen_true_false(
+      $human_text, $options_name,
+      $option_value = false, $description ) {
+   $options_array    = Array( "True", "False" );
+   $options_values   = Array( 1, 0);
+   $this->gen_selectbox(
+      $human_text,
+      $options_name,
+      $options_array,
+      $options_values,
+      $option_value,
+      $description
+   );
+
+   }
+Function gen_selectbox(
+   $human_text, $options_name,
+   $options_array, $options_values,
+   $option_value, $description )
+   {
+   global $default;
+   echo( '<TR bgcolor="' . $default->light_bg . '">' );
+   $this->gen_single_item( '<B>' . $human_text . '</B>' );
+   
+   /* Construct The Select Item */
+   $select_item = '';
+   $select_item .= '<SELECT NAME="' . $options_name . '">';
+   
+   for( $i = 0; $i < count( $options_array ); $i++ )
+      {
+      if ( $options_values[ $i ] == $option_value )
+         {
+         $select_item .=
+         '<OPTION VALUE="' . $options_values[ $i ] . '" SELECTED>' . $options_array[ $i ];
+         } else {
+         $select_item .=
+         '<OPTION VALUE="' . $options_values[ $i ] . '">' . $options_array[ $i ];
+         }
+    }
+   $select_item .= '</SELECT>';
+   $this->gen_single_item( $select_item, true );
+   echo( '</TR>' );
+   echo( '<TR bgcolor="' . $default->light_bg . '">' );
+   $this->gen_single_item( '<ul><li><b>' . $description . '</b></ul>' );
+   echo( '</TR>' );
+   }
+
+   Function gen_submit_reset( $submit_text = undef, $reset_text = undef) {
+   global $default;
+   echo( '<tr bgcolor="' . $default->light_bg . '">' );
+   $this->gen_single_item( '<center><input type="submit"></center>', undef );
+   for( $i = 2; $i < $this->full_colspan; $i++) {
+         echo( '<td></td>' );
+      }
+   $this->gen_single_item( '<center><input type="reset"></center>', undef );
+   echo( '</tr>' );
+   echo( "\n" );
+   }
+
+   Function gen_action_tag( $action_tag ) {
+   echo( '<input type="hidden" name="action" value="' . $action_tag . '">' );
+   }
+
+   Function gen_sect_title( $title_text ) {
+   global $default;
+   echo( '<tr bgcolor="' . $default->dark_bg . '">' );
+   $this->gen_single_item(
+      '<B>' . $title_text . '</B>', undef, true, $default->text_on_dark
+      );
+   echo( '</tr>' );
+   }
+
+   Function gen_sect_subtitle( $title_text ) {
+   global $default;
+   echo( '<tr bgcolor="' . $default->item_bg . '">' );
+   $this->gen_single_item( '<b>' . $title_text . '</b>', undef, true, $default->text_light_dark );
+   echo( '</tr>' . "\n" );
+   }
+
+   Function gen_attr_value_title( ) {
+   global $default;
+   echo( '<tr bgcolor="' . $default->nav_bg . '">' );
+   $this->gen_single_item( '<center><b>[- Attribute -]</b></center>' );
+   $this->gen_single_item( '<center><b>[- Value -]</b></center>' );
+   echo( '</tr>' );
+   echo( "\n" );
+   }
+}

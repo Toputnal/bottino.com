@@ -1,0 +1,44 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Campo De:',
+	'O endereço que aparecerá no campo De: do cabeçalho da mensagem.  Deve ser o seu endereço de email.'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'Campo Para:',
+	'O(s) endereço(s) do(s) destinatário(s) desta mensagem.  Podem ser digitados vários endereços.  Esta mensagem será enviada para cada um deles.'
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Campo Cc:',
+	'The "carbon-copy" field denotes which addresses to which you would like to send this message in addition to the addresses in your To: field. '
+	'O campo "com cópia" indica quais endereços deverão receber esta mensagem em adição ao campo Para:'
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Campo Cco:',
+	'O campo "com cópia oculta" é similar ao campo "com cópia" (Cc:), exceto pelo fato de que o destinatário não poderá ver a lista completa de destinatários no cabeçalho final da mensagem.'
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Campo Assunto:',
+	'Este campo contém o assunto da mensagem.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Anexos',
+	'Esta lista mostra os anexos desta mensagem.  Para adicionar um anexo nesta mensagem, selecione um arquivo utilizando o botão "Pesquisar" e clique em "Anexar".'
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Opçoes da Mensagem',
+	'Opçoes adicionais da mensagem são listadas aqui.'
+);
+?>

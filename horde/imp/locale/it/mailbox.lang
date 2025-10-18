@@ -1,0 +1,100 @@
+<?php
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function MailboxLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "Cartella: $current_mbox: Errore: Messaggio $action_text Fallito";
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Messaggi';
+      else $messages = 'Messaggio';
+      
+      $action_text = $lang->$action;
+      return "Cartella: $current_mbox: $action_text $num $messages";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Messaggi';
+      else $messages = 'Messaggio';
+      
+      $action_text = $lang->$action;
+      return "Cartella: $current_mbox: $action_text $num $messages a $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      global $this_client;
+      if ( $this_client == '' ) { $this_client = new WebClient; }
+
+      if ( $this_client->lynx ) {
+      return "Pagina $page di $page_count";
+      } else {
+      return "pagina <input type=\"text\" name=\"page\" value=\"$page\" size=\"1\"> di $page_count";
+      }
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+	if($nummsgs == 0) {
+           return "0 Messages";
+       }        elseif($nummsgs == 1) {
+           return "1 Message";
+       } else {
+           return "$begin - $end of $nummsgs Messages";
+       }
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang();
+require('./locale/en/openwin.lang');
+
+$lang->delete_link = '[Cancella]';
+$lang->undelete_link = '[Recupera]';
+$lang->move_link = '[Muovi]';
+$lang->copy_link = '[Copia]';
+$lang->selected_mail = 'i messaggi selezionati';
+
+$lang->sort_by_label =  'Ordina per';
+$lang->date_label = 'Data';
+$lang->from_label = 'Da';
+$lang->subject_label = 'Oggetto';
+$lang->size_label = 'Dimensione';
+$lang->to_label = 'A';
+
+$lang->select_all = '[Seleziona tutto]';
+$lang->select_none = '[Annulla Selezione]';
+$lang->empty_trash = '[Elimina i messaggi cancellati]';
+
+$lang->no_subject = '[Nessun Oggetto]';
+$lang->undisclosed_recipients = 'Recipiente non valido';
+$lang->mailbox = 'Cartella';
+
+$lang->message = 'Messaggio';
+$lang->messages = 'Messaggi';
+
+$lang->deletion = 'Cancellazione';
+$lang->deleted = 'Cancellato';
+$lang->undeletion = 'Recupera';
+$lang->undeleted = 'Recuperato';
+$lang->move = '[Muovi]';
+$lang->moved = 'Spostato';
+$lang->copy = '[Copia]';
+$lang->copied = 'Copiato';
+$lang->expunge = 'Spunta';
+$lang->expunged = 'Spuntato';
+
+$lang->reverse_sort = 'Ordine inverso.';
+
+?>

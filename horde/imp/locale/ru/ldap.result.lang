@@ -1,0 +1,28 @@
+<?php
+/*
+ 
+ File: folders.lang
+ $Author: mhardy $
+ $Revision: 1.2.2.1 $
+ $Date: 1999/06/07 20:05:18 $
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+ This language is by K.Karlson <karlson@ncport.ru>
+ 
+ */
+
+
+
+
+$lang = new HordeLocaleLang;
+
+$lang->before_search = 'Сразу после того, как вы зададите параметры и призведете LDAP поиск в этом окне появятся его результаты.';
+
+
+?>

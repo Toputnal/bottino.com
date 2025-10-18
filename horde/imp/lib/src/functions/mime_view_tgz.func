@@ -1,0 +1,23 @@
+function mime_view_tgz ($mime) {
+   global $default;
+   
+   $mime->fetch_contents();
+   $tgz_name = '/tmp/imp.' . date('s') . '__' . md5($mime->contents) . '.tgz';
+   $fh = fopen($tgz_name, 'w');
+   fwrite($fh, imap_base64($mime->contents));
+   fclose($fh);
+   
+   $pipe = popen("$default->path_to_tar tvfz $tgz_name 2>&1", 'r');
+   $data = "<b><u>Query Gzipped Tarball</u></b><br><table><tr><td align=left><pre>";
+   
+   $re = '';
+   while (($rc=fgets($pipe,10)))
+     $re .= $rc;
+   pclose($pipe);
+   
+   $data .= htmlspecialchars($re);
+   $data .= "</pre></td></tr></table>";
+
+   unlink($tgz_name);
+   return $data;
+}

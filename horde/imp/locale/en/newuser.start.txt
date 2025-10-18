@@ -1,0 +1,34 @@
+<b>Logging In</b>
+<p align="justify">
+All sessions begin at the Login screen.  Before you can use any of the webmail features, you must connect to your IMAP account using the username and password assigned to you by your network administrator.
+</p>
+<p align="justify">
+Begin by entering your user and password in the appropriate fields.  You'll then need to select the IMAP mail server to which you'd like to connect.
+</p>
+<p align="justify">
+Once you've filled in these three fields, click the "Login" button to proceed.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>The Mailbox Listing</b>
+<p align="justify">
+The contents of your Inbox folder will be displayed immediately upon logging in.  The Mailbox Listing shows the contents of each message's header (message status, date sent, sender, subject, and size).  Each column has a heading.  Clicking on the heading will cause the listing to be sorted by that column.
+</p>
+<p>
+To view the contents of a message, click on the message's subject.  You'll be taken to the Message screen.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>The Message Screen</b>
+<p align=justify">
+The Message Screen display the contents of the selected message.  From here, you can browse message attachments, reply to the current message, delete the current message, or advance to the next message in your current mailbox.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>The Compose Window</b>
+<p align="justify">
+You can send mail in a variety ways.  You might choose to compose a new message or perhaps to reply to an existing message.  Whichever method you choose, however, will open the standard Compose Window.
+</p>
+<p align="justify">
+The Compose Window allows you to set, among other things, the message recipient's address (who you're sending mail to), the message subject, and the message contents.  Simply fill out the appropriate fields at the top of the window (only the To: address is required, but the Subject: is suggested) and type your message in the large lower field.  Once you've completed entering your message, you may choose to Spell Check your message text.  Once you're done composing your new message, click the "Send" button to send the message to the recipient.
+</p>

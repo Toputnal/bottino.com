@@ -1,0 +1,36 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->alert_no_compose = 'Bemærk venligst, at du kun kan bruge "indsæt"-funktionen, når du står i et nyt besked vindue.';
+
+$lang->no_ldap_server = 'Ingen LDAP server var specificeret.';
+$lang->no_ldap_connection = 'Kunne ikke skabe forbindelse til LDAP Server.';
+$lang->no_ldap_bind = 'Kunne ikke forbinde med LDAP server.';
+
+$lang->too_many_results = 'Der er desværre for mange resultater.  Forsøg venligst at indsnævre søgningen.';
+
+$lang->ldap_add =  ' Tilføj ';
+$lang->ldap_clear = ' Fjern ';
+$lang->ldap_insert = ' Indsæt i til: ';
+$lang->ldap_insertcc = ' Indsæt i Cc: ';
+$lang->ldap_insertbcc = ' Indsæt i Bcc: ';
+$lang->ldap_insertaddr = ' Insert into Contacts ';
+
+$lang->ldap_no_results = 'Ingen passende poster fundet.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'E-Mail Adresse';
+$lang->sn = 'Efternavn';
+$lang->givenname = 'Fornavn';
+$lang->ou = 'Organisatorisk afsnit';
+$lang->cn = 'Navn';
+$lang->begins = 'Begynder med';
+$lang->contains = 'Indeholder';
+$lang->ends = 'Slutter med';
+$lang->is_strict = 'er (bestemt)';
+$lang->is = 'er';
+$lang->sounds = 'Lyder som';
+
+?>

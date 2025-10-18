@@ -1,0 +1,18 @@
+/* make sure the user has a valid login; if so, return an imap stream */
+function validate_login($server, $port, $mailbox, $user, $pass, $flags = '') {
+   global $sidebar;
+   
+   if ($flags)
+     $mbox = @imap_open('{' . "$server:$port" . '}' . $mailbox, $user, $pass, $flags);
+   else
+     $mbox = @imap_open('{' . "$server:$port" . '}' . $mailbox, $user, $pass);
+   
+   if (!$mbox) {
+      if (!isset($sidebar) || !$sidebar) {
+	 header("Location: login.php3?reason=logout");
+	 exit;
+      }
+      exit;
+   }
+   return $mbox;
+}

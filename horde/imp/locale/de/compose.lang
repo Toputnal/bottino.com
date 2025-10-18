@@ -1,0 +1,97 @@
+<?php
+
+/*
+ 
+ File: compose.lang
+ $Author: chuck $
+ $Revision: 1.19.4.1 $
+ $Date: 1999/05/18 21:07:07 $
+ 
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@osmos.ml.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+class ComposeLocaleLang extends HordeLocaleLang {
+   
+   function ComposeLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function forwarded_from ($message_source) {
+      return "----- Weitergeleitete Nachricht von $message_source -----";
+   }
+   
+}
+
+
+$lang = new ComposeLocaleLang();
+require('./config/lang.php3');
+require("./locale/de/openwin.lang");
+
+/* plain strings */
+
+$lang->action_send = 'Abschicken';
+$lang->action_postpone = 'Zur&uuml;ckstellen';
+$lang->action_reply = 'Antworten:';
+$lang->action_reply_all = 'Allen Antworten:';
+$lang->action_forward = 'Weiterleiten:';
+$lang->action_add_attach = 'Erstellen: Anlage hinzugef&uuml;gt...';
+$lang->action_del_attach = 'Erstellen: Anlage gel&ouml;scht...';
+$lang->action_compose = 'Nachricht erstellen';
+$lang->action_bounce = 'Nachricht weitersenden';
+
+$lang->quoting_string = 'Zitiere';
+$lang->date_string = 'Datum';
+$lang->from_string = 'Von';
+$lang->reply_to_string = 'Antwort an';
+$lang->subject_string = 'Betreff';
+$lang->to_string = 'An';
+$lang->cc_string = 'Kopie';
+$lang->bcc_string = 'Bcc';
+$lang->attach_string = 'Anlage';
+$lang->attach_string_plural = 'Anlagen';
+
+$lang->file_name = 'Dateiname';
+$lang->file_size = 'Dateigr&ouml;&szlig;e';
+$lang->total_size = 'Gesamtgr&ouml;&szlig;e';
+$lang->options = 'Optionen';
+$lang->sign_message = 'Nachricht digital signieren?';
+
+$lang->button_attach = 'Attach';
+$lang->button_cancel = 'Nachricht l&ouml;schen';
+$lang->button_delete_attach = 'Anlagen l&ouml;schen';
+$lang->button_spellcheck = 'Rechtschreibung';
+$lang->spell_in=' in';
+$lang->button_postpone = 'Nachricht zur&uuml;ckstellen';
+$lang->button_send = 'Nachricht senden';
+$lang->button_bounce = 'Nachricht weitersenden';
+
+$lang->fwd_string = 'Fwd:';  # sounds funny
+$lang->forward_end_string = 'Ende der weitergeleiteten Nachricht';
+
+$lang->alert_specify_file = 'Dateiname der Anlage ausw&auml;hlen.';
+$lang->alert_select_attach_delete = 'Zu l&ouml;schende Anlagen ausw&auml;hlen.';
+$lang->alert_need_text = 'Leere Nachrichten k&ouml;nnen nicht versandt werden.';
+$lang->alert_no_signing_support = 'Nur Netscape v4.03+ unterst&uuml;tzt digitale Signaturen';
+
+$lang->sig_valid_error = "<h2><font color=red>&Uuml;berpr&uuml;fung der Signatur fehlgeschlagen. </font> Nachricht wurde <u>NICHT</u> verschickt!<h2>";
+$lang->status_bounce_success = 'Nachricht wurde erfolgreich weitergesandt.';
+$lang->status_send_success = 'Nachricht wurde erfolgreich versandt.';
+$lang->status_send_save_error = 'Nachricht wurde erfolgreich versandt, Fehler: speichern nach';
+$lang->status_error_fequired_field = 'Eines oder mehrere obligatorische Felder wurden nicht ausgef&uuml;llt.';
+$lang->status_postpone_error = 'Fehler: Nachricht konnte nicht zur&uuml;ckgestellt werden.';
+$lang->status_message_postponed = 'Nachricht zur&uuml;ckgestellt';
+$lang->status_composition = 'Nachricht erstellen';
+
+$lang->contacts = 'Kontakte';
+
+$lang->alert_attach_file = 'Den Anlage Knopf dr&uuml;cken, um diese Datei anzuh&auml;ngen';
+$lang->alert_need_recipient = 'Sie m&uuml;ssen einen Empf&auml;nger angeben.';
+?>

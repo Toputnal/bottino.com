@@ -1,0 +1,13 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->newuser_title = 'Документация для новичков';
+$lang->intro_title = 'Введение в систему почты';
+
+$lang->header_intro = 'Введение';
+$lang->header_start = 'Для начала';
+$lang->header_entro = 'Заключение';
+$lang->intro_return = 'Вернуться к Входу';
+
+?>

@@ -1,0 +1,24 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->welcome_to_imp		= 'Benvenuto a IMP';
+$lang->javascript_needed	= 'IMP richiede JavaScript per la gestione di alcune funzioni avanzate.';
+$lang->user_name		= 'Username';
+$lang->password			= 'Password';
+$lang->server			= 'Server';
+$lang->server_port		= 'Porta';
+$lang->folders			= 'Cartella';
+$lang->log_in			= 'Login';
+$lang->language                 = 'Lingua';
+
+$lang->login = '';
+$lang->timeout = 'I dati inseriti non sono corretti. Ritenta.';
+$lang->logout = 'Grazie per aver utilizzato questo programma. Se vuoi leggere la tua posta inserisci il tuo Username e la tua Password per effettuare il log in.';
+$lang->nocert = 'Hai bisogno di un certificato valido per accedere a questo sito.';
+
+$lang->newuser_link = 'Introduzione per nuovi utenti';
+$lang->alert_user_pass = 'Inserisci username e password grazie.';
+
+?>

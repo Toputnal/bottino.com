@@ -1,0 +1,18 @@
+/*
+ * Original version posted to the PHP mailing lists 
+ * by Stig Bakken <ssb@guardian.no>
+ */ 
+function object_destructor()
+{
+    reset($GLOBALS);
+    while (list($var, $value) = each($GLOBALS)) {
+        if(is_object(&$value)){
+            $type = @gettype($value->destructor);
+            if($type == 'user function') {
+                $value->destructor();
+            }
+        }
+    }
+}
+
+register_shutdown_function('object_destructor');

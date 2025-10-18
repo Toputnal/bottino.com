@@ -1,0 +1,7 @@
+<!******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************>
+<p align="justify">
+Bienvenido al Programa de correo de Web IMAP (IMP)! A través de la interface intuitiva de IMP, serás capaz de accesar y manejar tu cuenta de correo IMAP usando la simplicidad de un visualizador estandard de Web.
+</p>

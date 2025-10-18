@@ -1,0 +1,124 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->title                = 'IMP - guide d\'installation';
+$lang->local_server         = 'Nom du serveur local';
+$lang->server_specific      = 'Configuration spécifique au serveur';
+$lang->local_server_info    = 'Le vrai nom de cette machine.';
+$lang->setup_title          = 'IMP - Programme d'installation - ';
+
+$lang->cookie_timeout       = 'Délai d\'expiration des cookies';
+$lang->cookie_timout_desc   = 'Durée en secondes avant que les cookies expirent et ne soient plus valides.';
+$lang->session_enabled      = 'Utilisation de sessions';
+$lang->session_timeout      = 'Délai d'expiration des sessions';
+$lang->cookie_config        = 'Configuration des cookies';
+
+$lang->use_database         = 'Utilisation d\'une base de donnéee';
+$lang->database_type        = 'Type de base de donnée';
+$lang->username             = 'nom d'utilisateur';
+$lang->password             = 'mot de passe';
+$lang->db_name              = 'nom de la base de donnée';
+$lang->server_name          = 'Nom du serveur';
+$lang->pref_table           = 'Table des préférences';
+$lang->addr_table           = 'Table des adresses';
+$lang->db_config            = 'Configuration de la base de donnée';
+
+$lang->sendmail             = 'Sendmail';
+$lang->ispell               = 'ISpell';
+$lang->mswordview           = 'MSWordView';
+$lang->gnu_tar              = 'GNU Tar';
+$lang->external_config      = 'Configuration des binaires externes';
+
+$lang->true                 = 'Vrai';
+$lang->false                = 'Faux';
+
+$lang->language_type        = 'Langue par défaut';
+$lang->czech                = 'tchèque';
+$lang->danish               = 'Danois';
+$lang->german               = 'Allemand';
+$lang->english              = 'Anglais';
+$lang->spanish              = 'Espagnol';
+$lang->dutch                = 'Hollandais';
+$lang->french               = 'Français';
+$lang->belgium_dutch        = 'Flamand
+$lang->norwegian            = 'Norvégien';
+$lang->portuguese           = 'Portugais';
+$lang->brazilian_portuguese = 'Portugais brésilien';
+$lang->russian              = 'Russe';
+$lang->swedish              = 'Suédois';
+$lang->slovak               = 'Slovaque';
+$lang->language_config      = 'Configuration de la langue';
+
+$lang->imap_server          = 'Serveur IMPA par défaut';
+$lang->from_address         = 'Adresse d'envoi par défaut';
+$lang->from_addres_desc     = 'L\'adresse qui complète la combinaison nom_d_utilisateur@cette_adresse.';
+$lang->imap_port            = 'Port IMAP par défaut';
+$lang->imap_port_desc       = 'Le port sur lequel le serveur IMAP communique, par exemple 143';
+
+$lang->cyrus_imap_config    = 'Configuration du serveur IMAP cyrus';
+$lang->cyrus_imap           = 'Serveur IMAP cyrus';
+$lang->cyrus_imap_desc      = 'Utilisez vous un serveur IMAP cyrus';
+$lang->pers_folders         = 'Répertoires personnels';
+$lang->pers_folders_desc    = 'Nom des répertoires personnels pour le serveur
+IMAP cyrus';
+
+$lang->mail_folder_config   = 'Configuration des répertoires de mail';
+$lang->folder_root          = 'Racine des répertoires de mail';
+$lang->folder_root_desc     = 'C\'est le chemin où se trouvent vos répertoires de mail. C\est un chemin relatif aux répertoires de vos utilisateurs. Par exemple: mail/';
+$lang->use_imap_sub         = 'Utilisez la souscription IMAP';
+$lang->show_dotfiles        = 'Afficher les fichiers cachés';
+$lang->show_dotfiles_desc   = 'Affiche les fichiers dont le bom commence par un point dans la liste des répertoires de mail.';
+$lang->save_sent            = 'Sauvegarder les mails envoyés';
+$lang->mail_server_config   = 'Configuration du serveur de mail';
+
+$lang->pre_header           = 'Ajouter une entête';
+$lang->pre_header_desc      = 'Ajoute config/header.txt en début de tous les messages sortants.';
+$lang->app_trailer          = 'Ajouter un pied';
+$lang->app_trailer_desc     = 'Ajoute config/trailer.txt en fin de tous les messages sortants.';
+$lang->view_mime            = 'Affiche les textes joints';
+$lang->view_mime_desc       = 'Affiche dans le corps du message les pièces jointes au format texte.';
+$lang->message_config       = 'Configuration des messages';
+
+$lang->new_popup            = 'Alerte sur noveaux messages';
+$lang->new_popup_desc       = 'Autorise ou inhibe l\'affichage d'une fenêtre d'alerte lors de l\'arrivée de nouveaux message.';
+$lang->refresh_delay        = 'Delai de raffraichissement';
+$lang->refresh_delay_desc   = 'Durée en secondes entre deux vérification d'arrivée de nouveaux messages.';
+$lang->new_mail_config      = 'Configuration de la notification de bnouveaux messages';
+
+$lang->reset_form           = 'Vider le formulaire';
+$lang->back                 = 'Précédent';
+$lang->next                 = 'Suivant';
+
+$lang->change_server        = 'Choix du server';
+$lang->change_server_desc   = 'Les utilisateurs ont la possibiité de choisir un serveur IMAP différent.';
+$lang->change_folder        = 'Choix du répertoire';
+$lang->change_folder_desc   = 'Les utilisateurs ont la possibilité de choisir une racine différentes pour leurs répertoires de mail.';
+$lang->change_from          = 'Choix de l'expéditeur';
+$lang->change_from_desc     = 'Les utilisateurs ont la possibilité de déterminer qui envoie le mail. Ne pas utiliser cette option si vous avez une confiance limitée en eux !';
+$lang->change_fullname      = 'Choix du nom complet';
+$lang->change_fullname_desc = 'Les utilisateurs ont la possibilté de changer le nom complet associé à l'expéditeur. Par exemple: Gilles Dupont.';
+$lang->use_ldap             = 'Utilisation de la recherche LDAP';
+$lang->use_ldap_desc        = 'Recherche des adresses au moyen d'un serveur LDAP comme BigFoot.';
+$lang->use_addy             = 'Utilisation du calepin';
+$lang->use_addy_desc        = 'Les utilisateurs ont la possibilité d'utiliser un carnet d\'adresse.';
+$lang->user_ability_config  = 'Configuration des fonctionnalités';
+
+$lang->confirm_write        = 'Confirmez l'écriture de fichier - Voici le contenu de votre fichier defaults.php3.';
+$lang->write                = 'Écrire le fichier';
+
+$lang->root_url             = 'URL de base';
+$lang->root_url_desc        = 'URL de base pour IMP par exemple /cvs/imp';
+$lang->graphics_url         = 'URL de base pour les graphiques';
+$lang->graphics_url_desc    = 'URL de base pour les graphiques d\'IMP, par exemple:  /cvs/imp/graphics ';
+$lang->web_serv_config      = 'Configuration du serveur web';
+
+$lang->config_complete      = 'Configuration terminée !';
+$lang->go_run               = 'Vous devez maintenant lancer les commandes suivantes:';
+$lang->go_run_unix          = 'UNIX :';
+$lang->output               = 'output : ';
+
+$lang->chose_language       = 'Changer la langue de la session';
+$lang->chose_language_desc  = 'Choisissez la langue que vous voulez utiliser pour cette session';
+
+?>

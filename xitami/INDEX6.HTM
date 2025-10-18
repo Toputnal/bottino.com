@@ -1,0 +1,125 @@
+<HTML><HEAD><!--Revised: 18 Apr, 1998 By: Pieter Hintjens-->
+<TITLE>Using SSI and Filters</TITLE></HEAD>
+<BODY BACKGROUND="newstone.gif">
+<TABLE WIDTH=100%><TR><TD ALIGN=LEFT>
+ | <A HREF="http://www.imatix.com/">iMatix home page</A><BR>
+ | <A HREF="index.htm"> Xitami home page</A><BR>
+ | <A HREF="index.htm">&lt;&lt;</A> | <A HREF="index5.htm">&lt;</A>
+ | <A HREF="index7.htm">&gt;</A> | <A HREF="license.htm">&gt;&gt;</A>
+<TD ALIGN=RIGHT>
+<IMG SRC="xitami1.gif" ALT="Xitami" WIDTH=100 HEIGHT=75 ALIGN=RIGHT HSPACE=10>
+<FONT SIZE=4><B>Xitami</B><BR><FONT SIZE=2>Version 2.3a
+</TABLE>
+<HR>
+
+<H2><A NAME="TOC55">Using SSI and Filters</A></H2>
+
+<P>Xitami supports filter programs in Perl, C, or any other language that
+your system supports. A filter program runs when the HTML page is displayed,
+unlike a CGI program, which runs when the user posts data from a HTML form.
+Xitami provides a standard SSI filter (PerlSSI) which requires a Perl
+interpreter. This is not meant for heavy-duty work, but is a good example of
+a filter. (We intend to develop a fast SSI module that will be embedded into
+the server directly.) Another example of a filter program is PHP/FI, which
+Xitami supports.
+
+<P>To add your own filter programs, you add an entry in the [Filter] section
+of the config file. A filter program is invoked whenever a file with the
+appropriate extension is displayed.
+
+<P>Filter programs need to respect the rules for CGI programs. That is, they
+should generate the same type of header (Content-Type: text/html). Filter
+programs also get the standard CGI environment, and are subject to the CGI
+timeouts and other constraints set in the [CGI] section.
+
+<H3><A NAME="TOC56">The SSI Filter</A></H3>
+
+<P>SSI (server-side includes) is a fairly standard syntax which you can read
+about on the <A HREF="http://hoohoo.ncsa.uiuc.edu/docs/tutorials/includes.html">NCSA site</A>. We implemented all the common SSI tags in
+the PerlSSI filter. To use this, you need Perl on your system (it should be
+on the PATH). The PerlSSI filter is slow, and meant as a work-around until
+we implement SSI the correct way, in the server itself. The PerlSSI filter
+is located in the Xitami directory itself. To run it, you must have Perl
+installed. The requirements for this filter are the same as for a Perl CGI
+program.
+
+<P>By default, Xitami recognises any document with extension '.ssi',
+'.shtm', or '.shtml' as an SSI document. This is defined in the [Filters]
+section of the configuration files.
+
+<P>The SSI documents are placed in the normal web pages directory, and are
+recognised purely by their extension, not the path.
+
+<P>Xitami supports these SSI tags:
+<TABLE>
+<TR><TH>Element syntax:<TH>Effect:
+<TR><TD>#config errmsg="<I>text</I>"
+    <TD>Specify the SSI error message.
+<TR><TD>#config sizefmt="<I>format</I>"
+    <TD>Specify whether file sizes are shown in full, or abbreviated.  Use
+    the format 'abbrev' to show abbreviated sizes.
+<TR><TD>#config timefmt="<I>format</I>"
+    <TD>Specify the format used for file times.  By default this is:
+    "%A, %d-%b-%y %H:%M:%S %Z".  Note: the current implementation of SSI
+    ignores the timefmt, and always uses the default time format.
+<TR><TD>#echo var="<I>variable</I>"
+    <TD>Output the value of the specified variable.  Xitami recognises these
+    variables: DOCUMENT_NAME, DOCUMENT_URI, DATE_GMT, DATE_LOCAL,
+    LAST_MODIFIED, and any environment variable (including the standard CGI
+    environment variables).
+<TR><TD>#exec cgi="<I>pathname</I>"
+    <TD>Outputs the result of the CGI program, which must be in the CGI
+    binary directory (it cannot be on a CGI alias directory).  Note that the
+    CGI program runs in the main Xitami directory.
+<TR><TD>#exec cmd="<I>command</I>"
+    <TD>Executes a native command and includes the output of this command.
+    Note that the command runs in the main Xitami directory.  This SSI
+    command is only accepted if the environment variable SSI_INSECURE is set
+    to 'yes'.
+<TR><TD>#include virtual="<I>filename</I>"
+    <TD>Includes the contents of the specified URI, which is assumed to be
+    within the webpages root.  Note that aliases are not supported in the
+    current implementation.
+<TR><TD>#include file="<I>filename</I>"
+    <TD>Includes the contents of the specified file, which may be anywhere
+    in the file system space.
+<TR><TD>#flastmod {virtual|file}="<I>filename</I>"
+    <TD>Outputs the time that the specified file was last modified.  The
+    file can be a URI within the webpages root, or an absolute filename,
+    depending on whether 'virtual' or 'file' is specified.
+<TR><TD>#fsize {virtual|file}="<I>filename</I>"
+    <TD>Outputs the size of the specified URL or file, using the sizefmt.
+</TABLE>
+
+<P>With a small knowledge of Perl, you can easily modify the Perlssi filter
+to add support for other tags.
+
+
+<HR><TABLE WIDTH=100%><TR><TD ALIGN=LEFT WIDTH=60%>
+ | <A HREF="index.htm">&lt;&lt;</A> | <A HREF="index5.htm">&lt;</A>
+ | <A HREF="index7.htm">&gt;</A> | <A HREF="license.htm">&gt;&gt;</A>
+<BR><FONT SIZE=2>
+| <A HREF="index.htm">Welcome To Xitami</A>
+| <A HREF="index1.htm">Table Of Contents</A>
+| <A HREF="index2.htm">Installing Xitami</A>
+| <A HREF="index3.htm">Administration</A>
+| <A HREF="index4.htm">Configuration</A>
+| <A HREF="index5.htm">Using CGI</A>
+| <EM>Using SSI and Filters</EM>
+| <A HREF="index7.htm">Image Maps</A>
+| <A HREF="index8.htm">Virtual Hosting</A>
+| <A HREF="index9.htm">The FTP service</A>
+| <A HREF="index10.htm">A Beginner's Guide</A>
+| <A HREF="index11.htm">FAQ</A>
+| <A HREF="index12.htm">Writing Web Server Extension (WSX) Agents</A>
+| <A HREF="index13.htm">Extending Xitami with External Peer Processes</A>
+| <A HREF="index14.htm">Technical Implementation</A>
+| <A HREF="index15.htm">Getting Support</A>
+| <A HREF="index16.htm">Release History</A>
+| <A HREF="license.htm">License Agreement</A>
+<TD ALIGN=RIGHT NOWRAP>
+<A HREF="/index.htm">
+<IMG SRC="im0096c.gif" WIDTH=96 HEIGHT=36 ALT="iMatix" BORDER=0>
+</A>
+<BR><FONT SIZE=2>Copyright &#169; 1996-97 iMatix</TABLE>
+</BODY></HTML>

@@ -1,0 +1,24 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->welcome_to_imp		= 'Velkomen til IMP';
+$lang->javascript_needed	= 'IMP krev JavaScript for for at enkelte funksjonar skal fungere.';
+$lang->user_name		= 'Brukernamn';
+$lang->password			= 'Passord';
+$lang->server			= 'Tenar';
+$lang->server_port		= 'Port';
+$lang->folders			= 'Mappe';
+$lang->log_in			= 'logg inn';
+$lang->language                 = 'Språk';
+
+$lang->login = '';
+$lang->timeout = 'Du har anten oppgitt feil brukarnamn/passord eller feil tenar. Vennlegast prøv igjen.';
+$lang->logout = 'Du er no logga ut av IMP. Takk for at du brukte systemet. Om du ønskar å logge inn på nytt, kan du nytte skjemaet under.';
+$lang->nocert = 'You need a valid client certificate in order to access this site.';
+
+$lang->newuser_link = 'Introduksjon til nye brukarar';
+$lang->alert_user_pass = 'Vennlegast oppgi brukarnamnet og passordet ditt.';
+
+?>

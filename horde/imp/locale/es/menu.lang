@@ -1,0 +1,27 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+$lang = new HordeLocaleLang();
+require('./locale/es/openwin.lang');
+
+$lang->login_again = 'Por favor inicia sesión nuevamente';
+$lang->contacts = 'Contactos';
+$lang->login = 'Iniciar sesión';
+$lang->check_inbox = 'Checar correo';
+$lang->compose = 'Mensaje nuevo';
+$lang->folders = 'Carpetas';
+$lang->manage_files = 'Administrar archivos';
+$lang->prefs = 'Preferencias';
+$lang->view_log = 'Ver log';
+$lang->logout = 'Salir de sesión';
+$lang->faq = 'FAQ';
+$lang->ldap_search = 'Búsqueda LDAP';
+$lang->problem = '¿Problemas?';
+$lang->signup = 'Registrate';
+$lang->horde = 'Horde';
+
+?>

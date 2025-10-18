@@ -1,0 +1,25 @@
+/* written by Richard Lynch: <lynch@lscorp.com> */
+function textwrap($text, $wrap=80, $break="\n") {
+   $len = strlen($text);
+   if ($len > $wrap) {
+      $result = '';
+      $lastWhite = 0;
+      $lastChar = 0;
+      $lastBreak = 0;
+      
+      while ($lastChar < $len) {
+	 $char = substr($text, $lastChar, 1);
+	 if (($lastChar - $lastBreak > $wrap) && ($lastWhite > $lastBreak)) {
+	    $result .= substr($text, $lastBreak, ($lastWhite - $lastBreak)) . $break;
+	    $lastChar = $lastWhite + 1;
+	    if (substr($text, $lastChar, 1) == $break) $lastChar++;
+	    $lastBreak = $lastChar;
+	 }
+	 
+	 if ($char == ' ' || $char == chr(13) || $char == chr(10)) { $lastWhite = $lastChar; }
+	 $lastChar = $lastChar + 1;
+      }
+      return($result . substr($text, $lastBreak));
+   }
+   else { return($text); }
+}

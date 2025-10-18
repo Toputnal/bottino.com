@@ -1,0 +1,2 @@
+/* Define IMP_LIB */
+define( "IMP_LIB",           1 );

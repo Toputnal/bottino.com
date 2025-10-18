@@ -1,0 +1,18 @@
+function imp_get_signature ($user, $server) {
+   /*   global $imp_db, $db_server, $db_user, $db_pass, $pref_table; */
+   global $default;
+   
+   if(!imp_check_prefs($user,$server)) return false;
+   
+   /* post: returns the signature for the database key $user@$server
+    (a string), or false on failure.
+    */
+   
+   if (!($db = mysql_pconnect($default->db_server_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($imp = mysql_select_db($default->db_name, $db))) { return false; }
+   if (!($result = mysql_db_query($default->db_name, "select sig from $default->db_pref_table where user='$user@$server'", $db))) { return false; }
+   if (mysql_num_rows($result)>0)
+     return(mysql_result($result, 0, 0));
+   else
+     return false;
+}

@@ -1,0 +1,3 @@
+<p align="justify">
+Welcome to the IMAP webMail Program (IMP)!  Through IMP's intuitive interface, you'll be able to access and manage your IMAP mail account using the simplicity of a standard web browser.
+</p>

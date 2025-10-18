@@ -1,0 +1,134 @@
+<?php
+/*
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+$lang = new HordeLocaleLang();
+
+$lang->title                = 'IMP Setup Wizard Step';
+$lang->local_server         = 'Name des lokalen Servers';
+$lang->server_specific      = 'Server-spezifische Konfiguration';
+$lang->local_server_info    = 'Der eigentliche Servername dieser Maschine.';
+$lang->setup_title          = 'IMP Setup Programm - ';
+
+$lang->cookie_timeout       = 'Cookie Lebensdauer';
+$lang->cookie_timout_desc   = 'Zeit in Sekunden bevor das Cookie ung&uum;ltig wird.';
+$lang->session_enabled      = 'Session eingeschaltet';
+$lang->session_timeout      = 'Session Lebensdauer';
+$lang->cookie_config        = 'Cookie Konfiguration';
+
+$lang->use_database         = 'Datenbank benutzen';
+$lang->database_type        = 'Datenbank-Typ';
+$lang->username             = 'Benutzer Name';
+$lang->password             = 'Passwort';
+$lang->db_name              = 'Datenbank Name';
+$lang->server_name          = 'Server Name';
+$lang->pref_table           = 'Tabelle f&uuml;r Einstellungen';
+$lang->addr_table           = 'Adressen-Tabelle';
+$lang->db_config            = 'Datenbank Konfiguration';
+
+$lang->sendmail             = 'Sendmail';
+$lang->ispell               = 'ISpell';
+$lang->mswordview           = 'MSWordView';
+$lang->gnu_tar              = 'GNU Tar';
+$lang->external_config      = 'Konfiguration externer Programme';
+
+$lang->true                 = 'Ja';
+$lang->false                = 'Nein';
+
+$lang->language_type        = 'Default Sprache';  # sounds funny
+$lang->czech                = 'Tschechisch';
+$lang->danish               = 'D&auml;nisch';
+$lang->german               = 'Deutsch';
+$lang->english              = 'Englisch';
+$lang->spanish              = 'Spanisch';
+$lang->dutch                = 'Holl&auml;isch';
+$lang->french               = 'Franz&ouml;sich';
+$lang->belgium_dutch        = 'Belgium Dutch'; # sounds funny
+$lang->norwegian            = 'Norwegisch';
+$lang->portuguese           = 'Portugiesisch';
+$lang->brazilian_portuguese = 'Brasilianisch';
+$lang->russian              = 'Russisch';
+$lang->swedish              = 'Schwedisch';
+$lang->slovak               = 'Slowakisch';
+$lang->language_config      = 'Sprach-Konfiguration';
+
+$lang->imap_server          = 'Default IMAP Server';
+$lang->from_address         = 'Default Absenderadresse anh&auml;ngen';
+$lang->from_addres_desc     = 'Der Adressteil, der eine username@host Kombination vervollst&auml;ndigt.';  # sounds funny
+$lang->imap_port            = 'Default IMAP Port';
+$lang->imap_port_desc       = 'Der Port, unter dem der IMAP Server antwortet, z.B. 143';
+
+$lang->cyrus_imap_config    = 'Cyrus IMAP Konfiguration';
+$lang->cyrus_imap           = 'Cyrus IMAP Server';
+$lang->cyrus_imap_desc      = 'Benutzen Sie einen Cyrus IMAP Server';
+$lang->pers_folders         = 'Pers&ouml;nliche Ordner';
+$lang->pers_folders_desc    = 'Name des pers&ouml;nlichen Cyrus IMAP Ordners';  # sounds funny
+
+$lang->mail_folder_config   = 'Mail Ordner Konfiguration';
+$lang->folder_root          = 'Mail Folder Root';
+$lang->folder_root_desc     = 'Das Unterverzeichnis, in dem Ihre Mail Ordner sind, relativ zu Ihrem Benutzer-Directory. Z.B. mail/';
+$lang->use_imap_sub         = 'IMAP Subscribe benutzen';
+$lang->show_dotfiles        = 'Punkt-Dateien anzeigen';
+$lang->show_dotfiles_desc   = 'Dateien, die mit einem Punkt anfange, anzeigen?';
+$lang->save_sent            = 'Versandte Mail speichern';
+$lang->mail_server_config   = 'Mail Server Konfiguration';
+
+$lang->pre_header           = 'Kopfzeile einf&uuml;gen';
+$lang->pre_header_desc      = 'F&uuml; den Inhalt der Datei config/header.txt in jede versandte Nachricht ein.';
+$lang->app_trailer          = 'Fusszeile anh&auml;ngen';
+$lang->app_trailer_desc     = 'H&auml;ngt den Inhalt der Datei config/trailer.txt an jede versandte Nachricht an.';
+$lang->view_mime            = 'MIME Text anzeigen';
+$lang->view_mime_desc       = 'MIME Text im Hauptfenster anzeigen.';
+$lang->message_config       = 'Konfiguration des Nachrichtenfensters';
+
+$lang->new_popup            = 'Neue Mail Popup';
+$lang->new_popup_desc       = 'Schaltet das refresh des Neue Nachrichten Popups ein/aus.';
+$lang->refresh_delay        = 'Refresh Verz&ouuml;gerung';
+$lang->refresh_delay_desc   = 'Die Zeit in Sekunden zwischen Checks f&uuml;r neue Mail. Zeigt neu angekommen Mail an.';
+$lang->new_mail_config      = 'Konfiguration der Benachrichtigung &uuml;ber neue Mail';
+
+$lang->reset_form           = 'Formular zur&uuml;cksetzen';
+$lang->back                 = 'Zur&uuml;ck';
+$lang->next                 = 'Weiter';
+
+$lang->change_server        = 'Server &auml;ndern';
+$lang->change_server_desc   = 'Benutzer kann einen anderen IMAP Server angeben.';
+$lang->change_folder        = 'Ordner &auml;ndern';
+$lang->change_folder_desc   = 'Benutzer kann ein anderes Verzeichnis mit IMAP Ordnern angeben.';
+$lang->change_from          = 'Absender &auml;ndern';
+$lang->change_from_desc     = 'Benutzer kann seine Absenderadresse selbst angeben. Benutzen Sie dies nicht, wenn Sie ihren Benutzern nicht vertrauen, keine gef&auml;lschten Absender zu verwenden.';
+$lang->change_fullname      = 'Name &auml;ndern';
+$lang->change_fullname_desc = 'Benutzer kann den Absendernamen selbst angeben, z.B. Johann Schmid.';
+$lang->use_ldap             = 'LDAP Suche verwenden';
+$lang->use_ldap_desc        = 'Adressen in LDAP Servern wie BigFoot suchen.';
+$lang->use_addy             = 'Adressbuch verwenden';
+$lang->use_addy_desc        = 'Benutzer kann ein Adressbuch verwenden.';
+$lang->user_ability_config  = 'Konfiguration der erlaubten Benutzerfunktionen';
+
+$lang->confirm_write        = 'Best&auml;tigen Sie, dass die Konfigurationsdatei abgespeichert werden soll - Ihr  defaults.php3 wird wie folgt aussehen.';
+$lang->write                = 'Datei abspeichern';
+
+$lang->root_url             = 'Root Base URL';
+$lang->root_url_desc        = 'Base Url f&uuml;r imp,  z.B. /cvs/imp';
+$lang->graphics_url         = 'Grafik Base URL';
+$lang->graphics_url_desc    = 'Base Url f&uuml;r imps Grafikdateien, z.B. /cvs/imp/graphics ';
+$lang->web_serv_config      = 'Web Server Konfiguration';
+
+$lang->config_complete      = 'Konfiguration beendet!';
+$lang->go_run               = 'Sie m&uuml;ssen noch das folgende Programm ausf&uuml;hren:';
+$lang->go_run_unix          = 'Unter UNIX:';
+$lang->output               = 'Ausgabe : ';
+
+$lang->chose_language       = 'Session Sprache &auml;ndern';
+$lang->chose_language_desc  = 'Bitte w&auml;hlen Sie die Sprache f&uuml;r diese Sitzung';
+
+?>

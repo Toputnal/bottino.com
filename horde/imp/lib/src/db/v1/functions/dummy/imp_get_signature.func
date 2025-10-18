@@ -1,0 +1,5 @@
+function imp_get_signature ($user, $server) {
+   return false;
+}
+
+

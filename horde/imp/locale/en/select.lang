@@ -1,0 +1,9 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+
+$lang->select_title = 'IMP Folder Select';
+$lang->open_folder = 'Open this folder:';
+
+?>

@@ -1,0 +1,21 @@
+<?php
+
+/*
+ 
+ File: select.lang
+ $Author: rkrusty $
+ $Revision: 1.3.2.1 $
+ $Date: 1999/05/12 01:02:34 $
+ 
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+ 
+ */
+
+$lang = new HordeLocaleLang();
+
+
+$lang->select_title = 'IMP - Výber prieèinka';
+$lang->open_folder = 'Otvori&#357; tento prieèinok:';
+
+?>

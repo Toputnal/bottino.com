@@ -1,0 +1,77 @@
+<?php
+
+class ComposeLocaleLang extends HordeLocaleLang {
+   
+   function ComposeLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+
+   function forwarded_from ($message_source) {
+      return "----- Pøeposlat zprávu od $message_source -----";
+   }
+   
+}
+
+
+$lang = new ComposeLocaleLang();
+require('./config/lang.php3');
+require("./locale/cs/openwin.lang");
+/* plain strings */
+
+$lang->action_send = 'Poslat zprávu';
+$lang->action_postpone = 'Odlo¾it zprávu';
+$lang->action_reply = 'Odpovìdìt:';
+$lang->action_reply_all = 'Odpovìdìt v¹em:';
+$lang->action_forward = 'Pøeposlat:';
+$lang->action_add_attach = 'Pøidána pøíloha...';
+$lang->action_del_attach = 'Pøíloha odstranìna...';
+$lang->action_compose = 'Vytvoøit zprávu';
+$lang->action_bounce = 'Pøeposlat zprávu (bez úprav)';
+
+$lang->quoting_string = 'Citace';
+$lang->date_string = 'Datum';
+$lang->from_string = 'Od';
+$lang->reply_to_string = 'Odpovìdìt';
+$lang->subject_string = 'Pøedmìt';
+$lang->to_string = 'Komu';
+$lang->cc_string = 'Kopie';
+$lang->bcc_string = 'Skrytá kopie';
+$lang->attach_string = 'Pøíloha';
+$lang->attach_string_plural = 'Pøílohy';
+
+$lang->file_name = 'Jméno souboru';
+$lang->file_size = 'Velikost souboru';
+$lang->total_size = 'Celková velikost';
+$lang->options = 'Mo¾nosti';
+$lang->sign_message = 'Digitálnì podepsat zprávu?';
+
+$lang->button_attach = 'Pøidat';
+$lang->button_cancel = 'Zru¹it zprávu';
+$lang->button_delete_attach = 'Odstranit pøílohu';
+$lang->button_spellcheck = 'Kontrola pravopisu';
+$lang->spell_in=' v';
+$lang->button_postpone = 'Odlo¾it zprávu';
+$lang->button_send = 'Poslat zprávu';
+$lang->button_bounce = 'Pøeposlat zprávu (bez úprav)';
+
+$lang->fwd_string = 'Fwd:';
+$lang->forward_end_string = 'Konec pøeposlané zprávy';
+
+$lang->alert_specify_file = 'Musíte vybrat soubor k pøidání.';
+$lang->alert_select_attach_delete = 'Musíte vybrat zprávu (zprávy) ke smazání.';
+$lang->alert_need_text = 'Napi¹te nìjaký text, ne¾ po¹lete zprávu.';
+$lang->alert_no_signing_support = 'Podpisování je podporováno jen v Netscape v4.03 a novìj¹ím';
+
+$lang->sig_valid_error = "<h2><font color=red>Nepodaøilo se ovìøit podpis.</font> Zpráva <u>NEBYLA</u> poslána!<h2>";
+$lang->status_bounce_success = 'Zpráva úspì¹nì pøeposlána.';
+$lang->status_send_success = 'Zpráva úspì¹nì poslána.';
+$lang->status_send_save_error = 'Zpráva úspì¹nì poslána, CHYBA: nepodaøilo se ulo¾it do';
+$lang->status_error_fequired_field = 'Jedna nebo více polo¾ek nevyplnìno.';
+$lang->status_postpone_error = 'Chyba: Zprávu je nepodaøilo odlo¾it';
+$lang->status_message_postponed = 'Zpráva odlo¾ena';
+$lang->status_composition = 'Psaní zprávy';
+
+$lang->contacts = 'Kontakty';
+
+$lang->alert_attach_file = 'Stisknìte tlaèítko Pøidat k pøidání tohoto souboru';
+?>

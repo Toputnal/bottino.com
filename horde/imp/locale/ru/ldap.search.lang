@@ -1,0 +1,56 @@
+<?php
+/*
+ 
+ File: folders.lang
+ $Author: mhardy $
+ $Revision: 1.4.2.1 $
+ $Date: 1999/06/07 20:05:18 $
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+ This language is by K.Karlson <karlson@ncport.ru>
+ 
+ */
+
+
+$lang = new HordeLocaleLang;
+
+$lang->alert_no_compose = 'Пожалуйста запомните, что вы можете использовать функцию "Вставить" только когда вы находись в окне создания.';
+
+$lang->no_ldap_server = 'LDAP сервер не был указан.';
+$lang->no_ldap_connection = 'Не могу установить соединение с LDAP сервером.';
+$lang->no_ldap_bind = 'Не могу подсоединиться к LDAP серверу.';
+
+$lang->too_many_results = 'Извините, слишком много результатов. Попробуйте сузить диапазоны поиска.';
+
+$lang->ldap_add = ' Добавить ';
+$lang->ldap_clear = ' Очистить ';
+$lang->ldap_insert = ' Вставить ';
+$lang->ldap_insertcc = ' Insert into Cc: ';
+$lang->ldap_insertbcc = ' Insert into Bcc: ';
+$lang->ldap_insertaddr = ' Insert into Contacts ';
+
+$lang->ldap_no_results = 'Подходящих ответов не найдено.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'E-Mail адрес';
+$lang->sn = 'Фамилия';
+$lang->givenname = 'Имя';
+$lang->ou = 'Organizational Unit';
+$lang->cn = 'Имя';
+$lang->begins = 'начинается с';
+$lang->contains = 'содержит';
+$lang->ends = 'кончается на';
+$lang->is_strict = 'является (строгий поиск)';
+$lang->is = 'есть';
+$lang->sounds = 'звучит как';
+
+
+
+?>

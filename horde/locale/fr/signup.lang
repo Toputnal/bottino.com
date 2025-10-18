@@ -1,0 +1,26 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->welcome_to_imp		= 'Bienvenue sur IMP';
+$lang->user_name		= 'Nom du compte';
+$lang->user_name1               = 'Premier choix';
+$lang->user_name2               = 'Second choix';
+$lang->user_name3               = 'Troisième choix';
+$lang->password			= 'Mot de passe';
+$lang->password1                = 'Saisissez votre mot de passe';
+$lang->password2                = 'Re-saisissez votre mot de passe';
+$lang->sign_up                  = 's\'inscrire';
+$lang->email			= 'Adresse mail';
+$lang->real_name                = 'Votre vrai nom';
+$lang->imp_signup               = 'Inscrivez vous pour un compte';
+$lang->personal_info            = 'Informations personneles';
+$lang->alert                    = 'Merci de remplir tous les champs';
+$lang->alert_pass               = 'Les mots de passe diffèrent';
+$lang->button_signup            = 'Soumettre votre inscription';
+$lang->button_cancel_signup     = 'Abandonner l\'inscription';
+$lang->status_send_success      = 'Inscription envoyée avec succés';
+$lang->signup = '';
+$lang->intro  = 'Pour obtenir un compte, vous devez nous fournir quelques informations. Merci d\'être patient, il nous faudra quelques temps pour le préparer. Vous recevrez une confirmation par e-mail lorsque celui-ci sera prêt.';
+
+?>

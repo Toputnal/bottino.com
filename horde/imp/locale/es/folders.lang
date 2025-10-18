@@ -1,0 +1,46 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 11/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+$lang = new HordeLocaleLang();
+
+$lang->delete_folder_error = '<tr><th colspan=5>Ocurrió un error; la carpeta no fué borrado.</th></tr>';
+$lang->unsub_folder_error = '<tr><th colspan=5>Ocurrió un error; la carpeta no fué desubscrita.</th></tr>';
+$lang->create_folder_error = '<tr><th colspan=5>Ocurrió un error; la nueva carpeta no fué creada.</th></tr>';
+$lang->subscribe_folder_error = '<tr><th colspan=5>Ocurrió un error; la carpeta no fué subscritia.</th></tr>';
+$lang->rename_folder_error = '<tr><th colspan=5>Ocurrió un error; la carpeta no fué renombrada.</th></tr>';
+$lang->none_selected = '<tr><th colspan=5>Ocurrió un error; ningúna carpeta fué seleccionada.</th></tr>';
+
+$lang->folders_title = 'Carpetas de Correo';
+$lang->confirm_delete = 'Eliminando una carpeta borrará todos los mensajes que puedan existir en ella.\n¿Estás seguro de que quieres hacerlo?';
+
+$lang->subscribe_label = 'Manejar subscripciones a carpetas';
+$lang->rename_label = 'Renombrar carpeta';
+$lang->delete_label = 'Eliminar carpeta';
+$lang->create_label = 'Crear carpeta';
+$lang->unsub_label = 'Desubscribirse de una carpeta';
+
+$lang->available = 'Carpetas Disponibles:';
+$lang->selected = 'Carpetas seleccionadas:';
+$lang->add_caption = "Agregar carpeta";
+$lang->remove_caption = "Borrar carpeta";
+
+$lang->unsub = 'Desubscribir';
+$lang->subscribe = 'Subscribir';
+$lang->rename = 'Carpeta original:';
+$lang->renameTo = 'Nuevo nombre:';
+$lang->delete = 'Carpeta:';
+$lang->create = 'Carpeta:';
+
+$lang->unsub_button = ' Desubscribir carpeta ';
+$lang->subscribe_button = ' Subscribir carpeta ';
+$lang->rename_button = ' Renombrar carpeta ';
+$lang->delete_button = ' Eliminar carpeta ';
+$lang->create_button = ' Crear carpeta ';
+
+// must start with at least five (5) hyphens (-)
+$lang->select_spacer = '------------------------------';
+?>

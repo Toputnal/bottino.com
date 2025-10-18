@@ -1,0 +1,22 @@
+/*
+ * Replace %ENV_NAME% in string with the respective environmental
+ * variable
+ */
+function set_env_in_string($text) {
+    
+    /* skip any comment lines */
+    if(ereg("([^#]*)#.*", $text, $regs)) {
+	$text = $regs[1];
+
+	/* If there was something before the comment, make it a complete line */
+	if(strlen($text) > 0) {
+	    $text = $text . "\n";
+	}
+    }
+
+    /* replace the strings that are there */
+    while(ereg("%([A-Za-z_]+)%", $text, $regs)) {
+	$text = ereg_replace( "%([A-Za-z_]+)%", getenv($regs[1]), $text );
+    }
+    return $text;
+}

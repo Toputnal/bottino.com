@@ -1,0 +1,18 @@
+<?php
+
+include( './docs_defs.inc' );
+
+$title         = 'HordeDb - Documentation';
+$description   = 
+'HordeDb is the base level class used within the database interface,
+driver system.
+';
+
+$tmp_obj = new MemberVar();
+
+include( './docs.inc' );
+?>
+
+<member_vars>
+user_name[|]var[|]Database username.
+</member_vars>

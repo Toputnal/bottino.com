@@ -1,0 +1,10 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->spelling_title = 'Staveforslag til besked';
+$lang->select_lang_for_ispell = 'Sprog';
+
+$lang->no_errors = 'Ingen stavefejl.';
+?>

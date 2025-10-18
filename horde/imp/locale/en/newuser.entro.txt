@@ -1,0 +1,3 @@
+<p align="justify">
+This has hopefully given you a general understanding of how to web mail interface works.  You'll surely become comfortable with it after seeing how easy and convenient it is for reading and sending mail, as well as managing your IMAP mail account.
+</p>

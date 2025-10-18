@@ -1,0 +1,28 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+class StatusLocaleLang extends HordeLocaleLang {
+   
+   function StatusLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function mailbox_status ($message, $unread, $recent) {
+      return "$message&nbsp;&nbsp;|&nbsp;&nbsp;$unread nuevos, $recent recientes";
+   }
+   
+}
+
+
+$lang = new StatusLocaleLang();
+
+
+$lang->status_title = 'Barra de estado';
+$lang->newmail_msg = 'Tienes correo!';
+$lang->login_msg = 'Bienvenido a IMP. Favor de iniciar sesión.';
+
+?>

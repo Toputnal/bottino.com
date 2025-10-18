@@ -1,0 +1,28 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->welcome_to_horde		= 'welcome to HORDE';
+$lang->user_name		= 'Desired Username';
+$lang->user_name1               = 'First Choice';
+$lang->user_name2               = 'Second Choice';
+$lang->user_name3               = 'Third Choice';
+$lang->password			= 'Desired Password';
+$lang->password1                = 'Enter Password';
+$lang->password2                = 'Re-Enter Password';
+$lang->sign_up                  = 'signup';
+$lang->email			= 'Email Address';
+$lang->real_name                = 'Real Name';
+$lang->horde_signup             = 'Signup for an account';
+$lang->personal_info            = 'Personal Information';
+$lang->alert                    = 'Please fill out all items';
+$lang->alert_pass               = 'Passwords do not match';
+$lang->button_signup            = 'Submit Registration';
+$lang->button_cancel_signup     = 'Cancel Registration';
+$lang->status_send_success      = 'Registration Sent Successfully';
+$lang->signup = '';
+$lang->intro  = 'In order to obtain an account here,  you will need to provide us with some information.  We will need each of the following bits of information in order to create your account.  Please note it will take a bit for us to setup your account.  You will receive email confirmation when your account is setup.';
+$lang->signup_subject            = '[Horde Signup] ';
+$lang->signup_message            = 'Online Registration Form Results';
+
+?>

@@ -1,0 +1,37 @@
+<?php
+/*
+folders.help
+
+This is the help for the folders screen.
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+
+*/
+$help->add(
+	FOLDERS_HELP_SUBSCRIBE,
+	'Pripoji&#357;',
+	'Táto vo&#318;ba Vám umo&#382;ní pripoji&#357; sa k prieèinoku vzdialeného IMAP mail servera. To je u&#382;itoèné pri triedení Va&#353;ej po&#353;ty pod&#318;a kategórí a uchovávaní správ v oddelených prieèinkoch. Na to mô&#382;ete pou&#382;i&#357; na strane servera nástroj ako napr. procmail alebo maildrop. S ïal&#353;ími informáciami týkajúcimi sa triedenia do&#353;lej po&#353;ty kontaktujte správcu Vá&#353;ho po&#353;tového servera.'
+
+);
+$help->add(
+	FOLDERS_HELP_UNSUBSCRIBE,
+	'Odpoji&#357;',
+	'Táto vo&#318;ba Vám umo&#382;ní odpoji&#357; sa od prieèinku vzdialeného mail servera.'
+);
+$help->add(
+	FOLDERS_HELP_CREATE,
+	'Vytvori&#357;',
+	'Táto vo&#318;ba Vám umo&#382;ní vytvori&#357; nový prieèinok na vzdialenom mail serveri.'
+);
+$help->add(
+	FOLDERS_HELP_RENAME,
+	'Premenova&#357;',
+	'Táto vo&#318;ba Vám umo&#382;ní premenova&#357; existujúci prieèinok na vzdialenom mail serveri.'
+);
+$help->add(
+	FOLDERS_HELP_DELETE,
+	'Zmaza&#357;',
+	'Táto vo&#318;ba Vám umo&#382;ní zmaza&#357; existujúci prieèinok na vzdialenom mail serveri.'
+);
+?>

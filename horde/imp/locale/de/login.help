@@ -1,0 +1,43 @@
+<?php
+/*
+login.help
+
+This is the help for the login screen.
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+*/
+$help->add(
+	LOGIN_HELP_USERNAME,
+	'Benutzername',
+	'Dies ist der Benutzername, der Sie gegen&uuml;ber dem horde System identifiziert, z.B. "jorcutt"'
+);
+$help->add(
+	LOGIN_HELP_PASSWORD,
+	'Passwort',
+	'Dies ist das "geheime" Wort, das Ihren Zugang vor anderen sch&uuml;tzt. Achten Sie darauf, dass niemand anderer es erf&auml;hrt'
+);
+$help->add(
+	LOGIN_HELP_SERVER,
+	'Server',
+	'Dies ist der entfernte Server, der Ihre IMAP Mail verwaltet. Der "port" gibt die Port Adresse an, auf welcher der IMAP Daemon wartet - meist 143'
+);
+$help->add(
+	LOGIN_HELP_FOLDERS,
+	'Verzeichnis',
+	'Achtung: Unter "Verzeichnis" werden alle Nachrichten abgelegt,	<b><i>relativ zu Ihrem Home-Directory. </i></b> Sind Ihre Nachrichten z.B. in $HOME/Mail/ abgelegt, dann brauchen Sie lediglich Mail/ als "Verzeichnis" einzugeben (Achtung, Unix Systeme unterscheiden zwischen Gro&szlig;- und Kleinschreibung).'
+);
+$help->add(
+        LOGIN_HELP_LANGUAGE,
+        'Sprache',
+        'Damit w&auml;hlen Sie die Sprache f&uuml;r die IMP Sitzung.'
+);
+
+?>

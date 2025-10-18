@@ -1,0 +1,93 @@
+<?php
+
+/*
+ 
+ File: compose.lang
+ $Author: chuck $
+ $Revision: 1.21.2.2 $
+ $Date: 1999/05/18 21:07:13 $
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@osmos.ml.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+class ComposeLocaleLang extends HordeLocaleLang {
+   
+   function forwarded_from ($message_source) {
+      return "----- Message restransmis par $message_source -----";
+   }
+   
+}
+
+
+$lang = new ComposeLocaleLang;
+
+require('./config/lang.php3');
+//require('./locale/fr/lang.lang');
+require("./locale/fr/openwin.lang");
+
+/* plain strings */
+  
+$lang->action_send = 'Envoyer le Message';
+$lang->action_postpone = 'Différer l\'envoi';
+$lang->action_reply = 'Répondre:';
+$lang->action_reply_all = 'Répondre à tous:';
+$lang->action_forward = 'Retransmettre:';
+$lang->action_add_attach = 'Rédaction: Pièce ajoutée';
+$lang->action_del_attach = 'Rédaction: Pièce supprimée';
+$lang->action_compose = 'Rédaction d\'un Message';
+$lang->action_bounce = 'Rediriger ce message';
+
+$lang->quoting_string = 'En réponse à';
+$lang->date_string = 'Date';
+$lang->from_string = 'De';
+$lang->reply_to_string = 'Répondre à';
+$lang->subject_string = 'Sujet';
+$lang->to_string = 'A';
+$lang->cc_string = 'Copie';
+$lang->bcc_string = 'Copie discrète';
+$lang->attach_string = 'Pièce à joindre';
+$lang->attach_string_plural = 'Pièces jointes';
+
+$lang->file_name = 'Fichier';
+$lang->file_size = 'Taille du Fichier';
+$lang->total_size = 'Taille Totale';
+$lang->options = 'Options';
+$lang->sign_message = 'Ajouter une signature numérique ?';
+
+$lang->button_attach = 'Valider';
+$lang->button_cancel = 'Abandonner';
+$lang->button_delete_attach = 'Supprimer la sélection';
+$lang->button_spellcheck = 'Vérifier l\'orthographe';
+$lang->spell_in=' en';
+$lang->button_postpone = 'Différer l\'Envoi';
+$lang->button_send = 'Envoyer le Message';
+$lang->button_bounce = 'Rediriger le Message';
+
+$lang->fwd_string = 'Fwd:';
+$lang->forward_end_string = 'Fin de message retransmis';
+
+$lang->alert_specify_file = 'Vous devez indiquer le fichier à attacher.';
+$lang->alert_select_attach_delete = 'Vous devez sélectionner les pièces à supprimer.';
+$lang->alert_need_text = 'Vous devez remplir le corps du message.';
+$lang->alert_no_signing_support = 'La signature numérique de message est uniquement disponible avec Netscape v4.03+';
+
+$lang->sig_valid_error = "<h2><font color=red>Signature numérique Invalide. </font> Le message <u>N'A PAS</u> été envoyé!<h2>";
+$lang->status_bounce_success = 'Message redirigé avec succès.';
+$lang->status_send_success = 'Le message a été envoyé.';
+$lang->status_send_save_error = 'Le message a été envoyé, ERREUR: Échec de sauvegarde dans';
+$lang->status_error_fequired_field = 'Un des champs requis est vide.';
+$lang->status_postpone_error = 'Erreur: L\'envoi du message n\'a pu être différé';
+$lang->status_message_postponed = 'L\'envoi du message a été différé';
+$lang->status_composition = 'Rédaction d\'un message';
+
+$lang->contacts = 'Carnet d\'adresse';
+
+$lang->alert_attach_file = 'Il faut appuyer sur le boutton "Valider" pour joindre le fichier sélectionné au mail';
+$lang->alert_need_recipient = 'Vous devez spécifier un destinataire.';
+?>

@@ -1,0 +1,34 @@
+<?php
+/*
+login.help
+
+This is the help for the login screen.
+
+*/
+$help->add(
+	LOGIN_HELP_USERNAME,
+	'Usuário',
+	'Nome que o identifica no sistema. Ex. jorcutt'
+);
+$help->add(
+	LOGIN_HELP_PASSWORD,
+	'Senha',
+	'Palavra "secreta" que torna sua conta segura; você deve ser cuidadoso e não fonece-la para outras pessoas.'
+);
+$help->add(
+	LOGIN_HELP_SERVER,
+	'Servidor',
+	'Servidor remoto de correio que contém sua correspondência IMAP. Porta é a porta de internet onde o imapd está respondendo. Ex. 143'
+);
+$help->add(
+	LOGIN_HELP_FOLDERS,
+	'Pastas',
+	'Nota: "Pastas" refere-se ao diretório onde suas corespondências residem, <b><i>em relação ao seu diretório pessoal.</i></b> Se suas pastas estão em $HOME/Mail/, então tudo o que você precisa informar no campo "Pastas" é Mail/ (lembre-se que o Unix diferencia maiúsculas e minúsculas).'
+);
+$help->add(
+        LOGIN_HELP_LANGUAGE,
+        'Idioma',
+        '"Idioma" que você deseja ter como padrão para ser utilizado durante esta sessão.'
+);
+
+?>

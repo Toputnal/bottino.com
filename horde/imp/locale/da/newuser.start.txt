@@ -1,0 +1,34 @@
+<b>Login</b>
+<p align="justify">
+Alle sessioner begynder ved login skærmen.  Før du kan bruge nogen af web-posts faciliteter, skal du kontakte din IMAP konto og bruge det brugernavn og kodeord tildelt til dig af din netværksadministrator.
+</p>
+<p align="justify">
+Begynd med at indtaste dit brugernavn og kodeord i de rigtige felter.  Derefter skal du vælge den IMAP post server som du ønsker at få kontakt til.
+</p>
+<p align="justify">
+Når du har udfyldt disse 3 felter, klikker du på login knappen for at fortsætte.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Postmappe Listen</b>
+<p align="justify">
+Indholdet af din indbakke mappe vil blive vist så snart du logger ind.  postmappelisten viser indholdet af hver meddelelsens emne (meddelelsens status, afsendelsesdato, afsender, emne og størrelse).  Hver kolonne har en overskrift.  Klikker du på overskriften, vil listen blive sorteret efter det du har trykket på.
+</p>
+<p>
+For at se indholdet af en meddelelse, klik på meddelelsens emne.  Du vil blive flyttet til meddelelse-vinduet.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Meddelelse Vinduet</b>
+<p align=justify">
+Meddelelse-vinduet viser indholdet af den valgte meddelelse. Herfra kan du gennemse vedhæftede filer, svare på den pågældende meddelelse, slette den viste meddelelse, eller gå videre til den næste meddelelse i den valgte postbakke.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>"Ny Meddelelse" Vinduet</b>
+<p align="justify">
+Du kan sende post på mange forskellige måder.  Du kan vælge at sammensætte en ny meddelelse eller svare på en eksisterende meddelelse. Uanset hvilken metode du vælger, vil det åbne "komponér meddelelse" vinduet.
+</p>
+<p align="justify">
+"Komponér meddelelse" vinduet tillader dig at sætte modtagerens email adresse på, meddelelsens emne og meddelelsens indhold.  Udfyld de rigtige felter øverst i vinduet og skriv din meddelelse i det store vindue nederst på skærmen.  Når du er færdig med at skrive en meddelelse, kan du vælge at få stavekontrol på din meddelelse. Når du er færdig med din meddelelse trykker du på "Send-knappen".
+</p>

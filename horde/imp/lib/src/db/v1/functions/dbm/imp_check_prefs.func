@@ -1,0 +1,15 @@
+function imp_check_prefs($user,$server) {
+    global $default;
+    $dbm = dbmopen( $default->db_pref_table, "r");
+    if( !$dbm) {
+	return false;
+    }
+    if( dbmexists( $dbm, $user)) {
+	dbmclose( $dbm);
+	return true;
+    }
+    else {
+	dbmclose( $dbm);      
+	return false;
+    }
+}

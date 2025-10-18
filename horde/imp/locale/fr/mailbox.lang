@@ -1,0 +1,79 @@
+<?php
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function MailboxLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "Dossier: $current_mbox: Erreur: Echec $action_text de message";
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      $s = $plural ? 's' : '';
+      return "Dossier: $current_mbox: $num message$s $action_text";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      $s = $plural ? 's' : '';
+      return "Dossier: $current_mbox: $num message$s $action_text sur $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      return "[Page <input type=\"text\" name=\"page\" value=\"$page\" size=\"1\"> sur $page_count]";
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+      return "$begin - $end sur $nummsgs Messages";
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang;
+require('./locale/fr/openwin.lang');
+
+$lang->delete_link = 'Supprimer';
+$lang->undelete_link = 'Restaurer';
+$lang->move_link = 'Déplacer';
+$lang->copy_link = 'Copier';
+$lang->selected_mail = 'la sélection';
+
+$lang->date_label = 'Date';
+$lang->from_label = 'De';
+$lang->subject_label = 'Objet';
+$lang->size_label = 'Taille';
+$lang->to_label = 'A';
+
+$lang->select_all = 'tout sélectionner';
+$lang->select_none = 'annuler la sélection';
+$lang->empty_trash = 'vider la corbeille';
+
+$lang->no_subject = '[pas d\'objet]';
+$lang->undisclosed_recipients = 'destinataires inconnus';
+$lang->mailbox = 'Boîte';
+
+$lang->deletion = 'Suppression';
+$lang->deleted = 'supprimé';
+$lang->undeletion = 'Restauration';
+$lang->undeleted = 'restauré';
+$lang->move = 'Déplacement';
+$lang->moved = 'déplacé';
+$lang->copy = 'Copie';
+$lang->copied = 'copié';
+$lang->expunge = 'Purge';
+$lang->expunged = 'purgé';
+
+$lang->reverse_sort = 'inverse l\'ordre de tri de la colonne sélectionnée';
+
+?>

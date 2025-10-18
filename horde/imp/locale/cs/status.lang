@@ -1,0 +1,23 @@
+<?php
+
+class StatusLocaleLang extends HordeLocaleLang {
+
+   function StatusLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function mailbox_status ($message, $unread, $recent) {
+      return "$message&nbsp;&nbsp;|&nbsp;&nbsp;$unread nových, $recent nepøeètených";
+   }
+   
+}
+
+
+$lang = new StatusLocaleLang();
+
+
+$lang->status_title = 'Stavová li¹ta';
+$lang->newmail_msg = 'Nová po¹ta!';
+$lang->login_msg = 'Vitejte do IMPa. Pøihla¹te se prosím.';
+
+?>

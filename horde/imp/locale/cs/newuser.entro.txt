@@ -1,0 +1,3 @@
+<p align="justify">
+Nyní byste ji¾ mìli znát základní práci s WWW rozhraním. Jistì brzy zjistíte, ¾e ètení, posílání po¹ty, stejnì jako správa úètu je velmi jednoduchá a pohodlná. 
+</p>

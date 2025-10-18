@@ -1,0 +1,12 @@
+function imp_get_lang ($user, $server) {
+   global $default;
+   
+   /* post: returns the signature for the database key $user@$server
+    (a string), or false on failure.
+    */
+   
+   if (!($db = imp_open_pg_db())) { return false; }
+   if (!($result = pg_exec($db, "select lang from $default->db_pref_table where username='$user@$server'")) || (pg_NumRows($result) <= 0 )) { return false; }
+   
+   return(pg_result($result, 0, "lang"));
+}

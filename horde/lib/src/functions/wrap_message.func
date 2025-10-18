@@ -1,0 +1,9 @@
+/* written by Richard Lynch: <lynch@lscorp.com> */
+/* function to do nice text wrapping */
+function wrap_message($text, $wrap=80, $break="\n") {
+   $paragraphs = explode("\n", $text);
+   for ($i = 0; $i < sizeof($paragraphs); $i++) {
+      $paragraphs[$i] = textwrap($paragraphs[$i], $wrap, $break);
+   }
+   return implode($break, $paragraphs);
+}

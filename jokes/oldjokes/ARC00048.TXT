@@ -1,0 +1,253 @@
+Special Issue (#1998-44) - Topics This Issue:
+
+     1) LIST SERVER IS BACK UP!!!
+     2) Tire Iron
+     3) Application for Employment
+     4) Steven Wright Quote for April 14
+     5) So you think you had a bad day!
+
+----------------------------------------------------------------------
+
+
+Date: Tue, 14 Apr 1998 18:56:19 -0500
+From: jokemaster@bottino.com
+Subject: LIST SERVER IS BACK UP!!!
+
+Hello All Clean Jokes Members,
+
+Much to my despair, I found that most members of the lists here at Bottino.com 
+were not getting any email for about a week.  As it did not effect anyone with 
+the @bottino.com suffix, it took a little while to even realize there was a problem.
+
+The jokes last week were plentiful and quite funny, so if you'd like to get all the 
+jokes you've missed, use your web browser and go to: 
+
+http://www.bottino.com
+
+Click on "Bottino Jokes Lists" on the left side of the web page, then follow the 
+directions on the screen.  I have always kept a catalog of all the jokes sent on 
+the list, so that they can be accessed in situations such as these.  The files you 
+might want to click on and view with your browser are:
+ARC00036.TXT ---- thru ---- ARC00046.TXT
+
+As always, if you have questions, direct them to jokemaster@bottino.com
+
+If you don't choose to, or are unable to, view the jokes from last week, don't 
+worry; be happy.  New jokes will be coming in their normal fashion.
+
+Those of you who don't care what happened to the List last week should skip 
+the rest of this message and Get On To The Jokes!!!  Enjoy!
+**********************************************************************************
+                        What Happened to the ListServer @bottino.com ???
+			(answers grouped by ability level)
+
+Level One -- (Total Non-Techie) --The List was Busted, but now it Werks.
+
+Level Two -- (Semi-Techie)  -- Another mail server on the Internet upgraded 
+				some software that inadvertently interrupted 
+				some of bottino.com's outgoing mail.
+
+Level Three -- (Techie) --  An oversight in the smtp relaying setup of the parent 
+isp of bottino.com initially allowed outgoing listmail to be cracked down to 
+individual messages on the parent isp's smtp server and routed from there to its 
+final destinations thus allowing the additional bandwidth requirements of this 
+growing list to be more easily satiated at their end, rather than bottino.com's.  
+This was not done illegally, nor destructively, and was done with the full 
+knowledge and consent of the parent isp.
+	A mail server upgrade on the parent isp's end fixed the oversight that 
+had allowed for quicker mail transport and, consequently, disabled 
+bottino.com's outgoing listmail outside of the bottino.com domain.
+	I have now configured bottino.com's mail server to crack it's own lists 
+and route the mail through its own smtp server.  This change slows down the 
+server at bottino.com slightly, but should be imperceptible to listmembers.  At 
+some point as the Bottino Jokes Lists grow, bottino.com may need to look for 
+some server on the Internet willing to donate a little bandwidth on their smtp 
+server, but this should be at least a year down the road, if ever.
+Vwalla, dat's it.
+
+--jokemaster@bottino.com
+**********************************************************************************
+-Message Break--------------------------------------------------------
+
+Date: Tue, 14 Apr 1998 19:00:59 -0500
+From: jokemaster@bottino.com
+Subject: Tire Iron
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+TIRE IRON
+
+A guy is at the pearly gates, waiting to be admitted, while St. Pete is 
+leafin' through this Big Book to see if the guy is worthy of entering.  
+Saint Peter goes through the books several times, furrows his brow, and 
+says to the guy, "You know, I can't see that you did anything really good 
+in your life but, you never did anything bad either.  Tell you what, if 
+you can tell me of one REALLY good deed that you did in your life, you're 
+in."
+
+The guy thinks for a moment and says,  "Yeah, there was this one time 
+when I was drivin' down the highway and I saw a giant group of KKK Biker 
+Gang Rapists assaulting this poor girl.  I slowed down my car to see what 
+was going on, and sure enough, there they were, about 50 of 'em  
+torturing this chick.  Infuriated, I get out my car, grabbed a tire iron 
+out of my trunk, and walked straight up to the leader of the gang, a huge 
+guy with a studded leather jacket and a chain running from his nose to 
+his ear.  As I walked up to the leader, the KKK Biker Gang Rapists formed 
+a circle around me.
+
+So, I rip the leader's chain off his face and smash him over the head 
+with the tire iron.  Then I turn around and yell to the rest of them, 
+'Leave this poor, innocent girl alone!  You're all a bunch of sick, 
+deranged animals!  Go home before I teach you all a lesson in pain!'"
+
+St. Peter, impressed, says "Really?  When did this happen?"
+
+"Oh, about two minutes ago."
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+-Message Break--------------------------------------------------------
+
+Date: Tue, 14 Apr 1998 19:00:59 -0500
+From: jokemaster@bottino.com
+Subject: Application for Employment
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+This is a  job application someone submitted for a  fast-food establishment:
+
+APPLICATION FOR EMPLOYMENT
+
+NAME:  Greg Bulmash
+
+DESIRED POSITION:  Reclining.  Ha ha.  But seriously, whatever's
+available.   If I was in a position to be picky, I wouldn't be applying
+here in the first place.
+
+DESIRED SALARY:  $185,000 a year plus stock options and a
+Michael Ovitz style severance package.  If that's not possible, make
+an offer and we can haggle.
+
+EDUCATION:  Yes.
+
+LAST POSITION HELD:  Target for middle-management hostility.
+
+SALARY:  Less than I'm worth.
+
+MOST NOTABLE ACHIEVEMENT:  My incredible collection of stolen pens and 
+post-it notes.
+
+REASON FOR LEAVING:  It sucked.
+
+HOURS AVAILABLE TO WORK:  Any.
+
+PREFERRED HOURS:  1:30-3:30 p.m., Monday, Tuesday, and Thursday.
+
+DO YOU HAVE ANY SPECIAL SKILLS?:  Yes, but they're better
+suited to a more intimate environment.
+
+MAY WE CONTACT YOUR CURRENT EMPLOYER?:  If I had one, would I
+be here?
+
+DO YOU HAVE ANY PHYSICAL CONDITIONS THAT WOULD PROHIBIT
+YOU FROM LIFTING UP TO 50 LBS?:  Of what?
+
+DO YOU HAVE A CAR?:  I think the more appropriate question
+here would be "Do you have a car that runs?"
+
+HAVE YOU RECEIVED ANY SPECIAL AWARDS OR RECOGNITION?:  I
+may already be a winner of the Publishers Clearinghouse Sweepstakes.
+
+DO YOU SMOKE?:  Only when set on fire.
+
+WHAT WOULD YOU LIKE TO BE DOING IN FIVE YEARS?:  Living in
+Bimini with a fabulously wealthy supermodel who thinks I'm the
+greatest thing since sliced bread.  Actually, I'd like to be
+doing that now.
+
+DO YOU CERTIFY THAT THE ABOVE IS TRUE AND COMPLETE TO THE
+BEST OF YOUR KNOWLEDGE?:  No, but I dare you to prove
+otherwise.
+
+SIGN HERE:  Scorpio with Libra rising.
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+-Message Break--------------------------------------------------------
+
+Date: Tue, 14 Apr 1998 19:00:59 -0500
+From: jokemaster@bottino.com
+Subject: Steven Wright Quote for April 14
+
+
+Your random Steven Wright quote for April 14 is:
+
+          I got a new shadow.  I had to get rid of the other one...it
+          wasn't doing what I was doing.  -- Steven Wright
+
+--
+-Message Break--------------------------------------------------------
+
+Date: Tue, 14 Apr 1998 19:00:59 -0500
+From: jokemaster@bottino.com
+Subject: So you think you had a bad day!
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Dear Sir;
+
+I am writing in response to your request for additional information in
+Block #3 of the accident reporting form.  I put "Poor Planning" as the
+cause of my accident.  You asked for a fuller explanation and I trust 
+the following details will be sufficient.
+
+I am a bricklayer by trade.  On the day of the accident, I was working
+alone on the roof of a new six-story building.  When I completed my 
+work, I found I had some bricks left over which when weighed later were 
+found to weigh 240 lbs.  Rather than carry the bricks down by hand, I 
+decided to lower them in a barrel by using a pulley which was attached 
+to the side of the building at the sixth floor.
+
+Securing the rope at ground level, I went up to the roof, swung the 
+barrel out and loaded the bricks into it.  Then I went down and untied 
+the rope, holding it tightly to insure a slow descent of the 240 lbs of 
+bricks.  You will note on the accident reporting form that my weight is 
+135 lbs.
+
+Due to my surprise at being jerked off the ground so suddenly, I lost my 
+presence of mind and forgot to let go of the rope.  Needless to say, I 
+proceeded at a rapid rate up the side of the building.  In the vicinity 
+of the third floor, I met the barrel which was now proceeding downward 
+at an equally impressive speed.  This explains the fractured skull, 
+minor abrasions and the broken collarbone, as listed in Section 3, 
+accident reporting form.
+
+Slowed only slightly, I continued my rapid ascent, not stopping until 
+the fingers of my right hand were two knuckles deep into the pulley 
+which I mentioned in Paragraph 2 of this correspondence.  Fortunately by 
+this time I had regained my presence of mind and was able to hold 
+tightly to the rope, in spite of the excruciating pain I was now 
+beginning to experience.
+
+At approximately the same time, however, the barrel of bricks hit the
+ground and the bottom fell out of the barrel.  Now devoid of the weight 
+of the bricks, the barrel weighed approximately 50 lbs.  I refer you 
+again to my weight.  As you might imagine, I began a rapid descent down 
+the side of the building.  In the vicinity of the third floor, I met the 
+barrel coming up.  This accounts for the two fractured ankles, broken 
+tooth and severe lacerations of my legs and lower body.
+
+Here my luck began to change slightly.  The encounter with the barrel
+seemed to slow me enough to lessen my injuries when I fell into the pile 
+of bricks and fortunately only three vertebrae were cracked.
+
+I am sorry to report, however, as I lay there on the pile of bricks, in 
+pain, unable to move and watching the empty barrel six stories above me, 
+I again lost my composure and presence of mind and let go of the rope 
+and I lay there watching the empty barrel begin its journey back onto 
+me.
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+-Message Break--------------------------------------------------------
+End CleanJokes Digest (04/14 19:01)
+***********************************
+

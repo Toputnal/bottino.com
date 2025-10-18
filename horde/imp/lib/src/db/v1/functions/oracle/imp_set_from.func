@@ -1,0 +1,29 @@
+function imp_set_from ($from, $user, $server) {
+   global $default;
+   
+   /* post: sets the replyto to $from for the database key $user@$server
+    returns true on success and false on failure
+    */
+   
+   /* escape any malicious characters */
+   $from = ereg_replace("(.)'","''",$from);
+
+   if (!enterOracle(&$conn, &$cursor,
+		    $sql="select username from $default->db_pref_table where username='$user@$server'"))
+     return false;
+   
+   if (Ora_Fetch($cursor)) /* no rows */
+     $sql = "update $default->db_pref_table set replyto='$from' where username='$user@$server'";
+   else
+     $sql = "insert into $default->db_pref_table (username,replyto) values ('$user@$server','$from')";
+   
+   Ora_Parse($cursor, $sql);
+   
+   if (!Ora_Exec($cursor))
+     return leaveOracle($conn, $cursor, false);
+   
+   if (!Ora_Commit($conn))
+     return leaveOracle($conn, $cursor, false);
+   
+   return leaveOracle($conn, $cursor, true);
+}

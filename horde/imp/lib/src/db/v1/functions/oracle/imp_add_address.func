@@ -1,0 +1,15 @@
+function imp_add_address ($address, $nickname, $fullname, $user, $server) {
+   global $default;
+   
+   /* post: adds $address, $nickname, $fullname to the addressbook for $user@$server
+    returns true on success and false on failure
+    */
+   
+   if (!enterOracle(&$conn, &$cursor, "insert into $default->db_address_table values ('$user@$server', '$address', '$nickname', '$fullname')"))
+     return false;
+   
+   if (!Ora_Commit($conn))
+     return leaveOracle($conn, $cursor, false);
+   
+   return leaveOracle($conn, $cursor, true);
+}

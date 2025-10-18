@@ -1,0 +1,10 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+
+$lang->spelling_title = 'Saran Ejaan';
+$lang->select_lang_for_ispell = 'Bahasa';
+
+$lang->no_errors = 'Tidak ada kesalahan ejaan.';
+?>

@@ -1,0 +1,87 @@
+<?php
+
+/* 
+
+Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+*/
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><th>Es ist ein Fehler aufgetreten; der Eintrag wurde nicht aus der Kontaktliste gel&ouml;scht.</th></tr>';
+$lang->error_address_chars = '<tr><th>Sie haben in der Mail Adresse ein nicht zul&auml;ssiges Zeichen verwendet. Sie wurde ohne dieses hinzugef&uuml;gt; editieren Sie den Eintrag falls notwendig.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Sie haben im Namensk&uuml;rzel ein nicht zul&auml;ssiges Zeichen verwendet. Es wurde ohne dieses hinzugef&uuml;gt; editieren Sie den Eintrag falls notwendig.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Sie haben im Namen ein nicht zul&auml;ssiges Zeichen verwendet. Er wurde ohne dieses hinzugef&uuml;gt; editieren Sie den Eintrag falls notwendig.</th></tr>';
+$lang->error_create_address = '<tr><th>Es ist ein Fehler aufgetreten; der Eintrag wurde nicht erzeugt.</th></tr>';
+$lang->error_update_address = '<tr><th>Es ist ein Fehler aufgetreten; der Eintrag wurde nicht ge&auml;ndert.</th></tr>';
+
+$lang->addressbook_title = 'Kontaktliste';
+$lang->address_string = 'Adresse';
+$lang->nickname_string = 'Namensk&uuml;rzel';
+$lang->fullname_string = 'Name';
+$lang->new_address_string = 'Neue Adresse';
+$lang->new_nickname_string = 'Neues Namensk&uuml;rzel';
+$lang->new_fullname_string = 'Neuer Name';
+$lang->delete_string = 'L&ouml;schen';
+$lang->change_string = 'Diesen Kontakt l&ouml;schen';
+
+$lang->insert_into_to = ' Einf&uuml;gen in An: ';
+$lang->insert_into_cc = ' Einf&uuml;gen in Cc: ';
+$lang->insert_into_bcc = ' Einf&uuml;gen in Bcc: ';
+$lang->close_window = ' Fenster schlie&szlig;en ';
+$lang->before_search = 'Hier werden die LDAP Suchergebnisse angezeigt.';
+
+$lang->action_add_address = 'Eintrag zur Kontaktliste hinzuf&uuml;gen';
+$lang->action_update_address = 'Eintrag der Kontaktliste &uuml;berarbeiten';
+$lang->action_delete_address = 'Eintrag aus der Kontaktliste entfernen';
+$lang->action_insert_address = 'Eintrag in das &quot;Erstellen&quot; Fenster einf&uuml;gen';
+
+$lang->button_add_address = 'Diese Adresse hinzuf&uuml;gen';
+$lang->button_update_address = 'Diesen Kontakt &uuml;berarbeiten';
+$lang->button_delete_address = 'Diesen Kontakt l&ouml;schen';
+$lang->button_insert_address = 'Diesen Kontakt hinzuf&uuml;gen';
+
+$lang->alert_no_compose = 'Bitte beachten Sie, da&szlig; &quot;Einf&uuml;gen&quot; nur zur Verf&uuml;gung steht, wenn Sie die Kontakte aus dem &quot;Erstellen&quot; Fenster aufrufen.';
+
+$lang->no_ldap_server = 'Es wurde kein LDAP Server angegeben.';
+$lang->no_ldap_connection = 'Es konnte keine Verbindung zum LDAP Server aufgebaut werden.';
+$lang->no_ldap_bind = 'Anmeldung am LDAP Server fehlgeschlagen.';
+
+$lang->too_many_results = 'Zuviele Ergebnisse. Versuchen Sie, die Suche einzugrenzen.';
+
+$lang->ldap_add = ' Hinzuf&uuml;gen ';
+$lang->ldap_clear = ' L&ouml;schen ';
+$lang->ldap_insertaddr = ' In Kontaktliste einf&uuml;gen ';
+
+$lang->ldap_no_results = 'Keine geeigneten Eintr&auml;ge gefunden.';
+
+$lang->search = 'Durchsuche das';
+$lang->directory = 'Verzeichnis';
+$lang->where = '.';   # for grammar reasons this should be the end of the sentence.
+$lang->uid = 'Die UID';
+$lang->mail = 'Die E-Mail Adresse';
+$lang->sn = 'Der Nachname';
+$lang->givenname = 'Der Vorname';
+$lang->ou = 'Die Organisationseinheit';
+$lang->cn = 'Der Name';
+$lang->begins = 'beginnt mit';
+$lang->contains = 'beinhaltet';
+$lang->ends = 'endet mit';
+$lang->is_strict = 'ist genau';
+$lang->is = 'ist';
+$lang->sounds = 'klingt wie';
+$lang->submit_button = ' Suche starten ';
+
+$lang->add_contact = ' Kontakt hinzuf&uuml;gen ';
+$lang->del_contact = ' Kontakt l&ouml;schen ';
+$lang->update_contact = ' Kontakt &uuml;berarbeiten ';
+$lang->contacts = 'Kontakte';
+$lang->ldapsearch = 'LDAP Suche';
+$lang->ldapresults = 'LDAP Resultate';
+$lang->select = 'Ausw&auml;hlen ';
+$lang->add_to_contacts = 'Add To Contacts';
+$lang->submit = 'Submit';
+
+?>

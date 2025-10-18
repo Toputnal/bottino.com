@@ -1,0 +1,20 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>An error occured; your signature was not updated.</th></tr>';
+$lang->language_error = '<tr><th>An error occured; your language was not updated.</th></tr>';
+$lang->from_error = '<tr><th>An error occured; your From was not updated.</th></tr>';
+$lang->fullname_error = '<tr><th>An error occured; your full name was not updated.</th></tr>';
+
+$lang->save_button = ' Save preferences ';
+
+$lang->edit_from = 'Edit your From: line';
+$lang->edit_fullname = 'Edit your full name';
+$lang->edit_lang = 'Choose your preferred language';
+$lang->edit_sig = 'Edit your signature';
+
+$lang->prefs_title = 'IMP Preferences';
+
+?>

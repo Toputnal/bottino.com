@@ -1,0 +1,10 @@
+<?php
+define( "SIGNUP_HELP_USERNAME1",        10002 );
+define( "SIGNUP_HELP_USERNAME2",        10003 );
+define( "SIGNUP_HELP_USERNAME3",        10004 );
+define( "SIGNUP_HELP_PASSWORD1",        10005 );
+define( "SIGNUP_HELP_PASSWORD2",        10006 );
+define( "SIGNUP_HELP_EMAIL",            10007 );
+define( "SIGNUP_HELP_REAL_NAME",        10008 );
+
+?>

@@ -1,0 +1,6 @@
+Function include_lynx_menu( $menu ) {
+global $default, $language;
+include( './locale/' . $language . '/menu.lang' );
+include( './locale/local/menu.lang');
+include( "$default->include_dir/menu/lynx_main.inc" );
+}

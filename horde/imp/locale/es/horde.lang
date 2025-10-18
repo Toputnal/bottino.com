@@ -1,0 +1,10 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 11/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+$this->imp->selected_messages = 'mensaje seleccionado a:';
+
+?>

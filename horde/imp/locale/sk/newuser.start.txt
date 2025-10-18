@@ -1,0 +1,34 @@
+<b>Prihlásenie</b>
+<p align="justify">
+Ka&#382;dá práca zaèína po vo&#318;be Prihlásenie. Ak chcete vyu&#382;íva&#357; &#318;ubovo&#318;nú mo&#382;nos&#357; tohto webovského mailu, musíte sa spoji&#357; s Va&#353;im IMAP úètom pomocou mena a hesla, ktoré Vám pridelil správca systému.
+</p>
+<p align="justify">
+Zaènite zadaním mena a hesla do príslu&#353;ných políèok. V niektorých prípadoch budete potrebova&#357; vybra&#357; aj IMAP mail server, ku ktorému sa chcete pripoji&#357;.
+</p>
+<p align="justify">
+Po vyplnení týchto políèok pokraèujte kliknutím na tlaèítko "Prihlási&#357;".
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Výpis po&#353;tového prieèinka</b>
+<p align="justify">
+Výpis Vá&#353;ho prieèinka Inbox bude zobrazený okam&#382;ite po Va&#353;om prihlásení. Výpis zobrazuje hlavièky v&#353;etkých správ (vlastnosti správy, dátum odoslania, odosielate&#318;a, predmet a ve&#318;kos&#357;). Ka&#382;dý ståpec má názov. Kliknutie na tento názov usporiada výpis prieèinku pod&#318;a tohto ståpca.
+</p>
+<p>
+Obsah správy sa zobrazí po kliknutí na Predmet správy. Tým sa dostanete do Okna správy.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Okno správy</b>
+<p align=justify">
+Okno správy zobrazuje obsah vybranej správy. Tu mô&#382;ete prehliada&#357; prílohy správy, odpoveda&#357; na danú správu, odstráni&#357; danú správu alebo pokraèova&#357; k ïal&#353;ej správe v aktuálnom po&#353;tovom prieèinku.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Okno Písanie správy</b>
+<p align="justify">
+Po&#353;tu mô&#382;ete posla&#357; rôznymi spôsobmi. Hoci budete písa&#357; novú správu alebo iba odpoveda&#357; na existujúcu, stále sa otvorí &#353;tandardné okno Písanie správy.  
+</p>
+<p align="justify">
+Okno Písanie správy Vám umo&#382;ní zada&#357;, okrem iného: adresu príjemcu správy (ktorému ju posielate), predmet správy a obsah správy. Jednoducho vyplòte príslu&#353;né políèka v hornej èasti okna (Predmet: je odporúèaný, Príjemca: je nutný) a napí&#353;te svoju správu do ve&#318;kého dolného po&#318;a. Po napísaní správy si mô&#382;ete zvoli&#357; Kontrolu pravopisu pre kontrolu prípadných preklepov v texte Va&#353;ej správy. Ak ste písanie správy ukonèili, odo&#353;lete ju kliknutím na tlaèidlo Odosla&#357; správu.
+</p>

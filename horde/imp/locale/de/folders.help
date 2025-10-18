@@ -1,0 +1,42 @@
+<?php
+/*
+folders.help
+
+This is the help for the folders screen.
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+*/
+$help->add(
+	FOLDERS_HELP_SUBSCRIBE,
+	'Abonnieren',
+	'Diese Option erm&ouml;glicht Ihnen, einen Mail Ordner des Mail Servers explizit zu "abonnieren". Dies ist n&uuml;tzlich, um Ihre Nachrichten nach Kategorieren zu organisieren und in unterschiedlichen Ordnern zu speichern. Um dies zu erreichen, k&ouml;nnten Sie ein serverseitiges Tool wie etwa procmail oder maildrop verwenden. Kontaktieren Sie bitte Ihren Mail Server Administrator, um Informationen &uuml;ber das Sortieren eingehender Nachrichten zu erfahren.'
+);
+$help->add(
+	FOLDERS_HELP_UNSUBSCRIBE,
+	'Deabonnieren',  # sounds funny
+	'Diese Option erlaubt Ihnen, zuvor von Ihrem entfernten Mail Server abonnierte Ordner wieder zu entfernen.'
+);
+$help->add(
+	FOLDERS_HELP_CREATE,
+	'Erstellen',
+	'Diese Option dient dazu, einen neuen Ordner f&uuml;r Ihre Mail am entfernten Mail Server zu erstellen.'
+);
+$help->add(
+	FOLDERS_HELP_RENAME,
+	'Umbenennen',
+	'Diese Option erm&ouml;glicht es, einen bestehenden Ordner auf dem entfernten Mail Server umzubenennen.'
+);
+$help->add(
+	FOLDERS_HELP_DELETE,
+	'L&ouml;schen',
+	'Mit dieser Option l&ouml;schen Sie einen bestehenden Ordner des entfernten Mail Servers.'
+);
+?>

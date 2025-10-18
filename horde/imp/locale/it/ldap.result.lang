@@ -1,0 +1,7 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->before_search = 'I risultati della ricerca sul server LDAP verranno visualizzati in questa finestra.';
+
+?>

@@ -1,0 +1,12 @@
+function imp_delete_address ($address, $user, $server) {
+   global $default;
+   
+   /* post: deletes $address from the addressbook of $user@$server
+    returns true on success and false on failure
+    */
+   
+   if (!($db = imp_open_pg_db())) { return false; }
+   if (!($result = pg_Exec($db, "delete from $default->db_address_table where username='$user@$server' and address='$address'"))) { return false; }
+   pg_Exec($db, "COMMIT");   
+   return true;
+}

@@ -1,0 +1,3 @@
+<p align="justify">
+Úlohou tohto struèného návodu bolo oboznámi&#357; Vás so základnou funkciou rozhrania webovského mailu. Urèite s ním budete spokojný, ak neskôr uvidíte, ako pomocou neho mô&#382;ete &#318;ahko a pohodlne èíta&#357; a posiela&#357; správy, ako aj spravova&#357; Va&#353;e IMAP po&#353;tové konto.
+</p>

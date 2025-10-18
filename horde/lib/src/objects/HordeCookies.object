@@ -1,0 +1,76 @@
+class HordeCookies {
+   
+   /* the strtr in the cookie functions is NOT encryption. SSL is
+    * relied on for the encryption - if you do not use SSL, NONE of this is
+    * secure. this is just in case cookie values get displayed on the screen,
+    * or something similar. If someone has a better way, please let me know.
+    */
+   
+   /*
+    Cookies managed by this object -
+      chuckmIMPuser ( User/HordeUsername ) :
+         $this->set_user( $username );
+         $this->get_user();
+      chuckmIMPpass ( User Password/Horde password ) :
+         $this->set_password( $password );
+         $this->get_password();
+    */
+   
+   var $trans_fwd;
+   var $trans_bck;
+   var $msie;
+   var $path;
+   var $domain;
+   var $secure;
+   
+   function HordeCookies() {
+      global $default, $SERVER_PORT;
+      
+      /* String translations for "data spooging within the cookie functions */
+      $this->trans_fwd = ' abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890~!@#$%^&*()_+=-';
+      $this->trans_bck = '1234567890-=ABCDEFGHIJKLMNOPQRSTUVWXYZ~!@#$%^&*()_+abcdefghijklm nopqrstuvwxyz';
+      
+      $this->msie = false;
+      $this->path = '/';
+      
+      if ($this->msie) $this->domain = $default->localhost;
+      else $this->domain = '';
+       
+      if ($SERVER_PORT == 443 && $default->secure) $this->secure = true;
+      else $this->secure = false;
+   }
+   
+   function set ($cookie_name, $cookie_value) {
+      setcookie ($cookie_name, strtr($cookie_value, $this->trans_fwd, $this->trans_bck), 0, $this->path, $this->domain, $this->secure);
+   }
+   
+   function get ($cookie, $default = '') {
+      global $$cookie;
+      
+      if (isset($$cookie)) return strtr($$cookie, $this->trans_bck, $this->trans_fwd);
+      else return $default;
+   }
+   
+   function set_user ($user = '') {
+      global $default;
+      $this->set('chuckmIMPuser', $user);
+      return $user;
+   }
+   
+   function get_user () {
+      global $default;
+      return $this->get('chuckmIMPuser');
+   }
+   
+   function set_password ($password = '') {
+      global $default;
+      $this->set('chuckmIMPpass', $password);
+      return $password;
+   }
+   
+   function get_password() {
+      global $default;
+      return $this->get('chuckmIMPpass');
+   }
+   
+}

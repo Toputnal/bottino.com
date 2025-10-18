@@ -1,0 +1,35 @@
+<b>Conectando</b>
+<p align="justify">
+Todas as sessões começam na tela de Conexão.  Antes de poder utilizar qualquer função do webmail, você deve conectar a sua conta de IMAP utilizando o nome e a senha que lhe foram fornecidos pelo administrador.
+</p>
+<p align="justify">
+Comece digitando seu nome e senha nos campos apropriados.  Você deverá escolher então um servidor de correio IMAP o qual deseja conectar. 
+</p>
+<p align="justify">
+Preenchidos os três campos, clique no botão "Conectar" para prosseguir.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>A Lista de Mensagems</b>
+<p align="justify">
+O conteédo da sua pasta Inbox será mostrado imediatamente após a conexão. A Listagem de Mensagens mostra o conteúdo do cabeçalho de cada mensagem (situação, data de envio, remetente, assunto e tamanho). Cada coluna tem um título. Clicando no título fará com que a listagem seja ordenada por aquela coluna.
+</p>
+<p>
+Para ver o conteúdo de uma mensagem, clique no campo assunto da mesma.  Você irá para a Tela de Mensagem.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>A Tela de Mensagem</b>
+<p align=justify">
+A Tela de Mensagem mostra o conteúdo da mensagem selecionada.  A partir daqui, você pode explorar os anexos, responder a mensagem atual, apagar a mensagem atual ou avançar para a próxima mensagem na pasta corrente.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>The Compose Window</b>
+<p align="justify">
+Você pode enviar correspondências de várias formas.  Você pode escolher entre compor uma nova mensagem ou responder uma mensagem existente. Qualquer que seja o método escolhido fará com que uma Janela de Composição seja aberta. 
+
+</p>
+<p align="justify">
+A Janela de Composição permite que você defina, entre outras coisas, o endereço do destinátario da mensagem (para quem você está enviando a mensagem), o assunto da mensagem e o conteúdo.  Simplesmente preencha os campos no topo da janela (somente o campo Para: é obrigatório, mas o campo Assunto é recomendado) e digite sua mensagem no campo maior que está logo abaixo.  Uma vez digitada a mensagem, você pode optar por Verificar a Ortografia do texto. Quando tiver terminado de compor o seu texto clique no botão "Enviar" para enviar a sua mensagem para o destinatário.
+</p>

@@ -1,0 +1,31 @@
+<?php
+
+/*
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+
+*/
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->welcome_to_imp		= 'Víta Vás po&#353;tový klient IMP';
+$lang->javascript_needed	= 'IMP potrebuje JavaScript k vykonávaniu niektorých operácií so správami.';
+$lang->user_name		= 'Meno';
+$lang->password			= 'Heslo';
+$lang->server			= 'Server';
+$lang->server_port		= 'Port';
+$lang->folders			= 'Prieèinok';
+$lang->log_in			= 'Prihlásenie';
+$lang->language                 = 'Jazyk';
+
+$lang->login = '';
+$lang->timeout = 'Buï ste sa prihlásili nesprávne, alebo vypr&#353;al èas na prihlásenie. Skúste to prosím znova.';
+$lang->logout = 'Boli ste odhlásený . Ïakujeme za pou&#382;itie po&#353;tového klienta IMP. Ak si &#382;eláte prihlási&#357; sa znova, vyplòte opä&#357; príslu&#353;né políèka.';
+$lang->nocert = 'Pre prístup k tomuto serveru potrebujete platný certifikát.';
+
+$lang->newuser_link = 'Informácie pre zaèiatoèníkov';
+$lang->alert_user_pass = 'Zadajte prosím, svoje meno a heslo.';
+
+?>

@@ -1,0 +1,22 @@
+function imp_get_addresses ($user, $server) {
+   /*   global $imp_db, $db_server, $db_user, $db_pass, $address_table;*/
+   global $default;
+   
+   /* post: returns a 2d array of addresses where each
+    element is an array in which element 0 is the address,
+    element 1 is the nickname, and element 2 is the fullname.
+    it returns false on failure.
+    */
+   
+   if (!($db = sybase_pconnect($default->db_server_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($imp = sybase_select_db($default->db_name, $db))) { return false; }
+   if (!($result = sybase_query("select address, nickname, fullname from $default->db_address_table where username='$user@$server' order by nickname", $db))) { return false; }
+   
+   while ($rows = sybase_fetch_row($result)) {
+      $return[] = $rows;
+   }
+   if(isset($return))
+     return($return);
+   else
+     return(false);
+}

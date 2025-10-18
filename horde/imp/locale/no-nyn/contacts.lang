@@ -1,0 +1,81 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><th>Det oppstod ein feil; oppføringa vart ikkje fjerna frå adresseboka.</th></tr>';
+$lang->error_address_chars = '<tr><th>Eit ulovlig teikn vart oppdaga i e-post adressa. Teiknet vart fjerna, rediger oppføringa på ny dersom du ønskar å endre det.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Du brukte eit ulovleg teikn i kallenamnet. Teiknet vart fjerna, rediger oppføringa på ny dersom du ønskar å endre det.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Du brukte eit ulovlig teikn i namnet. Teiknet vart fjerna, rediger innslaget på nytt dersom du vil endre det.</th></tr>';
+$lang->error_create_address = '<tr><th>Det oppsto ein feil, oppføringa vart ikkje lagra.</th></tr>';
+$lang->error_update_address = '<tr><th>Det oppstod ein feil; innslaget vart ikkje endra.</th></tr>';
+
+$lang->addressbook_title = 'Adressebok';
+$lang->address_string = 'Adresse';
+$lang->nickname_string = 'Kallenamn';
+$lang->fullname_string = 'Fullt namn';
+$lang->new_address_string = 'Ny adresse';
+$lang->new_nickname_string = 'Nytt kallenamn';
+$lang->new_fullname_string = 'Nytt namn';
+$lang->delete_string = 'Slett';
+$lang->change_string = 'Endre denne adressa';
+
+$lang->insert_into_to = ' Overfør til til-feltet: ';
+$lang->insert_into_cc = ' Overfør til kopi-feltet: ';
+$lang->insert_into_bcc = ' Overfør til Bcc: ';
+$lang->close_window = ' Lat att vinduet ';
+$lang->before_search = 'Resultat fra LDAP søket vil bli skrive ut her.';
+
+$lang->action_add_address = 'Legg til eit innslag i adresseboka';
+$lang->action_update_address = 'Oppdater eit innslag i adresseboka';
+$lang->action_delete_address = 'Fjern ei oppføring i adresseboken';
+$lang->action_insert_address = 'Overfør ei adresse til vinduet "Ny melding"';
+
+$lang->button_add_address = 'Legg til denne adressa';
+$lang->button_update_address = 'Oppdater denne adressa';
+$lang->button_delete_address = 'Slett denne adressa';
+$lang->button_insert_address = 'Legg til denne adressa';
+
+$lang->alert_no_compose = 'Vennlegast legg merke til at du berre kan bruke "Legg til" funksjonen om du startar adresseboka fra vinduet "Ny melding".';
+
+$lang->no_ldap_server = 'Ingen LDAP tenarar var oppgitt.';
+$lang->no_ldap_connection = 'Fekk ikkje kontakt med LDAP tenaren.';
+$lang->no_ldap_bind = 'Kunne ikkje kople seg til LDAP tenaren.';
+
+$lang->too_many_results = 'For mange svar på søket ditt. Vennelegast prøv å snvre inn søkekriteria dine.';
+
+$lang->ldap_add = ' Legg til ';
+$lang->ldap_clear = ' Tøm ';
+$lang->ldap_insertaddr = ' Legg til adresseboka ';
+
+$lang->ldap_no_results = 'Fann ingenting.';
+
+$lang->search = 'Søk i';
+$lang->directory = 'katalogen';
+$lang->where = 'kvar ';
+$lang->uid = 'UID';
+$lang->mail = 'Epostadressa';
+$lang->sn = 'etternamnet';
+$lang->givenname = 'fornamnet';
+$lang->ou = 'organisasjoneininga';
+$lang->cn = 'namnet';
+$lang->begins = 'startar med';
+$lang->contains = 'inneheld';
+$lang->ends = 'sluttar med';
+$lang->is_strict = 'er (presis)';
+$lang->is = 'er';
+$lang->sounds = 'høres ut som';
+$lang->submit_button = ' Start søket ';
+
+$lang->add_contact = ' Legg til adresseboka ';
+$lang->del_contact = ' Fjern frå adresseboka ';
+$lang->update_contact = ' Oppdater adresseboka ';
+$lang->contacts = 'Adresseboka';
+$lang->ldapsearch = 'LDAP søk';
+$lang->ldapresults = 'LDAP resultat';
+$lang->select = 'Velg ';
+$lang->add_to_contacts = ' Legg til adresseboka ';
+$lang->submit = 'Start' ;
+
+?>

@@ -1,0 +1,16 @@
+function imp_get_fullname ($user, $server) {
+   global $default;
+   
+   /* post: returns the full name for the database key $user@$server
+    (a string), or false on failure.
+    */
+   $result = '';
+   
+   if (!enterOracle(&$conn, &$cursor, "SELECT fullname from $default->db_pref_table where username='$user@$server'"))
+     return false;
+   
+   if (Ora_Fetch($cursor))
+     $result = Ora_GetColumn($cursor, 0);
+   
+   return leaveOracle($conn, $cursor, $result);
+}

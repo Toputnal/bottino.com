@@ -1,0 +1,10 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+
+$lang->spelling_title = 'Doporuèené opravy zprávy';
+$lang->select_lang_for_ispell = 'Jazyky'
+
+$lang->no_errors = '®ádné pravopisné chyby.';
+?>

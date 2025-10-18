@@ -1,0 +1,88 @@
+<?php
+
+/* 
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+
+*/
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><th>Do&#353;lo k chybe; záznam nebol vymazaný.</th></tr>';
+$lang->error_address_chars = '<tr><th>Pou&#382;ili ste neprípustný znak v e-mail adrese. Tento znak bol preto vynechaný. Skontrolujte ju znova a prípadne opravte.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Pou&#382;ili ste neprípustný znak v Prezývke. Tento znak bol preto vynechaný. Skontrolujte ju znova a prípadne opravte.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Pou&#382;ili ste neprípustný znak v Plnom mene. Tento znak bol preto vynechaný. Skontrolujte ho znova a prípadne opravte.</th></tr>';
+$lang->error_create_address = '<tr><th>Do&#353;lo k chybe; záznam nebol vytvorený.</th></tr>';
+$lang->error_update_address = '<tr><th>Do&#353;lo k chybe; záznam nebol zmenený.</th></tr>';
+
+$lang->addressbook_title = 'Kniha adries';
+$lang->address_string = 'Adresa';
+$lang->nickname_string = 'Prezývka';
+$lang->fullname_string = 'Meno';
+$lang->new_address_string = 'Nová adresa';
+$lang->new_nickname_string = 'Nová prezývka';
+$lang->new_fullname_string = 'Nové meno';
+$lang->delete_string = 'Vymaza&#357;';
+$lang->change_string = 'Zmeni&#357; túto adresu';
+
+$lang->insert_into_to = ' Vlozit do Príjemca: ';
+$lang->insert_into_cc = ' Vlozit do Kópia: ';
+$lang->insert_into_bcc = ' Vlozit do Skrytá kópia: ';
+$lang->close_window = ' Zavrie&#357; okno ';
+$lang->before_search = 'Tu budú výsledky vyh&#318;adávania v LDAP.';
+
+$lang->action_add_address = 'Prida&#357; novú adresu do zoznamu';
+$lang->action_update_address = 'Obnovi&#357; adresu v zozname';
+$lang->action_delete_address = 'Odstráni&#357; adresu zo zoznamu';
+$lang->action_insert_address = 'Vlo&#382;i&#357; adresu do zoznamu';
+
+$lang->button_add_address = 'Pridat túto adresu';
+$lang->button_update_address = 'Opravit túto adresu';
+$lang->button_delete_address = 'Zmazat túto adresu';
+$lang->button_insert_address = 'Vlozit túto adresu';
+
+$lang->alert_no_compose = 'Funkcia "Pridat`" je funkèná len v okne Písanie správy.';
+
+$lang->no_ldap_server = 'Nebol zvolený LDAP server.';
+$lang->no_ldap_connection = 'Spojenie s LDAP serverom sa nedá uskutoèni&#357;.';
+$lang->no_ldap_bind = 'Nedá sa nadviaza&#357; k LDAP serveru.';
+
+$lang->too_many_results = 'Príli&#353; mnoho výsledkov. Pokúste sa spresni&#357; podmienky vyh&#318;adávania.';
+
+$lang->ldap_add = ' Pridat ';
+$lang->ldap_clear = ' Zmazat ';
+$lang->ldap_insertaddr = ' Pridat do zoznamu adries ';
+
+$lang->ldap_no_results = 'Neboli nájdené vyhovujúce záznamy.';
+
+$lang->search = 'Prehladat';
+$lang->directory = 'Adresár';
+$lang->where = 'kde';   # for grammar reasons this should be the end of the sentence.
+$lang->uid = 'UID';
+$lang->mail = 'e=mail adresa';
+$lang->sn = 'Priezvisko';
+$lang->givenname = 'Krstné meno';
+$lang->ou = 'Organizácia';
+$lang->cn = 'Meno';
+$lang->begins = 'zaèína na';
+$lang->contains = 'obsahuje';
+$lang->ends = 'konèí na';
+$lang->is_strict = 'presne zodpovedá';
+$lang->is = 'zodpovedá';
+$lang->sounds = 'znie ako';
+$lang->submit_button = ' Vyhladat ';
+
+$lang->add_contact = ' Pridat kontakt ';
+$lang->del_contact = ' Zmazat kontakt ';
+$lang->update_contact = ' Upravit kontakt ';
+$lang->contacts = 'Zoznam kontaktov';
+$lang->ldapsearch = 'LDAP h&#318;adanie';
+$lang->ldapresults = 'LDAP výsledky';
+$lang->select = 'Zvolit ';
+$lang->add_to_contacts = 'Pridat do Knihy adries';
+$lang->submit = 'Odoslat';
+
+?>

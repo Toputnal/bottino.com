@@ -1,0 +1,29 @@
+---------------
+HORDE TODO List
+---------------
+
+This is a list of what is currently planned for the HORDE module, broken
+down by author.  
+
+
+Chuck:
+------
+
+
+Jason:
+------
+  
+  * v2 database designs/implementation/role-out
+
+Mike:
+-----
+
+  * Construction of a frameset for Horde that fits modules (like IMP) inside of it
+  * Porting of bugzilla into PHP for the whups module
+
+Ivan:
+-----
+
+   * Seperatioin of IMP Contacts section into new module
+   * Help with new db roleout, and other small things
+   

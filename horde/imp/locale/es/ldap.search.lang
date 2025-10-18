@@ -1,0 +1,41 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+$lang = new HordeLocaleLang();
+
+$lang->alert_no_compose = 'Nota que solo puedes usar la función "Insertar" cuando estes dentro de la ventana de "Nuevo mensaje".';
+
+$lang->no_ldap_server = 'No especificaste el servidor LDAP.';
+$lang->no_ldap_connection = 'No puedo establecer conección al servidor LDAP.';
+$lang->no_ldap_bind = 'No es posible ligar al servidor LDAP.';
+
+$lang->too_many_results = 'Lo siento, hay muchos resultados. Trata de hacer mas delgada la búsqueda.';
+
+$lang->ldap_add = ' Agregar ';
+$lang->ldap_clear = ' Limpiar ';
+$lang->ldap_insert = ' Insertar en Para: ';
+$lang->ldap_insertcc = ' Insertar en Cc: ';
+$lang->ldap_insertbcc = ' Insertar en Bcc: ';
+$lang->ldap_insertaddr = ' Insertar en Contactos ';
+
+$lang->ldap_no_results = 'No se encontraron entradas apropiadas.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'Dirección de correo';
+$lang->sn = 'Apellido';
+$lang->givenname = 'Primer Nombre';
+$lang->ou = 'Unidad Organizacional';
+$lang->cn = 'Nombre';
+$lang->begins = 'comienza con';
+$lang->contains = 'contenidos';
+$lang->ends = 'finaliza con';
+$lang->is_strict = 'es (estrictamente)';
+$lang->is = 'es';
+$lang->sounds = 'suena como';
+
+?>

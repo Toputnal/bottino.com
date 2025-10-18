@@ -1,0 +1,20 @@
+<?php
+
+/*
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+*/
+
+$lang = new HordeLocaleLang();
+
+$lang->before_search = 'Sobald Sie eine LDAP Suche ausgef&uuml;hrt haben, wird in diesem Fenster das Suchergebnis dargestellt.';
+
+?>

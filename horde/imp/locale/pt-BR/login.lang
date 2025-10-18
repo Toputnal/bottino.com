@@ -1,0 +1,24 @@
+<?php
+
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->welcome_to_imp		= 'Bem-vindo ao IMP';
+$lang->javascript_needed	= 'O IMP utiliza JavaScript para executar funções na manipulação de mensagens.';
+$lang->user_name		= 'Usuário';
+$lang->password			= 'Senha';
+$lang->server			= 'Servidor';
+$lang->server_port		= 'Porta';
+$lang->folders			= 'Pastas';
+$lang->log_in			= 'Conectar';
+$lang->language                 = 'Idioma';
+
+$lang->login = '';
+$lang->timeout = 'Você digitou o nome errado ou sua conta foi bloqueada.  Por favor, tente novamente.';
+$lang->logout = 'Você foi desconectado do IMP.  Obrigado por utilizar o sistema. Se desejar conectar novamente, por favor, utilize o formulário abaixo.';
+$lang->nocert = 'Você precisar ter um certificado válido para acessar este site.';
+$lang->newuser_link = 'Introdução para novos usuários';
+$lang->alert_user_pass = 'Por favor forneça seu nome de usuário e senha.';
+
+?>

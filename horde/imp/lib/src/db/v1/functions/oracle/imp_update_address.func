@@ -1,0 +1,16 @@
+function imp_update_address ($old_address, $address, $nickname, $fullname, $user, $server) {
+   global $default;
+   
+   /* post: changes the entry for $old_address to $address, $nickname, $fullname.
+    returns true on success and false on failure
+    */
+   
+   if (!enterOracle(&$conn, &$cursor, "update $default->db_address_table set address='$address', nickname='$nickname', fullname='$fullname' where username='$user@$server' and address='$old_address'"
+		    ))
+     return false;
+   
+   if (!Ora_Commit($conn))
+     return leaveOracle($conn, $cursor, false);
+   
+   return leaveOracle($conn, $cursor, true);
+}

@@ -1,0 +1,21 @@
+function imp_get_addresses ($user, $server) {
+   global $default;
+   
+   /* post: returns a 2d array of addresses where each
+    element is an array in which element 0 is the address,
+    element 1 is the nickname, and element 2 is the fullname.
+    it returns false on failure.
+    */
+   
+   if (!($db=ifx_pconnect ($default->db_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($result = ifx_query($db, "select address, nickname, fullname from $default->db_address_table where user='$user@$server' order by nickname"))) { return false; }
+   
+   if (($rowcount = ifx_affected_row($rid))==0) { return false; }
+   
+   for ($i=0; $i<$rowcount; $i++)
+   {
+      $return[$i] = ifx_fetch_row ($result, "NEXT"); 
+   } 
+   
+   return($return);
+}

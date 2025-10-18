@@ -1,0 +1,48 @@
+<?php
+/*
+signup.help
+
+This is the help for the signup screen.
+
+*/
+$help->add(
+	SIGNUP_HELP_USERNAME1,
+	'Username',
+	'This is the username (ie. your account name) that identifies you to the mail system. (ie. jorcutt)'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME2,
+        'Username',
+        'Your second choice for a username. This is the username (ie. your account name) that identifies you to the mail system. (ie. jorcutt)'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME3,
+        'Username',
+        'Your third choice for a username. This is the username (ie. your account name) that identifies you to the mail system. (ie. jorcutt)'
+);
+
+$help->add(
+	SIGNUP_HELP_PASSWORD1,
+	'Password',
+	'This is the "secret" word that secures your account.  You should be careful not to give this to other people.  You can\'t access your mail account without the password.'
+);
+
+$help->add(
+        SIGNUP_HELP_PASSWORD2,
+        'Password',
+        'This is the "secret" word that secures your account.  You should be careful not to give this to other people.  You can\'t access your mail account without the password.'
+);
+
+$help->add(
+        SIGNUP_HELP_EMAIL,
+        'Email',
+        'This is a email account which we can send you confirmation and other notices to.'
+);
+
+$help->add(
+        SIGNUP_HELP_REAL_NAME,
+        'Real Name',
+        'Your real name.  You must supply your Full Real Name in order to obtain an account here.  This does not mean you have to have this name appear in your emails, just for our records.'
+);
+
+?>

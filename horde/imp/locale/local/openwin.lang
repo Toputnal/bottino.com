@@ -1,0 +1,10 @@
+<?php
+
+/* here include anything you want to override the locale strings - note that
+ * this will NOT be translated; what you put here shows up for EVERYone
+ */
+
+
+
+?>
+

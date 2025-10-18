@@ -1,0 +1,41 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->delete_folder_error = '<b>Feil</b>: mappa vart ikkje sletta';
+$lang->unsub_folder_error = '<b>Feil</b>: du fikk ikkje fjerna abonnementet på mappa';
+$lang->create_folder_error = '<b>Feil</b>: mappa vart ikkje oppretta';
+$lang->subscribe_folder_error = '<b>Feil</b>: du fekk ikkje abonnert på mappa.';
+$lang->rename_folder_error = '<b>Feil</b>: mappa vart ikkje flytta';
+$lang->none_selected = '<b>Feil</b>: ingen mapper var valgde';
+
+$lang->folders_title = 'Post mapper';
+$lang->confirm_delete = 'Dersom du slettar ei mappe, vil du også slette alle meldinga i mappa. \nEr du sikker på at du vil gjere dette?';
+
+$lang->subscribe_label = 'Administrere mappe abonnement';
+$lang->rename_label = 'Flytt ei mappe';
+$lang->delete_label = 'Slett ei mappe';
+$lang->create_label = 'Opprett ei ny mappe';
+$lang->unsub_label = 'Fjern abonnement på ei mappe';
+
+$lang->available = 'Tilgjengelege mapper:';
+$lang->selected = 'Velg mapper:';
+$lang->add_caption = "Legg til ei mappe";
+$lang->remove_caption = "Fjern ei mappe";
+
+$lang->unsub = 'Fjern abonnement';
+$lang->subscribe = 'Abonner';
+$lang->rename = 'Opprinneleg mappe:';
+$lang->renameTo = 'Til nytt namn:';
+$lang->delete = 'Mappenamn:';
+$lang->create = 'Mappenamn:';
+
+$lang->unsub_button = ' Fjern abonnement  på denne mappa ';
+$lang->subscribe_button = ' Abonner på denne mappa ';
+$lang->rename_button = ' Flytt denne mappa ';
+$lang->delete_button = ' Slett denne mappa ';
+$lang->create_button = ' Opprett denne mappa ';
+
+// must start with at least five (5) hyphens (-)
+$lang->select_spacer = '------------------------------';
+?>

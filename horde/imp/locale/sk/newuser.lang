@@ -1,0 +1,20 @@
+<?php
+
+/*
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+ 
+ */
+
+$lang = new HordeLocaleLang();
+
+$lang->newuser_title = 'IMP - dokumentácia pre nových u¾ívateµov';
+$lang->intro_title = 'Webmail - úvod';
+
+$lang->header_intro = 'Úvod';
+$lang->header_start = 'Prvé kroky';   # sounds funny
+$lang->header_entro = 'Záver';
+$lang->intro_return = 'Návrat';
+
+?>

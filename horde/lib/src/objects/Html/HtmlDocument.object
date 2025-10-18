@@ -1,0 +1,33 @@
+class HtmlDocument {
+  
+  /* Html Configuration Elements */
+  var $bg_file = '';                    /* url to a background image */
+  var $bg_color = '';                   /* background color */
+  var $text_color = '';                 /* text color */
+  var $link_color = '';                 /* link color */
+  var $vlink_color = '';                /* vlink color */
+  var $alink_color = '';                /* alink color */
+  
+  function generate_body() {
+    echo '<body';
+    if ($this->bg_file)         { echo ' background="'     . $this->bg_file . '"'; }
+    if ($this->bg_color)        { echo ' bgcolor="'        . $this->bg_color . '"'; }
+    if ($this->text_color)      { echo ' text="'           . $this->text_color . '"'; }
+    if ($this->link_color)      { echo ' link="'           . $this->link_color . '"'; }
+    if ($this->vlink_color)     { echo ' vlink="'          . $this->vlink_color . '"'; }
+    if ($this->alink_color)     { echo ' alink="'          . $this->alink_color . '"'; }
+    echo ">\n";
+  } /* END function generate_body() */
+  
+  function start() {
+    $this->generate_body();
+  }
+  
+  function stop() {
+    $this->end();
+  }
+  
+  function end() {
+    echo '</body>';
+  }
+}

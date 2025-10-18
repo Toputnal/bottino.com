@@ -1,0 +1,32 @@
+<b>Log In</b>
+<p align="justify">
+Semuanya mulai dari layar Login.  Sebelum Anda meggunakan fasilitas IMP, Anda harus login menggunakan username dan password Anda.
+</p>
+<p align="justify">
+Setelah mengisi, klik tombol "Login" untuk melanjutkan.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Mailbox</b>
+<p align="justify">
+Isi dari folder Inbox akan ditampilkan begitu setelah login.
+The contents of your Inbox folder will be displayed immediately upon logging in.  Daftar Mailbox menunjukkan isi dari masing-masing header surat (status surat, tanggal kirim, pengirim, judul surat, dan ukuran).  Setiap kolom mempunyai heading. Klik diatas heading akan menyebabkan urutan pada kolom tersebut.
+</p>
+<p>
+To view the contents of a message, click on the message's subject.  You'll be taken to the Message screen.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Layar Surat</b>
+<p align=justify">
+Layar surat menunjukkan isi dari surat yang ditunjuk.  Dari sini, Anda dapat melihat lampiran, membalas surat tersebut, menghapusnya, atau menuju ke surat berikutnya dalam mailbox.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Layar Tulis Surat</b>
+<p align="justify">
+Anda dapat mengirim mail dalam berbagai cara. Anda dapat memilih untuk menulis surat atau membalas sebuah surat. Manapun yang dilakukan, akan membuka window pengiriman surat.
+</p>
+<p align="justify">
+Pada layar penulisan surat, Anda diwajibkan menulis alamat tujuan, judul surat dan isi surat. Isilah kolom Ke: dan Judul Surat:). Setelah mengisi Anda juga dapat memeriksa ejaan dalam bahasa yang sudah disediakan. Apabila sudah selesai menulis, untuk mengirim surat tersebut tekan tombol Kirim Surat.
+</p>

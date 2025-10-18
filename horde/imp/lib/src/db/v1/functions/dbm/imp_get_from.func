@@ -1,0 +1,19 @@
+function imp_get_from ($user, $server) {
+    global $default;
+    $dbm = dbmopen( $default->db_pref_table, "r");
+    
+    if( !$dbm) {
+	return false;
+    }
+    
+    if( dbmexists( $dbm, $user)) {
+	$reply = unserialize(dbmfetch( $dbm,$user));
+	dbmclose( $dbm);
+	return $reply[2];
+    }
+    else {
+	dbmclose( $dbm);
+	
+	return false;
+    }  
+}

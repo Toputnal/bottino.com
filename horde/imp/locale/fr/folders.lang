@@ -1,0 +1,50 @@
+<?php
+
+/*
+ 
+ File: folders.lang
+ $Author: mhardy $
+ $Revision: 1.10.2.3 $
+ $Date: 1999/06/20 00:32:45 $
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+
+$lang = new HordeLocaleLang;
+
+$lang->delete_folder_error = '<tr><th colspan=5>Une erreur s\'est produite ; le dossier n\'a pas été effacé.</th></tr>';
+$lang->unsub_folder_error = '<tr><th colspan=5>Une erreur s\'est produite ; le dossier n\'a pas été désabonné.</th></tr>';
+$lang->create_folder_error = '<tr><th colspan=5>Une erreur s\'est produite ; le nouveau dossier n\'a pas été créé.</th></tr>';
+$lang->subscribe_folder_error = '<tr><th colspan=5>Une erreur s\'est produite ; le dossier n\'a pas été abonné.</th></tr>';
+$lang->rename_folder_error = '<tr><th colspan=5>Une erreur s\'est produite ; le dossier n\'a pas été renommé.</th></tr>';
+
+$lang->folders_title = 'Dossiers';
+$lang->confirm_delete = "Effacer un dossier entraîne la perte de tous les message qu'il contient.\\nÊtes vous sur de vouloir l'effacer?";
+
+$lang->unsub_label = 'Se désabonner à un dossier';
+$lang->subscribe_label = 'S\'abonner à un dossier';
+$lang->rename_label = 'Renommer un dossier';
+$lang->delete_label = 'Supprimer un dossier';
+$lang->create_label = 'Créer un nouveau dossier';
+
+$lang->unsub = 'Désabonnement';
+$lang->subscribe = 'Abonnement';
+$lang->rename = 'Renommer';
+$lang->renameTo = 'En';
+$lang->delete = 'Supprimer';
+$lang->create = 'Créer';
+
+$lang->unsub_button = ' désabonner ce dossier ';
+$lang->subscribe_button = ' abonner ce dossier ';
+$lang->rename_button = ' renommer ce dossier ';
+$lang->delete_button = ' supprimer ce dossier ';
+$lang->create_button = ' créer ce dossier ';
+
+?>

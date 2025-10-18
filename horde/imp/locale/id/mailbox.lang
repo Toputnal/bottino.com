@@ -1,0 +1,100 @@
+<?php
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function MailboxLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "Kotak surat: $current_mbox: Error: Surat $action_text Gagal";
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Surat';
+      else $messages = 'Surat';
+      
+      $action_text = $lang->$action;
+      return "Kotak surat: $current_mbox: $action_text $num $messages";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Surat';
+      else $messages = 'Surat';
+      
+      $action_text = $lang->$action;
+      return "Kotak surat: $current_mbox: $action_text $num $messages ke $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      global $this_client;
+      if ($this_client == '') { $this_client = new WebClient; }
+
+      if ($this_client->lynx) {
+	 return "Halaman $page dari $page_count";
+      } else {
+	 return "hal. <input type=\"text\" name=\"page\" value=\"$page\" size=\"1\"> dari $page_count";
+      }
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+       if ($nummsgs == 0) {
+	  return "0 Surat";
+       } elseif ($nummsgs == 1) {
+	  return "1 Surat";
+       } else {
+	  return "$begin - $end dari $nummsgs surat";
+       }
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang();
+require('./locale/id/openwin.lang');
+
+$lang->delete_link = 'Hapus';
+$lang->undelete_link = 'Batal Hapus';
+$lang->move_link = 'Pindah';
+$lang->copy_link = 'Salin';
+$lang->selected_mail = 'surat terpilih';
+
+$lang->sort_by_label = 'Urut Berdasarkan';
+$lang->date_label = 'Tanggal';
+$lang->from_label = 'Dari';
+$lang->subject_label = 'Judul Surat';
+$lang->size_label = 'Ukuran';
+$lang->to_label = 'Ke';
+
+$lang->select_all = 'Pilih semua';
+$lang->select_none = 'Batal pilih semua';
+$lang->empty_trash = 'Buang sampah';
+
+$lang->no_subject = '[Tanpa judul]';
+$lang->undisclosed_recipients = 'Undisclosed Recipients';
+$lang->mailbox = 'Kotak surat';
+
+$lang->message = 'Message';
+$lang->messages = 'Messages';
+
+$lang->deletion = 'Deletion';
+$lang->deleted = 'Deleted';
+$lang->undeletion = 'Undeletion';
+$lang->undeleted = 'Undeleted';
+$lang->move = 'Move';
+$lang->moved = 'Moved';
+$lang->copy = 'Copy';
+$lang->copied = 'Copied';
+$lang->expunge = 'Expunge';
+$lang->expunged = 'Expunged';
+
+$lang->reverse_sort = 'Urutan dibalik (terakhir atau terbesar ke terlama atau terkecil).';
+
+?>

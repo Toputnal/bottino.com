@@ -1,0 +1,20 @@
+function imp_set_from ($from, $user, $server) {
+   /*   global $imp_db, $db_server, $db_user, $db_pass, $pref_table; */
+   global $default;
+   
+   /* post: sets the signature to $signature for the database key $user@$server
+    returns true on success and false on failure
+    */
+   
+   if(!(imp_check_prefs($user,$server))) {
+      $sql = "insert into $default->db_pref_table (user, replyto) values ('$user@$server','$from')";
+   } else {
+      $sql = "update $default->db_pref_table set replyto='$from' where user='$user@$server'";
+   }
+   
+   if (!($db = mysql_pconnect($default->db_server_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($imp = mysql_select_db($default->db_name, $db))) { return false; }
+   if (!($result = mysql_db_query($default->db_name, $sql, $db))) { return false; }
+   
+   return true;
+}

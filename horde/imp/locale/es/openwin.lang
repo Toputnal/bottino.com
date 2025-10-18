@@ -1,0 +1,23 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+/* You can customize your window sizes for each language here */
+/* Puedes personalizar los tamaños de tus ventanas para cada lenguaje aqui*/
+
+
+$lang->contact_ldap_width = '600';
+$lang->contact_ldap_height = '525';
+$lang->contact_ldap_noaddy_width = '600';
+$lang->contact_ldap_noaddy_height = '250';
+$lang->contact_width = '600';
+$lang->contact_height = '330';
+$lang->contact_add_width = '500';
+$lang->contact_add_height = '200';
+$lang->compose_height = '650';
+$lang->compose_width = '630' ;
+
+?>

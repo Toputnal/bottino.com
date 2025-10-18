@@ -1,0 +1,20 @@
+/* written by Mike Hardy (mhardy@www.glacier.rice.edu) */
+function caching_headers($Check_Client = false) {
+
+    /* We use the defaults object, and the WebClient object in this function */
+    global $default, $this_client;
+
+    /* See if the user wants to cache the pages or not */
+   if($default->cache_pages == false) {
+
+       /* Only send the cache-control if the caller thinks the client may have problems*/
+       if(($Check_Client == false) || ((isset($this_client) && ($this_client->forms_without_cache == true)))) {
+
+	   /* the user doesn't want caching, send all the no-cache headers we can think of */
+	   header( 'Cache-Control: no-cache' );
+	   header( 'Cache-Control: must-revalidate' );
+	   header( 'Pragma: no-cache' );
+	   header( 'Expires: 0' );
+       }
+   }
+}

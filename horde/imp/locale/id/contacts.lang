@@ -1,0 +1,81 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><th>Error; entry tidak dihapus dari daftar alamat.</th></tr>';
+$lang->error_address_chars = '<tr><th>Ada karakter ilegal pada alamat e-mail. Sudah dimasukkan tanpa karakter ilegal tersebut; silakan ganti perlu.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Ada karakter ilegal pada nama panggilan. Sudah dimasukkan tanpa karakter ilegal tersebut; silakan ganti bila perlu.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Ada karakter ilegal pada nama lengkap. Sudah dimasukkan tanpat karakter ilegal tersebut; silakan ganti bila perlu.</th></tr>';
+$lang->error_create_address = '<tr><th>Error; entry tidak dimasukkan.</th></tr>';
+$lang->error_update_address = '<tr><th>Error; entry tidak dirubah.</th></tr>';
+
+$lang->addressbook_title = 'Daftar Alamat';
+$lang->address_string = 'Alamat';
+$lang->nickname_string = 'Panggilan';
+$lang->fullname_string = 'Nama Lengkap';
+$lang->new_address_string = 'Alamat Baru';
+$lang->new_nickname_string = 'Panggilan Baru';
+$lang->new_fullname_string = 'Nama Lengkap Baru';
+$lang->delete_string = 'Hapus';
+$lang->change_string = 'Ganti alamat ini';
+
+$lang->insert_into_to = ' Masukkan ke Ke: ';
+$lang->insert_into_cc = ' Masukkan ke Tembusan: ';
+$lang->insert_into_bcc = ' Masukkan ke Tembusan Tertutup: ';
+$lang->close_window = ' Tutup Jendela ';
+$lang->before_search = 'LDAP search results will be listed here.';
+
+$lang->action_add_address = 'Menambah daftar alamat';
+$lang->action_update_address = 'Update daftar alamat';
+$lang->action_delete_address = 'Menghapus daftar alamat';
+$lang->action_insert_address = 'Memasukkan kedalam jendela penulisan surat';
+
+$lang->button_add_address = 'Tambahkan alamat ini';
+$lang->button_update_address = 'Update alamat ini';
+$lang->button_delete_address = 'Hapus alamat ini';
+$lang->button_insert_address = 'Masukkan alamat ini';
+
+$lang->alert_no_compose = 'Anda hanya dapat memasukkannya ke jendela penulisan surat.';
+
+$lang->no_ldap_server = 'There was no LDAP server specified.';
+$lang->no_ldap_connection = 'Couldn\'t establish connection to LDAP Server.';
+$lang->no_ldap_bind = 'Couldn\'t bind to LDAP server.';
+
+$lang->too_many_results = 'Sorry, too many results.  Please try to narrow the search scope.';
+
+$lang->ldap_add = ' Add ';
+$lang->ldap_clear = ' Clear ';
+$lang->ldap_insertaddr = ' Insert into Contacts ';
+
+$lang->ldap_no_results = 'No appropriate entries found.';
+
+$lang->search = 'Search the';
+$lang->directory = 'directory';
+$lang->where = 'where the';
+$lang->uid = 'UID';
+$lang->mail = 'E-Mail Address';
+$lang->sn = 'Surname';
+$lang->givenname = 'First Name';
+$lang->ou = 'Organizational Unit';
+$lang->cn = 'Name';
+$lang->begins = 'begins with';
+$lang->contains = 'contains';
+$lang->ends = 'ends with';
+$lang->is_strict = 'is (strict)';
+$lang->is = 'is';
+$lang->sounds = 'sounds like';
+$lang->submit_button = ' Start Search ';
+
+$lang->add_contact = ' Add Contact ';
+$lang->del_contact = ' Delete Contact ';
+$lang->update_contact = ' Update Contact ';
+$lang->contacts = 'Contacts';
+$lang->ldapsearch = 'LDAP Search';
+$lang->ldapresults = 'LDAP Results';
+$lang->select = 'Select ';
+$lang->add_to_contacts = 'Add To Contacts';
+$lang->submit = 'Submit' ;
+
+?>

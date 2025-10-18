@@ -1,0 +1,4 @@
+<p align="justify">
+Denne innføringa har forhåpentlegvis gitt deg ei generell forståing for korleis web epost-lesaren fungerar. Du vil heilt sikkert kjenne deg komfortabel med den etter å ha nytta den til å sende og motta e-post, og har sett kor enkelt det er å halde orden på mappene på e-post tenaren.
+
+</p>

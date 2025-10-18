@@ -1,0 +1,9 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+
+$lang->select_title = 'Seleção de Pastas do IMP';
+$lang->open_folder = 'Abrir esta pasta:';
+
+?>

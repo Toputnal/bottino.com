@@ -1,0 +1,15 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->spelling_title = 'Mensaje de sugerencias ortigráficas';
+$lang->select_lang_for_ispell = 'Idioma';
+
+$lang->no_errors = 'No hay errores ortográficos.';
+?>

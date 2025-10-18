@@ -1,0 +1,16 @@
+function imp_check_prefs($user,$server) {
+   /* Checks for an existing prefs line in the db.
+    Returns true or false. */
+   
+   global $default;
+   
+   $sql="select user from $default->db_pref_table where user='$user@$server'";
+   if (!($db = mysql_pconnect($default->db_server_name,
+			      $default->db_user_name, $default->db_password))) { 
+      return false; 
+   }
+   if (!($imp = mysql_select_db($default->db_name, $db))) { return false; }
+   if (!($result = mysql_db_query($default->db_name, $sql, $db))) { return false; }
+   if (mysql_num_rows($result)>0) return true;
+   else return false;
+}

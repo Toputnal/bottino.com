@@ -1,0 +1,48 @@
+<?php
+/*
+signup.help
+
+This is the help for the signup screen.
+
+*/
+$help->add(
+	SIGNUP_HELP_USERNAME1,
+	'Nom',
+	'Il s\'agit du nom (ie. le nom du compte) qui vous identifie vis à vis du système de courrier électronique. (par exemple, dupond)'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME2,
+        'Nom',
+        'Votre second choix pour le nom qui vous identifie vis à vis du système de courrier électronique. (par exemple, dupond)'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME3,
+        'Nom',
+        'Votre troisième choix pour le nom qui vous identifie vis à vis du système de courrier électronique. (par exemple, dupond)'
+);
+
+$help->add(
+	SIGNUP_HELP_PASSWORD1,
+	'Mot de passe',
+	'Il s\'agit du mot "secret" qui sécurise votre compte. Vous ne devez le transmettre sous aucun prétexte. Vous ne pouvez accéder à votre compte de courrier électronique sans ce mot de passe.'
+);
+
+$help->add(
+        SIGNUP_HELP_PASSWORD2,
+        'Mot de passe',
+		  'Il s\'agit du mot "secret" qui sécurise votre compte. Vous ne devez le transmettre sous aucun prétexte. Vous ne pouvez accéder à votre compte de courrier électronique sans ce mot de passe.'
+);
+
+$help->add(
+        SIGNUP_HELP_EMAIL,
+        'Adresse électronique',
+        'Il s\'agit de l\'adresse à laquelle seront envoyer la confirmation de création du compte, ou d\'autres informations.'
+);
+
+$help->add(
+        SIGNUP_HELP_REAL_NAME,
+        'Vrai nom',
+        'Votre vrai nom. Vous devez renseigner ce champ afin d\'obtenir un compte.'
+);
+
+?>

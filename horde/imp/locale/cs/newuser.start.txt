@@ -1,0 +1,34 @@
+<b>Pøihlá¹ení</b>
+<p align="justify">
+Ve¹kerá pøihlá¹ení zaèínají na Pøihla¹ovací obrazovce. Pøed pou¾itím se musíte pøipojit ke svému IMAP úètu s pou¾itím u¾ivatelského jména a hesla, která vám byla pøidìlena.
+</p>
+<p align="justify">
+Zaènìte zapsáním jména a hesla do pøíslu¹ných políèek. Potom vyberte IMAP server, ke kterému se chcete pøipojit.
+</p>
+<p align="justify">
+Po vyplnìní tìchto tøí políèek pokraèujte stiskem tlaèítka "Pøihlásit".
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Výpis schránky</b>
+<p align="justify">
+Ihned po pøihlá¹ení se zobrazí obsah schránky s novou po¹tou. Ve výpisu je zobrazen obsah hlavièky ka¾dé zprávy (stav zprávym datum odeslání, odesilatel a velikos). Ka¾dý sloupec má záhlaví s popisem. Kliknutím na záhlaví se výpis pøetøídí podle daného sloupce.
+</p>
+<p>
+K zobrazení obsahu zprávy staèí kliknout na pøedmìt zprávy.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Obrazovka se zprávou</b>
+<p align=justify">
+Na této obrazovce se vypisuje obsah vybrané zprávy. Odsud mù¾ete prohlí¾et pøílohy zprávy, odpovídat na zprávu, smazat nebo se pøesunout na dal¹í zprávu ve schránce.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Napsat</b>
+<p align="justify">
+Zprávu lze poslat nìkolika zpùsoby. Mù¾ete buï napsat novou zprávu nebo odpovìdìt na ji¾ existující. A» pou¾ijete kteroukoli z nich, otevøe se standardní okno Napsat zprávu.
+</p>
+<p align="justify">
+Okno Napsat umo¾òuje zadat, kromì jiného, hlavnì adresu pøíjemce (komu posíláte zprávu), pøedmìt a obsah zprávy. Jednodu¹e vyplòte pøílu¹ná políèka u vr¹ku okna (vy¾adováno je pouze políèko Komu:, ale doporuèuje se vyplnit i políèko Vìc:), a pak napi¹te zprávu do spodnícho velkého políèka. Po dokonèení zprávy mù¾ete nechat zkontrolovat pravopis. Stlaèením tlaèítka Poslat ode¹lete zprávu pøíjemnci.
+</p>

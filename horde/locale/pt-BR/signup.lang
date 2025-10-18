@@ -1,0 +1,28 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->welcome_to_horde		= 'Bem-vindo ao HORDE';
+$lang->user_name		= 'Nome Desejado';
+$lang->user_name1               = 'Primeira Opção';
+$lang->user_name2               = 'Segunda Opção';
+$lang->user_name3               = 'Terceira Opção';
+$lang->password			= 'Senha Desejada';
+$lang->password1                = 'Digite a Senha';
+$lang->password2                = 'Digite a Senha Novamente';
+$lang->sign_up                  = 'cadastrar';
+$lang->email			= 'Endereço de Email';
+$lang->real_name                = 'Nome Real';
+$lang->horde_signup             = 'Cadastrar um conta nova';
+$lang->personal_info            = 'Informação Pessoal';
+$lang->alert                    = 'Por favor, preencha todos os campos';
+$lang->alert_pass               = 'As Senhas não são iguais';
+$lang->button_signup            = 'Enviar Cadastro';
+$lang->button_cancel_signup     = 'Cancelar Cadastro';
+$lang->status_send_success      = 'Cadastro Enviado com Sucesso';
+$lang->signup = '';
+$lang->intro  = 'Para obter uma conta aqui é necessário que nos informe alguns dados.  Precisamos de cada um deles para poder criar sua conta.  Por favor, note que levará algum tempo para cadastrarmos a sua conta.  Você receberá uma confirmação por email quando a conta for criada.';
+$lang->signup_subject            = '[Cadastro no Horde] ';
+$lang->signup_message            = 'Resultado do Cadastramento Online';
+
+?>

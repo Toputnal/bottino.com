@@ -1,0 +1,21 @@
+function mime_view_zip( $mime ) {
+   global $mbox, $default;
+   $mime->fetch_contents();
+   $zip_name = "/tmp/imp.zip.".date("Y-M-D_H:i:s")."__".md5($mime->contents);
+   $fh = fopen( $zip_name, "w" );
+   fwrite( $fh, imap_base64( $mime->contents ) );
+   fclose( $fh );
+   $pipe = popen("$default->path_to_unzip -m $zip_name  2>&1 |grep -v Archive","r");
+   $data = "<b><u>Contents of ZIP file</u></b><br><table><tr><td align=left><pre>";
+   while( ($rc=fgets($pipe,10)) )
+     $data.= $rc;
+   pclose( $pipe );
+   $data .="</pre></td></tr></table><br><b><u>Details of ZIP file</u></b><br><table><tr><td align=left><pre>";
+   $pipe = popen("$default->path_to_unzip -mvh $zip_name  2>&1 |grep -v Archive","r");
+   while( ($rc=fgets($pipe,10)) )
+     $data.= $rc;
+   pclose( $pipe );
+   $data .="</pre></td></tr></table>";
+   unlink("$zip_name");
+   return $data;
+}

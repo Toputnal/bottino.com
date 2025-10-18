@@ -1,0 +1,3 @@
+<p align="justify">
+Velkommen til IMAP webMail Program (IMP)!  Gennem IMP's intuitive brugerflade, vil du være i stand til at gå ind i og kontrollere din IMAP post konto gennem brug af det simple udstyr i en standar internet browser.
+</p>

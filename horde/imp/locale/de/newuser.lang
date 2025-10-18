@@ -1,0 +1,26 @@
+<?php
+
+/*
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+$lang = new HordeLocaleLang();
+
+$lang->newuser_title = 'IMP Dokumentation f&uuml;r neue Benutzer';
+$lang->intro_title = 'Webmail Einf&uuml;hrung';
+
+$lang->header_intro = 'Einf&uuml;hrung';
+$lang->header_start = 'Die ersten Schritte';   # sounds funny
+$lang->header_entro = 'Schlussfolgerung';
+$lang->intro_return = 'Zur&uuml;ck zum Login Schirm';
+
+?>

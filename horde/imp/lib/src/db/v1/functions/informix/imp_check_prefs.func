@@ -1,0 +1,12 @@
+function imp_check_prefs($user,$server) {
+   global $default;
+   /* Checks for the presence of a row in prefs table for user='$user@$server' */
+   if (!($db=ifx_pconnect ($default->db_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($result = ifx_query($db, "select user from $default->db_pref_table where user='$user@$server'"))) { return false; }
+   
+   $row = ifx_fetch_row ($result, "NEXT");
+   if ($row) 
+     return true; 
+   else
+     return false;
+}

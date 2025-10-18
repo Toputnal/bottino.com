@@ -1,0 +1,45 @@
+
+<HTML>
+<HEAD>
+<TITLE>Steve Bottino's Woodworking Order Form</TITLE>
+</HEAD>
+<BODY BACKGROUND="" BGCOLOR="#000000" TEXT="#ffffff" LINK="#0000ff" VLINK="#800080" ALINK="#ff0000">
+
+<center>
+  <h1><font color="#008000">Online Ordering Form</font></h1>
+<p>
+<TABLE>
+<FORM METHOD="POST" ACTION="http://www2.inil.com/scripts/f2m/form2mail.pl">
+<tr><td>Name: </td><td><input type=text name="RealName" size=40 maxlength=40><br></td></tr>
+<tr><td>email: <EM><FONT SIZE=-1>(required)</FONT></EM> </td><td><input type=text name="email" size=40 maxlength=40><br></td></tr>
+<tr><td>Interested in: </td><td>
+    <select name="ITEM">
+    <option>Custom Wood Pen/Pencil Set
+    <option>Desk Plaque
+    <option>Household Name Plaque
+    <option>Other Custom Woodworking
+    </select><br></td></tr>
+<tr><td colspan=2>How can we help you:<EM><FONT SIZE=-1>(required)</FONT></EM><br>
+<TEXTAREA name="Comments" COLS=60 ROWS=10 WRAP=physical></TEXTAREA><br></td></tr>
+<input type=hidden name="subject" value="Orders for Bottino's Woodworking">
+<input type=hidden name="title" value="Thank You. We will get back to you shortly.">
+<input type=hidden name="recipient" value="orders@bottino.com">
+<input type=hidden name="bgcolor" value="#FFF8E0">
+<input type=hidden name="required" value="Comments,email">
+<input type=hidden name="env_report" value="HTTP_USER_AGENT">
+<input type=hidden name="font_face" value="Arial,Terminal">
+<input type=hidden name="font_size" value="4">
+<input type=hidden name="return_link_url" target="_top" value="">
+<input type=hidden name="return_link_title" value="">
+<input type=hidden name="sort" value="order:RealName,email,ITEM,Comments">
+<input type=hidden name="hide_blanks" value="1">
+</TABLE>
+<P align="center"><input type=submit value="Send email"> <input type=reset value="Reset Form"></P>
+</form>
+<P>
+<a href="http://www.bottino.com" target="_top">The Bottino Home Page</a>
+</P></center>
+</BODY>
+</HTML>
+
+

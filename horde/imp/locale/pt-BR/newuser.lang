@@ -1,0 +1,13 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->newuser_title = 'Documentação do IMP para Usuário Novo';
+$lang->intro_title = 'Introdução ao Webmail';
+
+$lang->header_intro = 'Introdução';
+$lang->header_start = 'Começando';
+$lang->header_entro = 'Conclusão';
+$lang->intro_return = 'Retornar para a Tela Principal';
+
+?>

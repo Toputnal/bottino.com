@@ -1,0 +1,26 @@
+class HtmlFont {
+  
+  var $color = 'black';
+  var $face  = 'sans-serif';
+  var $size  = 2;
+  
+  function generate_font() {
+    echo '<font';
+    echo ' color="' . $this->color . '"';
+    echo ' face="' . $this->face . '"';
+    echo ' size="' . $this->size . '"';
+    echo '>';
+  }
+  
+  function start() {
+    $this->generate_font();
+  }
+  
+  function stop() {
+    $this->end();
+  }
+  
+  function end() {
+    echo( '</font>' );
+  }
+}

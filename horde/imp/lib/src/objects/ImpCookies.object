@@ -1,0 +1,103 @@
+class ImpCookies extends HordeCookies {
+   
+   /* the strtr in the cookie functions is NOT encryption. SSL is
+    * relied on for the encryption - if you do not use SSL, NONE of this is
+    * secure. this is just in case cookie values get displayed on the screen,
+    * or something similar. If someone has a better way, please let me know.
+    */
+   
+   /*
+    Cookies managed by this object -
+      chuckmIMPsrvr (Host name of the remote server):
+         $this->set_server($server);
+         $this->get_server();
+      chuckmIMPport (Server Port on the remote server):
+         $this->set_port($port);
+         $this->get_port();
+      chuckmIMPfldr (path to IMAP folders):
+         $this->set_folder($folder);
+         $this->get_folder();
+      chuckmIMPmsgl (Sorted message list):
+         $this->set_msgl($msgl);
+         $this->get_msgl();
+      chuckmIMPlang (Language):
+         $this->set_lang($lang);
+         $this->get_lang();
+    */
+   
+   function ImpCookies() {
+      $this->HordeCookies();
+   }
+   
+   function set_server ($server = '') {
+      global $default;
+      if (!$server) $server = $default->server;
+      $this->set('chuckmIMPsrvr', $server);
+      return $server;
+   }
+   
+   function get_server () {
+      global $default;
+      return $this->get('chuckmIMPsrvr', $default->server);
+   }
+   
+   function set_port ($port = '') {
+      global $default;
+      if (!$port) $port = $default->port;
+      $this->set('chuckmIMPport', $port);
+      return $port;
+   }
+   
+   function get_port () {
+      global $default;
+      return $this->get('chuckmIMPport', $default->port);
+   }
+   
+   function set_folder ($folder = 'NULL') {
+      global $default;
+      if ($folder == '') $folder = 'NULL';
+      $this->set('chuckmIMPfldr', $folder);
+      return $folder;
+   }
+   
+   function get_folder () {
+      global $default;
+      $folder = $this->get('chuckmIMPfldr', $default->folders);
+      if ($folder == 'NULL') return '';
+      else return $folder;
+   }
+   
+   function set_msgl ($msgl) {
+      setcookie('chuckmIMPmsgl', implode($msgl, '.'), 0, $this->path, '', $this->secure);
+   }
+   
+   function get_msgl () {
+      global $chuckmIMPmsgl;
+      return @explode('.', $chuckmIMPmsgl);
+   }
+   
+   function set_lang ($lang) {
+      setcookie('chuckmIMPlang', $lang, 0, $this->path, '', $this->secure);
+      return $lang;
+   }
+   
+   function get_lang () {
+      global $chuckmIMPlang;
+      if (isset($chuckmIMPlang)) {
+        return $chuckmIMPlang;
+      } else {
+	return false;
+      }
+   }
+   
+   function initialize() {
+      /* invalidate any previous cookies */
+      setcookie('chuckmIMPuser');
+      setcookie('chuckmIMPpass');
+      setcookie('chuckmIMPsrvr');
+      setcookie('chuckmIMPport');
+      setcookie('chuckmIMPfldr');
+      setcookie('chuckmIMPmsgl');
+   }
+   
+}

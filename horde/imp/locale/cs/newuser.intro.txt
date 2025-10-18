@@ -1,0 +1,3 @@
+<p align="justify">
+Vítejte v IMAP webMail Program (IMP). Pomocí intuitivního rozhraní mù¾ete jednodu¹e pøistupovat a spravovat Vá¹ po¹tovní úèet pomocístandardního WWW prohlí¾eèe.
+</p>

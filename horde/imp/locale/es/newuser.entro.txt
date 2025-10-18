@@ -1,0 +1,7 @@
+<!******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************>
+<p align="justify">
+Esperamos haberte dado una visión general de como trabaja la interface del Correo de Web. Estarás seguro y te sentirás a gusto con ella después de ver lo fácil y conveniente que es leer y enviar correo, tan bien como manejar tu cuenta de correo IMAP.
+</p>

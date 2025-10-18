@@ -1,0 +1,54 @@
+<?php
+
+/*
+ 
+ File: folders.lang
+ $Author: rkrusty $
+ $Revision: 1.4.2.1 $
+ $Date: 1999/05/12 01:02:34 $
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+ 
+ */
+
+
+$lang = new HordeLocaleLang();
+
+$lang->delete_folder_error = '<tr><th colspan=5>Do&#353;lo k chybe: prieèinok nebol zmazaný</th></tr>';
+$lang->unsub_folder_error = '<tr><th colspan=5>Do&#353;lo k chybe: prieèinok nebol odpojený</th></th>'; 
+$lang->create_folder_error = '<tr><th colspan=5>Do&#353;lo k chybe: nový prieèinok nebol vytvorený</th></tr>';
+$lang->subscribe_folder_error = '<tr><th colspan=5>Do&#353;lo k chybe: prieèinok nebol pripojený</th></tr>';
+$lang->rename_folder_error = '<tr><th colspan=5>Do&#353;lo k chybe: prieèinok nebol premenovaný</th></tr>';
+$lang->none_selected = '<tr><th colspan=5>Do&#353;lo k chybe: &#382;iadny prieèinok nebol vybraný</th></tr>';
+
+$lang->folders_title = 'Po&#353;tové prieèinky';
+$lang->confirm_delete = 'Zmazanie priecinku vymaze vsetky správy v mom ulozené.\n Naozaj zmazat tento priecinok ?';
+
+$lang->unsub_label = 'Odpoji&#357; sa od tohto prieèinku.';  ### sounds funny
+$lang->subscribe_label = 'Pripoji&#357; sa k tomuto prieèinku';
+$lang->rename_label = 'Premenova&#357; prieèinok';
+$lang->delete_label = 'Zmaza&#357; prieèinok';
+$lang->create_label = 'Vytvori&#357; nový prieèinok';
+
+$lang->available = 'Existujúce prieèinky:';
+$lang->selected = 'Vybrané prieèinky:';
+$lang->add_caption = "Pridat`";
+$lang->remove_caption = "Odstránit`";
+
+$lang->unsub = 'Odpoji&#357;';
+$lang->subscribe = 'Pripoji&#357;';
+$lang->rename = 'Premenova&#357;';
+$lang->renameTo = 'na';
+$lang->delete = 'Zmaza&#357;';
+$lang->create = 'Vytvori&#357;';
+
+$lang->unsub_button = ' Odpojit` ';
+$lang->subscribe_button = ' Pripojit` ';
+$lang->rename_button = ' Premenovat` ';
+$lang->delete_button = ' Zmazat` ';
+$lang->create_button = ' Vytvorit` ';
+
+// must start with at least five (5) hyphens (-)
+$lang->select_spacer = '------------------------------';
+?>

@@ -1,0 +1,18 @@
+function imp_set_fullname ($fullname, $user, $server) {
+   global $default;
+   
+   /* post: sets the fullname to $fullname for the database key $user@$server
+    returns true on success and false on failure
+    */
+   
+   if (imp_check_prefs($user, $server)) {
+      $sql = "update $default->db_pref_table set fullname='$fullname' where user='$user@$server'";
+   } else {
+      $sql = "insert into $default->db_pref_table (user, fullname) values ('$user@$server', '$fullname')";
+   }
+   
+   if (!($db=ifx_pconnect ($default->db_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($result = ifx_query($db, $sql))) { return false; }
+   
+   return true;
+}

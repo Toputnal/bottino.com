@@ -1,0 +1,27 @@
+/* Define all of the actions */
+define("NO_ACTION",           0);
+define("HORDE_LOGIN",         1);
+define("MAILTO",              2);
+define("HORDE_SIGNUP",        3);
+define("SEND_MESSAGE",        4);
+
+
+/* MENU Modes */
+define("HORDEMENU_DORMANT",  100 );
+define("HORDEMENU_MAIN",     200 );
+define("HORDEMENU_BLANK",    999 );
+
+/* -- Manager.php3 -- */
+/* -- User Management -- */
+
+define( "MGR_USER_ADD_FRM",             10100 );
+define( "MGR_USER_ADD",                 80100 );
+
+define( "MGR_USER_SELECT_FRM",          90000 );
+define( "MGR_USER_VIEW_FRM",            90010 );
+
+define( "MGR_USER_EDIT_FRM",            10201 );
+define( "MGR_USER_EDIT",                80200 );
+
+define( "MGR_USER_DELETE_FRM",          10300 );
+define( "MGR_USER_DELETE",              80808 );

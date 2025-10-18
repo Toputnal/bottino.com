@@ -1,0 +1,39 @@
+<?php
+
+/*
+ 
+ File: prefs.lang
+ $Author: chuck $
+ $Revision: 1.10.4.1 $
+ $Date: 1999/05/18 21:07:07 $
+ 
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>Es ist ein Fehler aufgetreten. Ihre Unterschrift wurde nicht erneuert.</th></tr>'; # erneuert sounds funny
+$lang->language_error = '<tr><th>Es ist ein Fehler aufgetreten. Ihre Spracheinstellung wurde nicht erneuert.</th></tr>';
+$lang->from_error = '<tr><th>Es ist ein Fehler aufgetreten. Ihre &quot;Von&quot; Adresse wurde nicht erneuert.</th></tr>';
+$lang->fullname_error = '<tr><th>Es ist ein Fehler aufgetreten; Ihr vollst&auml;ndiger Name wurde nicht erneuert.</th></tr>';
+
+$lang->save_button = ' Einstellungen speichern ';
+
+$lang->edit_from = '&quot;Von&quot; Zeile editieren';
+$lang->edit_fullname = 'Vollst&auml;ndigen Namen editieren';
+$lang->edit_lang = 'Bevorzugte Sprache w&auml;hlen';
+$lang->edit_sig = 'Unterschrift editieren';
+
+$lang->prefs_title = 'IMP Einstellungen';
+
+?>

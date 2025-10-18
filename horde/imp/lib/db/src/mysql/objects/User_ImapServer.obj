@@ -1,0 +1,37 @@
+class HordeMysqlDb_User_ImapServer {
+   var $db_connection_handle;
+
+   /*
+   Function       : HordeMysqlDb_User_ImapServer
+   Parameters     : NONE
+   Return Values  : NONE
+   Purpose        : To instanciate a instance of the HordeMysqlDb_User_ImapServer object.
+   */
+   Function HordeMysqlDb_User_ImapServer() {
+   $db_connection_handle = false;
+   } /* END HordeMysqlDb_User_ImapServer() */
+
+
+   /* CascadeConnection() -   Cascades the connection handle down to 
+                              the subobjects */
+   Function CascadeConnection() {
+   } /* END CascadeConnection */
+
+   /*
+   Function       : ListAll
+   Parameters     : (HordeUser)
+   Return Values  :
+      TRUE, (Array - ImapServer)
+      FALSE, ERROR_ID
+   Purpose        : To return an array of imap servers that the user has available to them.
+   */
+   Function ListAll( $ThisUser ) {
+
+   /* Make sure the database handle is available */
+   if ( $this->db_connection_handle == false ) {
+      return array( false, DB_NOT_CONNECTED, 'No connection available to object.' );
+   }
+ 
+   } /* END ListAll() */
+
+}

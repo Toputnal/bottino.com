@@ -1,0 +1,48 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Champ De:',
+	'Ce champ doit contenir une adresse e-mail. Les destinataires de votre e-mail verront qu\'il a été émis à partir de cette adresse. Ce doit être votre adresse mail'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'Champ A:',
+	'Il s\'agit des adresses des destinataires. Les adresses doivent être séparées par une virgule. Vous pouvez entrer le surnom d\'un des correspondant tel qu\'il apparaît dans votre carnet d\'adresse ; il sera alors automatiquement remplacé par son adresse e-mail.'
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Champ Copie:',
+	'Il s\'agit des adresses des correspondants à qui vous souhaitez envoyer le mail en copie. Comme pour le champ "A:", vous pouvez entrer le surnom d\'un des correspondant tel qu\'il apparaît dans votre carnet d\'adresse ; il sera alors automatiquement remplacé par son adresse e-mail.  Les adresses doivent être séparées par une virgule.'
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Champ Copie discrète:',
+	'Ce champ est similaire au champ "Copie:", mais les destinataires du mail (champ A:) ne pourront pas voir la liste des adresses qui y sont placées.'
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Champ Sujet:',
+	'Ce champ contient le sujet du mail.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Pièce à joindre',
+	'Ce champ sert à joindre un document au mail. Pour ajouter une pièce jointe, choisisser un fichier à l\'aide du bouton "Browse", puis appuer sur "Valider". '
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Options',
+	'Ce champ regroupe les autres options du message.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACHED,
+	'Pièce attachées',
+	'Ce champ liste les différentes pièces jointes à ce message. Pour ajouter une pièce jointe, choisisser un fichier à l\'aide du bouton "Browse", puis appuer sur "Valider". Pour supprimer une pièce jointe, sélectionnée la au moyen de la case à cocher, puis appuer sur le bouton "Supprimer la sélection".'
+);
+?>

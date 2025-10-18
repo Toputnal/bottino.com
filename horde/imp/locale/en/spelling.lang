@@ -1,0 +1,10 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->spelling_title = 'Message Spelling Suggestions';
+$lang->select_lang_for_ispell = 'Language';
+
+$lang->no_errors = 'No Spelling Errors.';
+?>

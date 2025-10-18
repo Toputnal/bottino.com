@@ -1,0 +1,15 @@
+function imp_get_lang ($user, $server) {
+   global $default;
+   $result = '';
+   
+   /* post: returns the language
+    */
+   
+   if (!enterOracle(&$conn, &$cursor, "SELECT lang from $default->db_pref_table where username='$user@$server'"))
+     return false;
+   
+   if (Ora_Fetch($cursor))
+     $result = Ora_GetColumn($cursor, 0);
+   
+   return leaveOracle($conn, $cursor, $result);
+}

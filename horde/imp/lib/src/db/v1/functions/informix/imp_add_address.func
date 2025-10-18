@@ -1,0 +1,13 @@
+function imp_add_address ($address, $nickname, $fullname, $user, $server) {
+   global $default;
+   
+   /* post: adds $address, $nickname, $fullname to the addressbook for $user@$server
+    returns true on success and false on failure
+    */
+   
+   if (!($db=ifx_pconnect ($default->db_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($result = ifx_query($db, "delete from $default->db_address_table where user='$user@$server' and address='$address'"))) { return false; }
+   if (!($result = ifx_query($db, "insert into $default->db_address_table values ('$user@$server', '$address', '$nickname', '$fullname')"))) { return false; }
+   
+   return true;
+}

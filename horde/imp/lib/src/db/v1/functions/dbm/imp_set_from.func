@@ -1,0 +1,20 @@
+function imp_set_from ($from,$user,$server) {
+    global $default;
+    if( !$from) {
+	$from="";
+    }
+    $dbm = dbmopen( $default->db_pref_table, "w");
+    if( ! $dbm) {
+	$dbm = dbmopen( $default->db_pref_table, "n");
+    }
+    if( dbmexists( $dbm, $user)) {
+	$old_array = unserialize( dbmfetch( $dbm, $user));
+	$new_array = array( $old_array[0], $old_array[1], $from, $old_array[3]);
+    }   
+    else {
+	$new_array = array( "", "", $from, "");
+    }
+    dbmreplace( $dbm, $user, serialize( $new_array));
+    dbmclose( $dbm);
+    return true;
+}

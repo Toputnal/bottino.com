@@ -1,0 +1,28 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->welcome_to_horde		= 'Willkommen zu HORDE';
+$lang->user_name		= 'Gew&uuml;nschter Benutzername';
+$lang->user_name1               = 'Erste Wahl';
+$lang->user_name2               = 'Zweite Wahl';
+$lang->user_name3               = 'Dritte Wahl';
+$lang->password			= 'Gew&uuml;nschtes Passwort';
+$lang->password1                = 'Passwort eingeben';
+$lang->password2                = 'Passwort wiederholen';
+$lang->sign_up                  = 'einschreiben';
+$lang->email			= 'E-Mail Adresse';
+$lang->real_name                = 'Name';
+$lang->horde_signup             = 'Konto beantrage';
+$lang->personal_info            = 'Pers&ouml;nliche Informationen';
+$lang->alert                    = 'Bitte alle Felder ausf&uuml;llen';
+$lang->alert_pass               = 'Passw&ouml;rter stimmen nicht &uuml;berein';
+$lang->button_signup            = 'Einschreibung abschicken';
+$lang->button_cancel_signup     = 'Einschreibung abbrechen';
+$lang->status_send_success      = 'Einschreibung erfolgreich abgeschickt';
+$lang->signup = '';
+$lang->intro  = 'Um hier ein Konto zu bekommen m&uuml;ssen Sie uns einige Informationen zukommen lassen. Wir ben&ouml;tigen diese Informationen vollst&auml;ndig, um ein Konto einrichten zu k&ouml;nnen. Bitte haben Sie Verst&auml;ndnis, dass wir ein wenig Zeit ben&ouml;tigen, um das Konto einzurichten. Sie werden per E-Mail benachrichtigt werden, sobald das Konto verf&umml;gbar ist.';
+$lang->signup_subject            = '[Horde Einschreibung] ';
+$lang->signup_message            = 'Online Einschreibung: Ergebnis';
+
+?>

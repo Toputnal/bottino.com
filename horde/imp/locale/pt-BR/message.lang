@@ -1,0 +1,68 @@
+<?php
+
+class MessageLocaleLang extends HordeLocaleLang {
+   
+   function MessageLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function message_status ($current_mbox, $msg_index, $num) {
+      return "$current_mbox: $msg_index de $num";
+   }
+   
+   function back_to ($current_mbox) {
+      return "Voltar para $current_mbox";
+   }
+
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+
+      if ($plural) $messages = 'Mensagens';
+      else $messages = 'Mensagem';
+
+      $action_text = $lang->$action;
+      return "Pasta: $current_mbox: $action_text $num $messages para $targetMbox";
+   }
+
+}
+
+
+$lang = new MessageLocaleLang();
+$lang->imp->selected_messages = 'esta mensagem para:';
+require("./locale/pt-BR/openwin.lang");
+
+$lang->move_link = 'Mover';
+$lang->copy_link = 'Copiar';
+$lang->moved = 'Movido';
+$lang->copied = 'Copiado';
+
+$lang->attachment = 'anexo';
+$lang->source = '(código-fonte)';
+$lang->no_subject = '[Sem assunto]';
+
+$lang->date = 'Data';
+$lang->to = 'Para';
+$lang->from = 'De';
+$lang->cc = 'Cc';
+$lang->bcc = 'Bcc';
+$lang->replyto = 'Resposta Para';
+$lang->subject = 'Assunto';
+$lang->parts = 'Partes';
+
+$lang->prev = '[Anterior]';
+$lang->next = '[Próxima]';
+$lang->delete = 'Excluir';
+$lang->reply = 'Responder';
+$lang->replyall = 'Responder para todos';
+$lang->forward = 'Encaminhar';
+$lang->bounce = 'Rejeitar';
+$lang->saveas = 'Salvar como';
+$lang->compose = 'Compose Message';
+$lang->add_to_contacts = 'Adicionar aos Contatos';
+
+$lang->delete_error = '<tr><th colspan=2>Ocorreu um erro; sua mensagem não foi excluída.</td></tr>';
+
+$lang->copy_error = '<B>Copiar Falhou.</B>';
+$lang->move_error = '<B>Mover Falhou.</B>';
+
+?>

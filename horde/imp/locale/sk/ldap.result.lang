@@ -1,0 +1,14 @@
+<?php
+
+/*
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+
+*/
+
+$lang = new HordeLocaleLang();
+
+$lang->before_search = 'Po uskutoènení vyh&#318;adávania pomocou LDAP bude toto okno obsahova&#357; jeho výsledok.';
+
+?>

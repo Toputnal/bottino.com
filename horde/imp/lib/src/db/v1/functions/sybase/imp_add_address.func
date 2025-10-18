@@ -1,0 +1,16 @@
+function imp_add_address ($address, $nickname, $fullname, $user, $server) {
+   /*   global $imp_db, $db_server, $db_user, $db_pass, $address_table;*/
+   global $default;
+   
+   /* post: adds $address, $nickname, $fullname to the addressbook for $user@$server
+    returns true on success and false on failure
+    */
+   
+   if (!($db = sybase_pconnect($default->db_server_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($imp = sybase_select_db($default->db_name, $db))) { return false; }
+  if (!($result = sybase_query("delete from $default->db_address_table where username='$user@$server' and address='$address'", $db))) { return false; }
+
+   if (!($result = sybase_query("insert into $default->db_address_table values ('$user@$server', '$address', '$nickname', '$fullname')", $db))) { return false; }
+   
+   return true;
+}

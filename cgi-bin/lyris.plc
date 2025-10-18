@@ -1,0 +1,10 @@
+site=
+server_ip_address=127.0.0.1
+server_ip_port=2020
+socket_retries=2
+temp=e:\program files\apache group\apache\cgi-bin\temp
+lyris_url=/lyris
+debug=no
+password=LCPPasswd
+
+

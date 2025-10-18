@@ -1,0 +1,48 @@
+<?php
+/*
+signup.help
+
+This is the help for the signup screen.
+
+*/
+$help->add(
+	SIGNUP_HELP_USERNAME1,
+	'Benutzername',
+	'Dies ist Ihr Benutzername, mit dem Sie sich gegen&uuml;ber dem E-Mail System identifizieren ( z.B. jorcutt).'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME2,
+        'Benutzername',
+        'Ihre zweite Wahl f&uuml;r den Benutzernamen, mit dem Sie sich gegen&uuml;ber dem E-Mail System identifizieren ( z.B. jorcutt).'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME3,
+        'Benutzername',
+        'Ihre zweite Wahl f&uuml;r den Benutzernamen, mit dem Sie sich gegen&uuml;ber dem E-Mail System identifizieren ( z.B. jorcutt).'
+);
+
+$help->add(
+	SIGNUP_HELP_PASSWORD1,
+	'Passwort',
+	'Dies ist das "geheime" Wort, das Ihren Zugang vor anderen sch&uuml;tzt. Achten Sie darauf, dass niemand anderer es erf&auml;hrt. Sie k&ouml;nnen ohne dieses Passwort nicht auf Ihre E-Mail zugreifen.'
+);
+
+$help->add(
+	SIGNUP_HELP_PASSWORD2,
+	'Passwort',
+	'Dies ist das "geheime" Wort, das Ihren Zugang vor anderen sch&uuml;tzt. Achten Sie darauf, dass niemand anderer es erf&auml;hrt. Sie k&ouml;nnen ohne dieses Passwort nicht auf Ihre E-Mail zugreifen.'
+);
+
+$help->add(
+        SIGNUP_HELP_EMAIL,
+        'E-Mail Adresse',
+        'Dies ist die E-Mail Adresse, an die wir Best&auml;tigungen und andere Mitteilungen schicken k&ouml;nnen.'
+);
+
+$help->add(
+        SIGNUP_HELP_REAL_NAME,
+        'Name',
+        'Ihr kompletter Name (Vor- und Nachnamen). Sie m&uuml;ssen Ihren kompletten Namen angeben, um hier ein Konto zu erhalten. Dies bedeutet nicht, dass dieser Name auf Ihren E-Mails erscheinen muss, er ist nur f&uuml;r unsere Unterlagen bestimmt.'
+);
+
+?>

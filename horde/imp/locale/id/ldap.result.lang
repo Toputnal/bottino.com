@@ -1,0 +1,7 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->before_search = 'This window will contain the LDAP search results as soon as you perform an LDAP search.';
+
+?>

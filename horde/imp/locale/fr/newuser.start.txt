@@ -1,0 +1,51 @@
+<b>S'identifier</b>
+<p align="justify">
+Toutes les sessions sur IMP commencent par l'écran d'idenntification. Avant de
+pouvoir utiliser les fonctionnalités d'IMP, vous devez vous identifier vis à
+vis du serveur IMAP au moyen d'un <i>nom d'utilisateur</i> et d'un <i>mot de
+passe</i> qui vous sont fournis par l'administrateur système de votre réseau.
+</p>
+<p align="justify">
+Vous aurez éventuellement la possibilité de choisir le seveur de mail IMAP
+auquel vous voulez vous connecter.
+</p>
+<p align="justify">
+Une fois tousles champs remplis, cliquez sur le bouton <i>Entrez</i> pour
+continuer.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Votre boîte aux lettres</b>
+<p align="justify">
+Le contenu de votre boîte aux lettres sera affiché immédiatement après le
+succès de votre identification sous forme d'une liste contenant l'entête de
+chaque message (état, date d'envoi, émetteur, sujet, taille). Le fait de
+cliquer sur le titre d'une colonne permet de trier la liste des messages en
+fonction du champ représenté par cette colonne.
+</p>
+<p>
+Pour visualiser le contenu d'un message, cliquez sur le <i>sujet</i> du message. 
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Le message</b>
+<p align=justify">
+Une fois le contenu d'un message affiché, vous pouvez lire ou enregistrer les pièces jointes, répondre au message, l'effacer ou encore, passer au message suivant de votre boîte aux lettres.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>La fenêtre de rédaction</b>
+<p align="justify">
+Vous pouvez envoyer un mail de différentes façons, comme par exemple, en
+répondant à un message existant. Quelque soit la méthode choisie, la même
+fenêtre de composition vous permettra de rédiger le message.
+</p>
+<p align="justify">
+La fenêtre de rédaction, vous permettra entre autres choses, de définir le
+destinataire du message, son sujet et bien sur le texte du message mais aussi
+d'y attacher des pièces jointes. Il suffit
+de remplir les champs appropriés dans la moitié supérieure de la fenêtre, et
+de taper votre message dans la moitié inférieure. Une fois le message écrit,
+vous pouvez choisir d'en vérifier l'orthographe. Il vousreste alors à
+l'envoyer en appuyant sur le bouton <i>envoyer</i>.
+</p>

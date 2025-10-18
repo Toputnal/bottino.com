@@ -1,0 +1,24 @@
+<?php
+
+class StatusLocaleLang extends HordeLocaleLang {
+   
+   function StatusLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function mailbox_status ($message, $unread, $recent) {
+      return "$message&nbsp;&nbsp;|&nbsp;&nbsp;$unread novas, $recent recentes";
+   }
+   
+}
+
+
+$lang = new StatusLocaleLang();
+
+
+$lang->status_title = 'Barra de Status';
+$lang->newmail_msg = 'Você tem mensagem!';
+$lang->login_msg = 'Bem-vindo ao IMP. Por favor, identifique-se.';
+$lang->green = 'Está tudo bem';
+
+?>

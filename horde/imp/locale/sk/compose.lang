@@ -1,0 +1,91 @@
+<?php
+
+/*
+ 
+ File: compose.lang
+ $Author: rkrusty $
+ $Revision: 1.6.2.1 $
+ $Date: 1999/05/12 01:02:34 $
+ 
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+ 
+ */
+
+class ComposeLocaleLang extends HordeLocaleLang {
+   
+   function ComposeLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function forwarded_from ($message_source) {
+      return "----- Weitergeleitete Nachricht von $message_source -----";
+   }
+   
+}
+
+
+$lang = new ComposeLocaleLang();
+require('./config/lang.php3');
+require("./locale/sk/openwin.lang");
+
+/* plain strings */
+
+$lang->action_send = 'Odosla&#357; správu';
+$lang->action_postpone = 'Odlo&#382;i&#357; správu';
+$lang->action_reply = 'Odpoveda&#357;:';
+$lang->action_reply_all = 'Odpoveda&#357; v¹etkým:';
+$lang->action_forward = 'Posla&#357; ïalej:';
+$lang->action_add_attach = 'Písanie: Pridaná príloha...';
+$lang->action_del_attach = 'Písanie: Príloha odstránená...';
+$lang->action_compose = 'Písanie správy';
+$lang->action_bounce = 'Posunú&#357; správu (bez úprav)';
+
+$lang->quoting_string = 'Citát';
+$lang->date_string = 'Dátum';
+$lang->from_string = 'Odosielate&#318;';
+$lang->reply_to_string = 'Odpoveda&#357;';
+$lang->subject_string = 'Predmet';
+$lang->to_string = 'Príjemca';
+$lang->cc_string = 'Kópia';
+$lang->bcc_string = 'Skrytá kópia';
+$lang->attach_string = 'Príloha';
+$lang->attach_string_plural = 'Prílohy';
+
+$lang->file_name = 'Meno súboru';
+$lang->file_size = 'Ve&#318;kos&#357; súboru';
+$lang->total_size = 'Celková ve&#318;kos&#357;';
+$lang->options = 'Mo&#382;nosti';
+$lang->sign_message = 'Digitálne podpísa&#357; správu?';
+
+$lang->button_attach = 'Pripojit`';
+$lang->button_cancel = 'Stornovat` správu';
+$lang->button_delete_attach = 'Odobrat` prílohu';
+$lang->button_spellcheck = 'Kontrolova&#357; pravopis';
+$lang->spell_in=' v';
+$lang->button_postpone = 'Odlozit správu';
+$lang->button_send = 'Odoslat` správu';
+$lang->button_bounce = 'Posunút správu (bez úprav)';
+
+$lang->fwd_string = 'Fwd:';  # sounds funny
+$lang->forward_end_string = 'Koniec predanej správy';
+
+$lang->alert_specify_file = 'Musíte vybrat` súbor k pridaniu.';
+$lang->alert_select_attach_delete = 'Musíte vybrat` prílohu (prílohy) k zmazaniu.';
+$lang->alert_need_text = 'Je vhodné napísat` nejaký text pred odoslaním správy.';
+$lang->alert_no_signing_support = 'Podpisovanie je podporované len v Netscape v4.03 +';
+
+$lang->sig_valid_error = "<h2><font color=red>Nepodarilo se overi&#357; podpis. </font> Správa <u>NEBOLA</u> poslaná!<h2>";
+$lang->status_bounce_success = 'Správa úspe&#353;ne posunutá.';
+$lang->status_send_success = 'Správa úspe&#353;ne odoslaná.';
+$lang->status_send_save_error = 'Správa úspe&#353;ne odoslaná, CHYBA: nepodarilo sa ulo&#382;i&#357; do';
+$lang->status_error_fequired_field = 'Jedna alebo viac dole&#382;itých polo&#382;iek zostalo nevyplnených.';
+$lang->status_postpone_error = 'Chyba: Správu sa nepodarilo odlo&#382;i&#357;.';
+$lang->status_message_postponed = 'Správa bola odlo&#382;ená';
+$lang->status_composition = 'Písanie správy';
+
+$lang->contacts = 'Kontakty';
+
+$lang->alert_attach_file = 'Stlaète tlaèítko Pridat`;, ak chcete pridat` tento súbor';
+$lang->alert_need_recipient = 'Musíte uviest` príjemcu.';
+?>

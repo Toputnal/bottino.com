@@ -1,0 +1,7 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->horde_logo_alt            = 'Horde - Suite Web ';
+
+?>

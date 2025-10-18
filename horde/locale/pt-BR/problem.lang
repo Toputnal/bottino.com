@@ -1,0 +1,34 @@
+<?php
+
+class ProblemLocaleLang extends HordeLocaleLang {
+   
+   function ProblemLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+}
+
+
+$lang = new ProblemLocaleLang();
+require('./config/lang.php3');
+
+/* plain strings */
+
+$lang->action_send = 'Enviar Relatório de Problema';
+$lang->action_compose = 'Descriver um Problema';
+
+$lang->date_string = 'Data';
+$lang->from_string = 'De';
+$lang->reply_to_string = 'Resposta-Para';
+$lang->subject_string = 'Assunto';
+
+$lang->button_cancel = 'Cancelar Relatório de Problema';
+$lang->button_send = 'Enviar Relatório de Problema';
+
+$lang->alert_need_text = 'Você deve descrever o problema antes de enviar o relatório.';
+
+$lang->status_send_success = 'Relatório de problema enviado com sucesso.';
+$lang->status_error_required_field = 'Um ou mais dos campos obrigatórios foram deixados em branco.';
+$lang->status_composition = 'Descrição do Problema';
+$lang->problem_subject = '[Relatório de Problema] ';
+
+?>

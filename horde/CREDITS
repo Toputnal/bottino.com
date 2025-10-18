@@ -1,0 +1,33 @@
+=------------------------------=
+HORDE Version 1.0 Development Team
+=------------------------------=
+
+Core Developers
+===============
+
+Chuck Hagenbuch (chuck@horde.org)
+
+* original Horde design
+* darn near everything (thanks Mike <g>)
+
+Jason "ZeroDiViDe" Orcutt (zerodiv@zerodivide.net)
+
+* a ton of library objects
+* library building script
+* setup wizard
+* help system
+* v2 database design
+
+Mike Hardy (mike@itsprojects.com)
+
+* tons of little things here and there
+* probably a few bugs
+* stable branch maintainence / releases
+
+Ivan E. Moore II (rkrusty@tdyc.com)
+
+* Debian packaging
+* Nothing yet..but future module design
+* Signup feature
+* extendable menus and other broken things
+

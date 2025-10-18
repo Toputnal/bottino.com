@@ -1,0 +1,8 @@
+#!/bin/sh
+
+# This is a possible /etc/cron.daily file that will clean up 
+# any attachments that are stranded by IMP users in the /tmp directory.
+
+for IMP_FILE in `find /tmp -name *.att -ctime 1 `; do
+	rm -f $IMP_FILE
+done

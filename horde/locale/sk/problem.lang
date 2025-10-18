@@ -1,0 +1,34 @@
+<?php
+
+class ProblemLocaleLang extends HordeLocaleLang {
+   
+   function ProblemLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+}
+
+
+$lang = new ProblemLocaleLang();
+require('./config/lang.php3');
+
+/* plain strings */
+
+$lang->action_send = 'Posla&#357; správu o probléme';
+$lang->action_compose = 'Popí&#353;te problém';
+
+$lang->date_string = 'Dátum';
+$lang->from_string = 'Odosielate&#318;';
+$lang->reply_to_string = 'Odpoveda&#357;';
+$lang->subject_string = 'Predmet';
+
+$lang->button_cancel = 'Stornovat` správu o probléme';
+$lang->button_send = 'Odoslat` správu o probléme';
+
+$lang->alert_need_text = 'Musíte popísat` problém pred odoslaním správy o probléme.';
+
+$lang->status_send_success = 'Správa o probléme bola úspe&#353;ne odoslaná.';
+$lang->status_error_required_field = 'Jedna alebo viac polo&#382;iek zostalo nevyplnených.';
+$lang->status_composition = 'Popis problému';
+$lang->problem_subject = '[Hlásenie o probléme] ';
+
+?>

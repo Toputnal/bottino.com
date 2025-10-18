@@ -1,0 +1,33 @@
+<?php
+
+class ProblemLocaleLang extends HordeLocaleLang {
+   
+   function ProblemLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+}
+
+
+$lang = new ProblemLocaleLang();
+//require('./locale/fr/lang.lang');
+
+/* plain strings */
+
+$lang->action_send = 'Envoyer un rapport suite à un problème';
+$lang->action_compose = 'Décrire un problème';
+
+$lang->date_string = 'Date';
+$lang->from_string = 'De';
+$lang->reply_to_string = 'Répondre à';
+$lang->subject_string = 'Sujet';
+
+$lang->button_cancel = 'Annuler la rédaction';
+$lang->button_send = 'Envoyer le rapport';
+
+$lang->alert_need_text = 'Vous devez décrire le problème avant de pouvoir envoyer le rapport.';
+
+$lang->status_send_success = 'Rapport envoyé avec succès.';
+$lang->status_error_required_field = 'Un ou plusieurs champs davant être obligatoirement remplis ont été laissés vides.';
+$lang->status_composition = ' Description d\'un problème'
+
+?>

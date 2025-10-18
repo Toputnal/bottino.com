@@ -1,0 +1,52 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Von: Feld',
+	'Die Adresse, das in der Von: Zeile beim Empf&auml;ngers erscheinen wird. Das sollte Ihre normale E-Mail Adresse sein.'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'An: Feld',
+	'Die Adresse(n), an die diese Nachricht verschickt werden soll. Es k&ouml;nnen mehrere Adresse angegeben werden. Diese Nachricht wird an alle versandt werden.'
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Kopie: Feld',
+	'Die Adressen, an die die Nachricht zus&auml;tzlich zu den im An: Feld geschickt werden soll.'
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Bcc: Feld',
+	'Diese Feld ist &auml;hnlich wie das Kopie: Feld, der Empf&auml;nger wird aber diese Adressaten nicht sehen.'
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Betreff: Feld',
+	'Dieses Feld gibt an, wovon diese Nachricht handelt.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Anlagen',
+	'Diese Liste zeigt an, welche Anlagen im Moment mit dieser Nachricht verschickt werden sollen. Um eine Anlage hinzuzuf&uuml;gen, w&uml;hlen Sie bitte eine Datei mit dem "Browse" Knopf aus und dr&uuml;cken Sie "Anlage".'
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Optionen',
+	'Zus&auml;tzliche Optionen f&uuml;r diese Nachricht sind hier aufgef&uuml;hrt.'
+);
+?>

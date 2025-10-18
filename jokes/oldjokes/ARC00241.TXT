@@ -1,0 +1,416 @@
+Special Issue (#1998-166) - Topics This Issue:
+
+     1) The Beatles Updated  <VERY Funny!>
+     2) DRINKING ON THE JOB
+     3) Steven Wright Quotes
+     4) WRITTEN BY COLLEGE STUDENTS
+     5) Divorce After 54 Years
+     6) You Know You're Having a Bad Day When...
+
+----------------------------------------------------------------------
+
+
+Date: Thu, 27 Aug 1998 21:36:57 -0500
+From: jokemaster@bottino.com
+Subject: The Beatles Updated  <VERY Funny!>
+
+
+                  The Beatles Updated  <VERY Funny!>
+                  ++++++++++++++++++++++++++++++++++
+
+       Yesterday
+       ---------
+
+ Yesterday,
+ All those backups seemed a waste of pay.
+ Now my database has gone away.
+ Oh I believe in yesterday.
+
+ Suddenly,
+ There's not half the files there used to be,
+ And there's a milestone hanging over me
+ The system crashed so suddenly.
+
+ I pushed something wrong
+ What it was I could not say.
+
+ Now all my data's gone
+ and I long for yesterday-ay-ay-ay.
+
+ Yesterday,
+ The need for back-ups seemed so far away.
+ I knew my data was all here to stay,
+ Now I believe in yesterday.
+
+
+  ====================================
+
+       Eleanor Rigby
+       -------------
+  Eleanor Rigby
+  Sits at the keyboard
+  And waits for a line on the screen
+  Lives in a dream
+  Waits for a signal
+  Finding some code
+  That will make the machine do some more.
+  What is it for?
+
+  All the lonely users, where do they all come from?
+  All the lonely users, why does it take so long?
+
+  Guru MacKenzie
+  Typing the lines of a program that no one will run;
+  Isn't it fun?
+  Look at him working,
+  Munching some chips as he waits for the code to compile;
+  It takes a while...
+  All the lonely users, where do they all come from?
+  All the lonely users, why does it take so long?
+
+  Eleanor Rigby
+  Crashes the system and loses 6 hours of work;
+  Feels like a jerk.
+  Guru MacKenzie
+  Wiping the crumbs off the keys as he types in the code;
+  Nothing will load.
+  All the lonely users, where do they all come from?
+  All the lonely users, why does it take so long?
+
+  ====================================
+
+       Unix Man
+       --------
+  He's a real UNIX Man
+  Sitting in his UNIX LAN
+  Making all his UNIX plans
+  For nobody.
+
+  Knows the blocksize from du(1)
+  Cares not where /dev/null goes to
+  Isn't he a bit like you
+  And me?
+
+  UNIX Man, please listen(2)
+  My lpd(8) is missin'
+  UNIX Man
+  The wo-o-o-orld is at(1) your command.
+  He's as wise as he can be
+  Uses lex and yacc and C
+  UNIX Man, can you help me At all?
+
+  UNIX Man, don't worry
+  Test with time(1), don't hurry UNIX Man
+  The new kernel boots, just like you had planned.
+  He's a real UNIX Man Sitting in his UNIX LAN
+  Making all his UNIX .plans For nobody ...
+  Making all his UNIX .plans For nobody.
+
+  ===================================
+
+       Write in C ("Let it Be")
+       ------------------------
+  When I find my code in tons of trouble,
+  Friends and colleagues come to me,
+  Speaking words of wisdom:
+  "Write in C."
+
+  As the deadline fast approaches,
+  And bugs are all that I can see,
+  Somewhere, someone whispers:
+  "Write in C."
+
+  Write in C, Write in C,
+  Write in C, oh, Write in C.
+  LOGO's dead and buried,
+  Write in C.
+
+  I used to write a lot of FORTRAN,
+  For science it worked flawlessly.
+  Try using it for graphics!
+  Write in C.
+
+  If you've just spent nearly 30 hours,
+  Debugging some assembly,
+  Soon you will be glad to
+  Write in C.
+
+  Write in C, Write in C,
+  Write in C, yeah, Write in C.
+  BASIC's not the answer.
+  Write in C.
+
+  Write in C, Write in C
+  Write in C, oh, Write in C.
+  Pascal won't quite cut it.
+  Write in C.
+
+  ==========================
+
+       Something
+       ---------
+  Something in the way it fails,
+  Defies the algorithm's logic!
+  Something in the way it coredumps...
+  I don't want to leave it now
+  I'll fix this problem somehow
+  Somewhere in the memory I know,
+  A pointer's got to be corrupted.
+  Stepping in the debugger will show me...
+
+  I don't want to leave it now
+  I'm too close to leave it now
+  You're asking me can this code go?
+  I don't know, I don't know...
+  What sequence causes it to blow?
+  I don't know, I don't know...
+
+  Something in the initializing code?
+  And all I have to do is think of it!
+  Something in the listing will show me...
+  I don't want to leave it now
+  I'll fix this tonight I vow!
+   
+-Message Break--------------------------------------------------------
+
+Date: Thu, 27 Aug 1998 21:36:57 -0500
+From: jokemaster@bottino.com
+Subject: DRINKING ON THE JOB
+
+
+      REASONS FOR ALLOWING DRINKING AT WORK       
+                - Submitted by Steve
+       --------------------------------------------
+While this may appear simply as a joke, if you
+read carefully below, the logic is actually 
+pretty sound.
+
+1. It's an incentive to show up. 
+
+2. It reduces stress. 
+
+3. It leads to more honest communications. 
+
+4. It reduces complaints about low pay. 
+
+5. It cuts down on time off because you 
+   can work with a hangover. 
+
+6. Employees tell management what they think, 
+    not what management wants to hear. 
+
+7. It helps save on heating costs in the winter. 
+
+8. It encourages carpooling. 
+
+9. Increases job satisfaction because if you 
+    have a bad job you don't care. 
+
+10. It eliminates vacations because people w
+    would rather come to work. 
+
+11. It makes fellow employees look better. 
+
+12. It makes the cafeteria food taste better. 
+
+13. Bosses are more likely to hand out raises 
+    when they have had a couple of drinks
+
+14. Salary negotiations are a lot more profitable.
+
+AS ALWAYS - We encourage responsible drinking
+
+-Message Break--------------------------------------------------------
+
+Date: Thu, 27 Aug 1998 21:36:57 -0500
+From: jokemaster@bottino.com
+Subject: Steven Wright Quotes
+
+
+Your random Steven Wright quote for August 24 is:
+
+          I watched the Indy 500, and I was thinking that if they
+          left earlier they wouldn't have to go so fast.  
+          -- Steven Wright
+
+--
+
+Your random Steven Wright quote for August 27 is:
+
+          I used to work in a fire hydrant factory.  You couldn't
+          park anywhere near the place.  -- Steven Wright
+
+--
+
+Your random Steven Wright quote for August 26 is:
+
+          My neighbor has a circular driveway...he can't get out.  
+          -- Steven Wright
+
+--
+-Message Break--------------------------------------------------------
+
+Date: Thu, 27 Aug 1998 21:36:57 -0500
+From: jokemaster@bottino.com
+Subject: WRITTEN BY COLLEGE STUDENTS
+
+
+  TOP WAYS THE BIBLE WOULD BE DIFFERENT
+  IF IT WERE WRITTEN BY COLLEGE STUDENTS
+
+  12. 'Blood of Christ' switched from red wine to keg beer.
+
+  11. Last Supper would have been eaten the next morning: cold!
+
+  10. Ten Commandments are actually only five, double-spaced, and 
+      written in a large font.
+
+  9. New edition every two years in order to limit reselling.
+
+  8. Forbidden fruit would have been eaten because it wasn't dorm
+  food.
+
+  7. Paul's Letter to the Romans becomes 
+     Paul's E-Mail To: abuse@romans.gov
+
+  6. Reason Cain killed Abel: They were roommates.
+
+  5. The place where the end of the world occurs:
+     Finals, not Armageddon.
+
+  4. Out go the mules; In come the mountain bikes.
+
+  3. Reason why Moses and followers walked in desert for 40 years: 
+     They didn't want to ask directions and look like Freshmen.
+
+  2. Tower of Babel blamed for Foreign Language requirement.
+
+  1. Instead of God creating the world in six days and resting on the
+     seventh, He would have put it off until the night before it was
+     due and then pulled an all-nighter.
+
+-Message Break--------------------------------------------------------
+
+Date: Thu, 27 Aug 1998 21:36:57 -0500
+From: jokemaster@bottino.com
+Subject: Divorce After 54 Years
+
+
+                       Divorce After 54 Years
+
+Many  parents of grown children can relate to this one.
+
+-----------------
+
+Morris calls his son in NY and says," Benny, I have something to tell you.
+However, I don't want to discuss it. I'm merely telling you because you're
+my oldest child, and I thought you ought to know. I've made up my mind,
+I'm divorcing Mama."
+
+The son is shocked and asks his father to tell him what happened.
+
+"I don't want to get into it. My mind is made up."
+
+"But Dad, you just can't decide to divorce Mama just like that after 54
+years together. What happened?"
+
+"It's too painful to talk about it. I only called because you're my
+son, and I thought  you should know. I really don't want to get into it
+anymore than this.  You can call your sister and tell her. It will spare
+me the pain."
+
+"But where's Mama? Can I talk to her?"
+
+"No I don't want you to say anything to her about it. I haven't told
+her yet. Believe me it hasn't been easy. I've agonized over it for
+several days, and I've finally come to a decision. I have an
+appointment with the lawyer the day after tomorrow."
+
+"Dad, don't do anything rash. I'm going to take the first flight down.
+Promise me that you won't do anything until I get there."
+
+"Well, all right, I promise. Next week is Passover. I'll hold off
+seeing the lawyer until after the Seder. Call your sister in NJ and
+break the news to her. I just can't bear to talk about it anymore."
+
+A half hour later, Morris receives a call from his daughter who tells him
+that she and her brother were able to get tickets and that they and the
+children will be arriving in Florida the day after tomorrow. "Benny told
+me That you don't want to talk about it on the telephone, but promise me
+that you won't do anything until we both get there."
+
+Morris promises. After hanging up from his daughter, Morris turns to
+his wife and says, "Well Sahna, it worked this time, but what are we going
+to going to do next time to get them to come home for the hoildays?"
+
+-Message Break--------------------------------------------------------
+
+Date: Thu, 27 Aug 1998 21:36:57 -0500
+From: jokemaster@bottino.com
+Subject: You Know You're Having a Bad Day When...
+
+
+                  You Know You're Having a Bad Day When...
+               =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Your horn sticks on the freeway behind 32 Hell's Angels
+motorcyclists.
+
+You've been at work 3 hours before you notice that your fly is open
+or your blouse unbuttoned.
+
+Your twin sister forgets your birthday.
+
+Your birthday cake collapses from the weight of the candles.
+
+You call the suicide prevention hotline and they put you on hold.
+
+You have to sit down to brush your teeth in the morning.
+
+Everyone avoids you the morning after the company office party.
+
+Your income tax refund check bounces.
+
+It costs more to fill up your car than it did to buy it.
+
+The bird singing outside your window is a vulture.
+
+You wake up and your braces are stuck together.
+
+Your blind date turns out to be your ex-wife/husband.
+
+You put both contacts into the same eye.
+
+Your mother approves of the person you're dating.
+
+Your doctor tells you that you're allergic to chocolate.
+
+You have to borrow from your Visa card to pay your Mastercard.
+
+Nothing you own is actually paid for.
+
+Everyone loves your driver's licence picture, but you think it looks
+awful.
+
+The health inspector condems your office coffee maker.
+
+You invite the peeping Tom in... and he says no.
+
+The Gypsy fortune teller offers to refund your money when she sees
+your future.
+
+People think that you're 40 and you're only 25.
+
+When the doctor tells you are in fine health for someone twice your
+age.
+
+You call your spouse and tell them that you'd like to eat out tonight and
+when you get home, your find a sandwich on the front porch.
+
+You start to put on the clothes that you wore home from the party
+last night...... and there aren't any.
+
+-Message Break--------------------------------------------------------
+End CleanJokes Digest (08/27 21:39)
+***********************************
+

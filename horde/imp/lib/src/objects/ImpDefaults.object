@@ -1,0 +1,89 @@
+class ImpDefaults extends HordeDefaults {
+   
+   /* Html Configuration */
+   
+   /* Colors organized by general element. Hopefully, one should be able
+    * to set these, and have IMP follow them to create a whole new color scheme
+    */
+   var $new_item_bg;
+   
+   /* impmenu (sidebar) frame colors */
+   var $sidebar;                         /* HtmlDocument : configures the impmenu frame colors */
+   
+   /* URL Configuraton */
+   var $root_url = '';                        /* imp base url */
+   var $graphics_url = '/graphics';                    /* imp specfic graphics */
+   var $faq_url = 'http://faq.horde.org/';    /* faq url */
+   var $return_link = false;
+   
+   /* Files Configuration */
+   var $include_dir = './templates';                     /* the directory all of the includes live in */
+   
+   /* IMAP Configuration */
+   var $server = 'localhost';                          /* default IMAP server to connect to */
+   var $folders = '';                         /* default directory to look in for mail folders     */
+   var $sent_mail = 'sent-mail';		        /* name of the directory sent-mail should be copied to */
+   var $postponed = 'postponed-msgs';		        /* name of the directory unsent email should be copied to */
+   var $save_sent_mail = false;                  /* allow user to save sent email (true/false) */
+   
+   /* Imp Server Configuration */
+   var $user_change_server = 'false';          /* set false to force use of the default server      */
+   var $user_change_folder = 'false';          /* set false to force use of the default folder dir  */
+   var $user_change_language = 'true';  // allow the user to set the language at login
+   var $user_use_addressbook = 'false';        /* Address book on / off flag */
+   
+   /* Imp Client Configuration */
+   var $max_messages_page = 30;     /* max number of messages to display in one page in mailbox.php3  */
+   
+   /* Imp Debugging Configuration */
+   var $error_level = E_ALL;                 /* level of error_reporting()  */
+   var $max_execution_time = 0;          /* number to set exec time to for long operations */
+   
+   /* Local Server Authentication */
+   var $local_host_name = 'localhost';
+   
+   /* MIME attachment status in summaries? */
+   var $fetch_mime_info = true;
+   
+   /* Display text attachments inline */
+   var $text_parts_inline = true;
+   
+   /* Window size options */
+   var $user_change_size = true;
+   var $screen_size = 'small';
+   var $compose_headers_size = 70;
+   var $compose_attach_size  = 48;
+   var $compose_body_cols    = 80;
+   var $compose_body_rows    = 20;
+   
+   /* New User stuff */
+   var $newuser_link = true;
+   
+   /* Allow people to see the naked message? */
+   var $view_message_source = true;
+   
+   /* The string to prepend to wrapped lines. */
+   var $wrap_string = '+';
+	
+   /* expunge a mailbox whenever you've deleted/moved anything? */
+   var $expunge_on_delete = false; // BE CAREFUL WITH THIS OPTION
+   
+   /* Actual table locations */
+   var $db_pref_table;
+   var $db_address_table;
+   
+   /* sort order */
+   var $sort_crit = SORTARRIVAL;
+   var $sort_dir = 0;
+   
+   /* Constructor */
+   function ImpDefaults () {
+      $this->HordeDefaults();
+      $this->sidebar  = new HtmlDocument;
+      $this->sidebar->logo			= false;
+      $this->sidebar->logo_url			= '';
+      $this->sidebar->local_site_logo		= false;
+      $this->sidebar->local_site_logo_url 	= '';
+   }
+   
+}

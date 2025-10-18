@@ -1,0 +1,74 @@
+<?php
+
+/*
+  
+  Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+  Charset: iso8859-2 and windows-1250
+  
+*/
+
+class MessageLocaleLang extends HordeLocaleLang {
+   
+   function MessageLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function message_status ($current_mbox, $msg_index, $num) {
+      return "$current_mbox: $msg_index z $num";   # check, sounds funny
+   }
+   
+   function back_to ($current_mbox) {
+      return "Spä&#357; do $current_mbox";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'správ';
+      else $messages = 'správa';
+      
+      $action_text = $lang->$action;
+      return "Prieèinok: $current_mbox: $action_text $num $messages do $targetMbox";
+   }
+}
+
+
+$lang = new MessageLocaleLang();
+$lang->imp->selected_messages = 'Túto správu do:';  # sounds funny
+require("./locale/sk/openwin.lang");
+
+$lang->move_link = '[Presunú&#357;]';
+$lang->copy_link = '[Skopírova&#357;]';
+$lang->moved = 'Presunuté';
+$lang->copied = 'Skopírované';
+
+$lang->attachment = 'Príloha';
+$lang->source = '(zdroj)';
+$lang->no_subject = '[Nevyplnený predmet správy]';
+
+$lang->date = 'Dátum';
+$lang->to = 'Príjemca';
+$lang->from = 'Odosielatel` ';
+$lang->cc = 'Kópia';
+$lang->bcc = 'Skrytá kópia';
+$lang->replyto = 'Odpoveda&#357; na';   # sounds funny
+$lang->subject = 'Predmet';
+$lang->parts = 'Èasti';
+
+$lang->prev = '[Predchádzajúce]';
+$lang->next = '[Ïal&#353;ie]';
+$lang->delete = 'Odstráni&#357;';
+$lang->reply = 'Odpoveda&#357;';
+$lang->replyall = 'Odpoveda&#357; v&#353;etkým';   # sounds funny
+$lang->forward = 'Posla&#357; ïalej';
+$lang->bounce = 'Posunú&#357; (bez úprav)';
+$lang->saveas = 'Ulo&#382;i&#357; ako'; 
+$lang->compose = 'Písanie správy';
+$lang->add_to_contacts = 'Prida&#357; kontakt';
+
+$lang->delete_error = '<tr><th colspan=2>Do&#353;lo k chybe. Va&#353;a správa nebola odstránená.</td></tr>';
+
+$lang->copy_error = '<B>Skopírovanie správy sa nevydarilo.</B>';
+$lang->move_error = '<B>Presun správy nebol úspe&#353;ný.</B>';
+
+?>

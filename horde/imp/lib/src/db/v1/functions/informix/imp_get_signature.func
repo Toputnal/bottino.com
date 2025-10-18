@@ -1,0 +1,15 @@
+function imp_get_signature ($user, $server) {
+   global $default;
+   
+   /* post: returns the signature for the database key $user@$server
+    (a string), or false on failure.
+    */
+   
+   if (!($db=ifx_pconnect ($default->db_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($result = ifx_query($db, "select sig from $default->db_pref_table where user='$user@$server'"))) { return false; }
+   
+   $row = ifx_fetch_row ($result, "NEXT");
+   if ($row) return $row[0]; 
+   else
+     return false;
+}

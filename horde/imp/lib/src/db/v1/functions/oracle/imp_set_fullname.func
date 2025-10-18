@@ -1,0 +1,29 @@
+function imp_set_fullname ($fullname, $user, $server) {
+   global $default;
+   
+   /* post: sets the replyto to $from for the database key $user@$server
+    returns true on success and false on failure
+    */
+   
+   /* escape any malicious characters */
+   $fullname = ereg_replace("(.)'","''",$fullname);
+
+   if (!enterOracle(&$conn, &$cursor, 
+		    "select username from $default->db_pref_table where username='$user@$server'"))
+     return false;
+   
+   if (Ora_Fetch($cursor))
+     $sql = "update $default->db_pref_table set fullname='$fullname' where username='$user@$server'";
+   else
+     $sql = "insert into $default->db_pref_table (username,fullname) values ('$user@$server', '$fullname')";
+   
+   Ora_Parse($cursor, $sql);
+   
+   if (!Ora_Exec($cursor))
+     return leaveOracle($conn, $cursor, false);
+   
+   if (!Ora_Commit($conn))
+     return leaveOracle($conn, $cursor, false);
+   
+   return leaveOracle($conn, $cursor, true);
+}

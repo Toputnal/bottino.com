@@ -1,0 +1,58 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+
+<HTML>
+<meta name="description" content="The Bottino Home Page">
+<meta name="keywords" content="gifts, novelties, custom, woodworking, jokes, clean, dirty, mailing, lists, English, novel, high, school">
+<HEAD>
+<TITLE>The Bottino Home Page</TITLE>
+</HEAD>
+
+           	<FRAMESET border="0" frameborder="0" framespacing="0" COLS="60,*">
+	     	<FRAME SRC="blank.html" NAME="blank" scrolling="no" noresize frameborder="0" border="0" framecolor="#ffffff" target="main">
+			<frameset rows="40,*">
+	<FRAME SRC="http://www.bottino.com/buttoncontrol/mbuttons.html" NAME="main" frameborder="0" scrolling="no" noresize border="0">
+	<FRAME SRC="home.html" NAME="top"  target="blank">
+
+		</FRAMESET>
+	</FRAMESET>
+</frameset>
+<noframes>
+
+<BODY BACKGROUND="" BGCOLOR="#000000" TEXT="#ffffff" LINK="#00ffff" VLINK="#00ff00" ALINK="#000000">
+
+
+<CENTER><IMG SRC="/jpg/fire.gif"><IMG SRC="/jpg/Welcome2.gif" WIDTH="283" HEIGHT="38" ALT=""><IMG SRC="/jpg/fire.gif">
+
+</CENTER>
+<H1><CENTER><B><FONT SIZE="+3" COLOR="#00ff00" FACE="Times New Roman">TO
+</FONT></B></CENTER></H1><CENTER><IMG SRC="/jpg/blogo3.jpg" ALIGN="TOP"></CENTER>
+
+<P><IMG SRC="/jpg/feather.gif" WIDTH="540" HEIGHT="46" ALT=""><br><p>
+My intentions for the future of this page include presenting the history of the Bottino family including the family coat-of-arms and as many links to other sites relating to the Bottino name as are noteworthy.  If you have a site that you believe should be listed here, then please send me email. <br>
+
+<CENTER><A HREF="mailto:webmaster@bottino.com"><IMG SRC="/jpg/email10.gif"></A></CENTER>
+<IMG SRC="/jpg/feather.gif" WIDTH="540" HEIGHT="46" ALT="">
+<P>
+<CENTER>
+<IMG SRC="apache_pb.gif" WIDTH="259" HEIGHT="32" ALT="">
+</CENTER>
+
+<HR WIDTH="95%" ALIGN=CENTER>
+
+<center>     |     
+
+<A HREF="http://www.bottino.com/home2.html">Home</A>     |     
+<A HREF="http://woodworking.bottino.com">Steve Bottino's Artistic Woodworking</A>     |     
+<A HREF="http://www.bottino.com/email.html">Contact Us </A>     |     
+<br>     |     
+<A HREF="http://www.bottino.com/links/engsh.htm">J. Bottino's English Page </A>     |     
+<A HREF="http://www.bottino.com/jokes/index.html">Bottino Jokes Mailing Lists</A>     |     
+<A HREF="http://www.bottino.com/linkpage.html">Bottino Related Links</A>     |     
+</center>
+
+
+</noframes>
+
+</BODY>
+
+</HTML>

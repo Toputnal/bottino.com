@@ -1,0 +1,12 @@
+Due to the fact that I can't tell if you have made any changes to your 
+Oracle server let alone what the password is for it you will have
+to configure the Oracle server by hand.
+
+There is a file called oracle_create.sql in imp/lib/scripts that all 
+you have to do is import that into your Oracle database.
+
+If you make changes to the name of the database, 
+the manager name or password, you will need to make
+the same changes to your config/defaults.php3 file as well.
+
+

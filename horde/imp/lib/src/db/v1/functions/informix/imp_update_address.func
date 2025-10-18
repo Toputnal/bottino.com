@@ -1,0 +1,12 @@
+function imp_update_address ($old_address, $address, $nickname, $fullname, $user, $server) {
+   global $default;
+   
+   /* post: changes the entry for $old_address to $address, $nickname, $fullname.
+    returns true on success and false on failure
+    */
+   
+   if (!($db=ifx_pconnect ($default->db_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($result = ifx_query($db, "update $default->db_address_table set address='$address', nickname='$nickname', fullname='$fullname' where user='$user@$server' and address='$old_address'"))) { return false; }
+   
+   return true;
+}

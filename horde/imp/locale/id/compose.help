@@ -1,0 +1,43 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Kolom Dari:',
+	'Alamat pengirim yang akan diterima oleh tujuan dalam kolom Dari:.  Disinilah alamat e-mail anda.'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'Kolom Ke:',
+	'Alamat tujuan.  Bisa diisi lebih dari satu alamat.  Surat akan dikirim ke masing-masing tujuan.'
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Kolom Tembusan:',
+	'Berisi alamat tujuan lain selain dari kolom Ke:. '
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Kolom Tembusan Tertutup:',
+	'Mirip dengan Tembusan hanya saja penerima tidak akan melihat alamat-alamat yang ditulis di kolom Tembusan Tertutup ini.'
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Kolom Judul Surat:',
+	'Berisi topik atau judul dari surat tersebut.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Lampiran',
+	'Berisi daftar lampiran di surat tersebut.  Untuk menambah lampiran, pilih file menggunakan tombol "Browse" kemudian klik "Attach".'
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Message Options',
+	'Additional message options are listed here.'
+);
+?>

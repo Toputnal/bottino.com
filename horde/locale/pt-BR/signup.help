@@ -1,0 +1,48 @@
+<?php
+/*
+signup.help
+
+This is the help for the signup screen.
+
+*/
+$help->add(
+	SIGNUP_HELP_USERNAME1,
+	'Nome do Usuário',
+	'Este é o nome que o identifica no sistema de mensagens. (Ex. jorcutt)'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME2,
+        'Nome do Usuário',
+        'Sua segunda opção para o nome. Este é o nome que o identifica no sistema de mensangens. (Ex. jorcutt)'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME3,
+        'Nome do Usuário',
+        'Sua terceira opção para o nome. Este é o nome que o identifica no sistema de mensagens. (Ex. jorcutt)'
+);
+
+$help->add(
+	SIGNUP_HELP_PASSWORD1,
+	'Senha',
+	'Esta é a palavra "secreta" que torna sua conta segura.  Você assegurar-se de que está senha não caia nas mãos de terceiros.  Você não pode acessar sua conta de correio sem a senha.'
+);
+
+$help->add(
+        SIGNUP_HELP_PASSWORD2,
+	'Senha',
+	'Esta é a palavra "secreta" que torna sua conta segura.  Você assegurar-se de que está senha não caia nas mãos de terceiros.  Você não pode acessar sua conta de correio sem a senha.'
+);
+
+$help->add(
+        SIGNUP_HELP_EMAIL,
+        'Email',
+        'Este é um endereço de email para o qual nós enviaremos a confirmação do seu cadastramento e outras informações.'
+);
+
+$help->add(
+        SIGNUP_HELP_REAL_NAME,
+        'Nome Real',
+        'Seu nome verdadeiro.  Você deve fornecê-lo para conseguir obter uma conta aqui.  Isto não significa que este nome deverá aparecer em todas as suas mensagens. Ele só é utilizado nos nossos registros.'
+);
+
+?>

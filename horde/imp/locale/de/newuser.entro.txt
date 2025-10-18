@@ -1,0 +1,3 @@
+<p align="justify">
+Diese Einf&uuml;hrung hat Ihnen hoffentlich eine grundlegendes Verst&auml;ndnis verschafft, wie ein webMail-Programm funktioniert. Sie werden sicherlich bald damit umgehen k&ouml;nnen, sobald Sie gesehen haben, wie einfach und komfortabel man damit E-Mail lesen und schicken kann und wie man damit ein IMAP-Konto verwalten kann.
+</p>

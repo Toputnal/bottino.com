@@ -1,0 +1,18 @@
+function imp_get_fullname ($user,$server) {
+    global $default;
+    $dbm = dbmopen( $default->db_pref_table, "r");
+    
+    if( !$dbm) {
+	return false;
+    }
+    
+    if( dbmexists( $dbm, $user)) {
+	$full = unserialize(dbmfetch( $dbm, $user));
+	dbmclose( $dbm);
+	return $full[1];
+    }
+    else {
+	dbmclose( $dbm);
+	return false;
+    }
+}

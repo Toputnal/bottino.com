@@ -1,0 +1,25 @@
+function imp_open_pg_db () {
+      global $default ;
+
+       /* post: opens the postgres database.
+        returns file handle on success and false on failure
+       */
+
+      $dbconnectstring = "dbname=" . $default->db_name ; 
+
+      if ($default->db_server_name != '') {
+          $dbconnectstring .= " host=" . $default->db_server_name ;
+      };
+      if ($default->db_server_port != '') {
+          $dbconnectstring .= " port=" . $default->db_server_port ;
+      };
+      if ($default->db_user_name != '') {
+          $dbconnectstring .= " user=" . $default->db_user_name ;
+      };
+      if ($default->db_password != '') {
+          $dbconnectstring .= " password=" . $default->db_password ;
+      };
+
+      /* echo "dbconnectstring='$dbconnectstring'" ; /* for debugging */
+      return (($db = pg_pconnect($dbconnectstring))) ; 
+    } 

@@ -1,0 +1,49 @@
+<?php
+
+/*
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+*/
+
+$lang = new HordeLocaleLang();
+
+$lang->alert_no_compose = 'Beachten Sie, dass Sie nur dann eine Mail Adresse einf&uuml;gen k&ouml;nnen, wenn Sie eine neue Mail erstellen.';
+
+$lang->no_ldap_server = 'Es wurde kein LDAP Server angegeben.';
+$lang->no_ldap_connection = 'Konnte die Verbindung zum LDAP Server nicht aufbauen.';
+$lang->no_ldap_bind = 'Anmeldung am LDAP Server fehlgeschlagen.';
+
+$lang->too_many_results = 'Zuviele Ergebnisse. Versuchen Sie, die Suche einzugrenzen.';
+
+$lang->ldap_add = ' Hinzuf&uuml;gen ';
+$lang->ldap_clear = ' L&ouml;schen ';
+$lang->ldap_insert = ' Einf&uuml;gen ';
+$lang->ldap_insertcc = ' Einf&uuml;gen in Cc: ';
+$lang->ldap_insertbcc = ' Einf&uuml;gen in Bcc: ';
+$lang->ldap_insertaddr = ' In Kontaktliste aufnehmen ';
+
+$lang->ldap_no_results = 'Es wurden keine entsprechenden Eintr&auml;ge gefunden..';
+
+
+$lang->uid = 'Die UID';
+$lang->mail = 'Die E-Mail Adresse';
+$lang->sn = 'Der Nachname';
+$lang->givenname = 'Der Vorname';
+$lang->ou = 'Die Organisationseinheit';
+$lang->cn = 'Der Name';
+$lang->begins = 'beginnt mit';
+$lang->contains = 'beinhaltet';
+$lang->ends = 'endet mit';
+$lang->is_strict = 'ist genau';
+$lang->is = 'ist';
+$lang->sounds = 'klingt wie';
+
+?>

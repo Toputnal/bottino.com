@@ -1,0 +1,72 @@
+/* diff the full mailbox list with the subscribed mailbox list */
+function unsub_mailbox_list($filter = '', $header = false, $options = '') {
+	global $mbox, $server, $port, $folders, $mailbox, $default, $user, $pass, $lang;
+   
+	if ($default->use_imap_subscribe) {
+
+		$sub_list = @imap_listsubscribed($mbox, '{' . "$server:$port" . '}', "$folders*");
+		$full_list = imap_listmailbox($mbox, '{' . "$server:$port" . '}', "$folders*");
+		
+	   	$j = 0;
+		$k = 0;
+	   	$unsub_list = array();
+
+		/* step through lists to find unsub'ed folders */
+	   	for ($i = 0; $i < count($full_list); $i++) {
+			$match = false;
+			$j = 0;
+			while ( ($j < count($sub_list)) && (!$match) ) {
+				if ($full_list[$i] == $sub_list[$j]) {
+					$match = true;
+				}
+				$j++;
+			}
+			if (!$match) {
+				$unsub_list[$k] = $full_list[$i];
+				$k++;
+			}
+		}
+
+		if (is_array($unsub_list)) {
+
+			sort($unsub_list);
+			$mbox_seen = array();
+       
+			/* for each folder, set the name the folder is displayed as */
+			for ($i = 0; $i < count($unsub_list); $i++) {
+
+			/* Make sure this isn't a duplicate */
+			if(!isset($mbox_seen[$unsub_list[$i]])) {
+				$mbox_seen[$unsub_list[$i]] = true;
+	   
+				/* get rid of the server and folder crap so we have a clean label */
+				$label = str_replace('{' . "$server:$port" . '}' . $folders, '', $unsub_list[$i]);
+				$value = "$folders$label";
+				if (strcmp('INBOX',$label) == 0) {
+					$Inbox = 1;
+				} else {
+		   
+				/* Check to see if we need to do special Cyrus labeling */
+				if (strlen($default->personal_folders) > 0) {
+					if (strcmp($default->personal_folders,
+						substr($label,0,strlen($default->personal_folders)))==0) {
+					$label = str_replace("$default->personal_folders",'', $label);
+					}
+				}
+		   
+				/* Filter out dotfiles, and anything specified as unwanted in our arguments */
+				if ($filter != $value && (($label[0] != '.') || $default->show_dotfiles)) {
+					$options .= "<option value=\"$value\">$label</option>\n";
+				}
+				}
+			}
+			}
+		}
+   
+		if (empty($Inbox)) $Inbox=false;
+		if (!$Inbox && ($filter!='INBOX')) { $options = '<option value="INBOX">Inbox</option>' . $options; }
+		if ($header) { $options = '<option value="">' . $lang->imp->selected_messages . '</option>' . $options; }
+	}
+
+	return $options;
+}

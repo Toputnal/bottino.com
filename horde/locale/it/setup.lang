@@ -1,0 +1,124 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->title                = 'IMP -  Configurazione guidata';
+$lang->local_server         = 'Nome del Server locale';
+$lang->server_specific      = 'Configurazione del Server';
+$lang->local_server_info    = 'Nome del server per questa macchina.';
+$lang->setup_title          = 'Programma di Configurazione - ';
+
+$lang->cookie_timeout       = 'Durata dei Cookie';
+$lang->cookie_timout_desc   = 'Tempo in secondi prima della cancellazione del cookie.';
+$lang->session_enabled      = 'Sessione abilitata';
+$lang->session_timeout      = 'Durata sessione';
+$lang->cookie_config        = 'Configurazione Cookie';
+
+$lang->use_database         = 'Usa Database';
+$lang->database_type        = 'Tipo Database';
+$lang->username             = 'Username';
+$lang->password             = 'Password';
+$lang->db_name              = 'Nome Database';
+$lang->server_name          = 'Nome Server';
+$lang->pref_table           = 'Tabella delle Preferenze';
+$lang->addr_table           = 'Tabella degli Indirizzi';
+$lang->db_config            = 'Configurazione Database';
+
+$lang->sendmail             = 'Sendmail';
+$lang->ispell               = 'ISpell';
+$lang->mswordview           = 'MSWordView';
+$lang->gnu_tar              = 'GNU Tar';
+$lang->external_config      = 'Configurazione per File Binari Allegati';
+
+$lang->true                 = 'Vero';
+$lang->false                = 'Falso';
+
+$lang->language_type        = 'Lingua Predefinita';
+$lang->czech                = 'Ceco';
+$lang->danish               = 'Danese';
+$lang->german               = 'Tedesco';
+$lang->english              = 'Inglese';
+$lang->italian              = 'Italiano';
+$lang->spanish              = 'Spagnolo';
+$lang->dutch                = 'Olandese';
+$lang->french               = 'Francese';
+$lang->belgium_dutch        = 'Belgo';
+$lang->norwegian            = 'Norvegese';
+$lang->portuguese           = 'Portoghese';
+$lang->brazilian_portuguese = 'Brasiliano';
+$lang->russian              = 'Russo';
+$lang->swedish              = 'Svedese';
+$lang->slovak               = 'Slovacco';
+$lang->language_config      = 'Configurazione Lingua';
+
+$lang->imap_server          = 'Server IMAP Predefinito';
+$lang->from_address         = 'Suffisso del Mittente Predefinito';
+$lang->from_addres_desc     = 'Parte che completa il mittente nella forma username@questovalore.';
+$lang->imap_port            = 'Porta IMAP Predefinita';
+$lang->imap_port_desc       = 'Normalmente il server IMAP utilizza la porta 143';
+
+$lang->cyrus_imap_config    = 'Configurazione Cyrus IMAP';
+$lang->cyrus_imap           = 'Server Cyrus IMAP';
+$lang->cyrus_imap_desc      = 'Stai utilizzando un server Cyrus IMAP';
+$lang->pers_folders         = 'Cartelle Personali';
+$lang->pers_folders_desc    = 'Nome Cartelle Personali Cyrus IMAP';
+
+$lang->mail_folder_config   = 'Configurazione Cartella della Posta';
+$lang->folder_root          = 'Cartella Principale';
+$lang->folder_root_desc     = 'Questa &egrave; la cartella principale dove puoi creare le altre cartelle.';
+$lang->use_imap_sub         = 'Utilizza la Sottoscrizione IMAP';
+$lang->show_dotfiles        = 'Mostra i File Punto';
+$lang->show_dotfiles_desc   = 'Mostra i file il cui nome inizia con il carattere .';
+$lang->save_sent            = 'Salva Posta in Uscita';
+$lang->mail_server_config   = 'Configurazione Server di Posta';
+
+$lang->pre_header           = 'Inserisci Intestazione';
+$lang->pre_header_desc      = 'Inserisce il contenuto del file config/header.txt a tutti i messaggi in uscita.';
+$lang->app_trailer          = 'Inserisci Coda';
+$lang->app_trailer_desc     = 'Aggiunge il contenuto del file config/trailer.txt a tutti i messaggi in uscita.';
+$lang->view_mime            = 'Visualizza il testo MIME';
+$lang->view_mime_desc       = 'Visualizza il testo MIME nella finestra principale.';
+$lang->message_config       = 'Configurazione Messaggi';
+
+$lang->new_popup            = 'Avviso Nuova Posta';
+$lang->new_popup_desc       = 'Attiva o disattiva la finestra di avviso ricezione nuova posta.';
+$lang->refresh_delay        = 'Controlla posta ogni';
+$lang->refresh_delay_desc   = 'Tempo in secondi tra i controlli della posta in arrivo. Se arriva della nuova posta verr&agrave; visualizzato un messaggio di avvertimento.';
+$lang->new_mail_config      = 'Configurazione Avviso Nuova Posta';
+
+$lang->reset_form           = 'Annulla i dati inseriti';
+$lang->back                 = 'Indietro';
+$lang->next                 = 'Avanti';
+
+$lang->change_server        = 'Cambia Server';
+$lang->change_server_desc   = 'Consente di scegliere differenti server IMAP.';
+$lang->change_folder        = 'Cambia Cartella';
+$lang->change_folder_desc   = 'Consente di scegliere una differente Cartella IMAP Principale.';
+$lang->change_from          = 'Cambia Mittente';
+$lang->change_from_desc     = 'Consente la modifica dell\'indirizzo email del mittente.';
+$lang->change_fullname      = 'Cambia Nome';
+$lang->change_fullname_desc = 'Consente la modifica del nome completo nel campo del mittente.';
+$lang->use_ldap             = 'Consenti Ricerche LDAP';
+$lang->use_ldap_desc        = 'Permette di effettuare ricerche per nome o indirizzo su server LDPA come ad esempio BigFoot.';
+$lang->use_addy             = 'Usa Rubrica';
+$lang->use_addy_desc        = 'Consenti l\'uso della Rubrica.';
+$lang->user_ability_config  = 'Configurazione Permessi Utente';
+
+$lang->confirm_write        = 'Conferma la Scrittura dei File - Questo &egrave; il contenuto del file default.php3';
+$lang->write                = 'Scrivi File';
+
+$lang->root_url             = 'URL Directory Principale';
+$lang->root_url_desc        = 'URL Directory Principale i.e. /cvs/imp';
+$lang->graphics_url         = 'URL Directory Immagini';
+$lang->graphics_url_desc    = 'URL Directory contenente le immagini i.e. /cvs/imp/graphics ';
+$lang->web_serv_config      = 'Configurazione Server Web';
+
+$lang->config_complete      = 'Configurazione Completa!';
+$lang->go_run               = 'Devi eseguire il seguente comando:';
+$lang->go_run_unix          = 'Utenti UNIX :';
+$lang->output               = 'risultato : ';
+
+$lang->chose_language       = 'Cambia Lingua per questa sessione';
+$lang->chose_language_desc  = 'Scegli la lingua da utilizzare per questa sessione';
+
+?>

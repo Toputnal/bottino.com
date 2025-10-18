@@ -1,0 +1,29 @@
+class HtmlTableCell {
+   var $bg_color;
+   var $background;
+   var $width;
+   var $height;
+   var $colspan;
+
+   Function generate_table_cell() {
+      echo ( '<td' );
+      if ( $this->bg_color ) {      echo( ' bgcolor="'      . $this->bg_color          . '"' ); }
+      if ( $this->background ) {    echo( ' background="'   . $this->background        . '"' ); }
+      if ( $this->width ) {         echo( ' width="'        . $this->width             . '"' ); }
+      if ( $this->height ) {        echo( ' height="'       . $this->height            . '"' ); }
+      if ( $this->colspan ) {       echo( ' colspan="'      . $this->colspan           . '"' ); }
+      echo ( '>' );
+   }
+
+   Function start() {
+      $this->generate_table_row();
+   }
+
+   Function stop() {
+      $this->end();
+   }
+
+   Function end() {
+      echo( '</tr>' );
+   }
+}

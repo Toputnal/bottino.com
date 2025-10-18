@@ -1,0 +1,13 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->newuser_title = 'IMP dokumentasjon for nye brukarar';
+$lang->intro_title = 'Webmail Introduksjon';
+
+$lang->header_intro = 'Introduksjon';
+$lang->header_start = 'Kom i gang';
+$lang->header_entro = 'Konklusjon';
+$lang->intro_return = 'Gå tilbake til login skjerm';
+
+?>

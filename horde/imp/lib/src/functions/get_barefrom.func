@@ -1,0 +1,17 @@
+/* format the bare (ie, just address@server.domain format) correctly */
+function get_barefrom($user, $server) {
+   global $default;
+   
+   if (($server == $default->server) && isset($default->from_server)) {
+      $real_server = $default->from_server; 
+   } else {
+      $real_server = $server;
+   }
+   
+   if ($default->user_change_from || $default->use_db) {
+      if ($default->use_db) $barefrom = imp_get_from($user,$server);
+      if (!isset($barefrom) || !$barefrom) $barefrom = "$user@$real_server";
+   } else $barefrom = "$user@$real_server";
+   
+   return $barefrom;
+}

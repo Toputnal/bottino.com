@@ -1,0 +1,10 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->spelling_title = 'Framlegg til stavekontroll';
+$lang->select_lang_for_ispell = 'Språk';
+
+$lang->no_errors = 'Ingen feil funne.';
+?>

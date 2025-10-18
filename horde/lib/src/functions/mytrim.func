@@ -1,0 +1,3 @@
+function mytrim ($item) {
+   $item = trim($item);
+}

@@ -1,0 +1,60 @@
+<?php
+
+/*
+ 
+ File: folders.lang
+ $Author: chuck $
+ $Revision: 1.7.4.1 $
+ $Date: 1999/05/18 21:07:07 $
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+
+$lang = new HordeLocaleLang();
+
+$lang->delete_folder_error = '<tr><th colspan=5>Es ist ein Fehler aufgetreten; der Ordner wurde nicht gel&ouml;scht</th></tr>';
+$lang->unsub_folder_error = '<tr><th colspan=5>Es ist ein Fehler aufgetreten; das Abonnement des Ordners wurde nicht aufgehoben</th></tr>';
+$lang->create_folder_error = '<tr><th colspan=5>Es ist ein Fehler aufgetreten; der neue Ordner wurde nicht erstellt</th></tr>';
+$lang->subscribe_folder_error = '<tr><th colspan=5>Es ist ein Fehler aufgetreten; der Ordner wurde nicht abonniert</th></tr>';
+$lang->rename_folder_error = '<tr><th colspan=5>Es ist ein Fehler aufgetreten; der Ordner wurde nicht umbenannt</th></tr>';
+$lang->none_selected = '<tr><th colspan=5>An error occured; no folders were selected</th></tr>';
+
+$lang->folders_title = 'Mail Ordner';
+$lang->confirm_delete = 'Mit dem Order werden auch all Nachrichten darin gel&ouml;scht.\nSind Sie sicher, dass Sie das tun wollen?';
+
+$lang->unsub_label = 'Abonnement f&uuml;r Ordner aufheben';  ### sounds funny
+$lang->subscribe_label = 'Ordner abonnieren';
+$lang->rename_label = 'Ordner umbenennen';
+$lang->delete_label = 'Ordner l&ouml;schen';
+$lang->create_label = 'Neuen Ordner erstellen';
+
+$lang->available = 'Verf&uuml;gbare Ordner:';
+$lang->selected = 'Ausgew&auml;hlte Ordner:';
+$lang->add_caption = "Ordner hinzuf&uuml;gen";
+$lang->remove_caption = "Ordner entfernen";
+
+$lang->unsub = 'Deabonnieren';  # sounds funny
+$lang->subscribe = 'Abonnieren';
+$lang->rename = 'Umbenennen';
+$lang->renameTo = 'in';
+$lang->delete = 'L&ouml;schen';
+$lang->create = 'Erstellen';
+
+$lang->unsub_button = ' Ordner nicht mehr abonnieren ';
+$lang->subscribe_button = ' Ordner abonnieren ';
+$lang->rename_button = ' Ordner umbenennen ';
+$lang->delete_button = ' Ordner l&ouml;schen ';
+$lang->create_button = ' Ordner erstellen ';
+
+// must start with at least five (5) hyphens (-)
+$lang->select_spacer = '------------------------------';
+?>

@@ -1,0 +1,22 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./locale/en/openwin.lang');
+
+$lang->login_again = 'Mohon masuk lagi';
+$lang->contacts = 'Buku Alamat';
+$lang->login = 'Login';
+$lang->check_inbox = 'Cek Inbox';
+$lang->compose = 'Tulis surat';
+$lang->folders = 'Folders';
+$lang->manage_files = 'Manage files';
+$lang->prefs = 'Preferences';
+$lang->view_log = 'Lihat log';
+$lang->logout = 'Keluar';
+$lang->faq = 'FAQ';
+$lang->ldap_search = 'LDAP search';
+$lang->problem = 'Masalah?';
+$lang->signup = 'Daftar';
+$lang->horde = 'IMP';
+
+?>

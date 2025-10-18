@@ -1,0 +1,37 @@
+<?php
+
+/*
+
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+*/
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->welcome_to_imp		= 'Willkommen bei IMP';
+$lang->javascript_needed	= 'Einige Funktionen von IMP ben&ouml;tigen Javascript.';
+$lang->user_name		= 'Benutzername';
+$lang->password			= 'Passwort';
+$lang->server			= 'Server';
+$lang->server_port		= 'Port';
+$lang->folders			= 'Verzeichnis';
+$lang->log_in			= 'Anmelden';
+$lang->language                 = 'Sprache';
+
+$lang->login = '';
+$lang->timeout = 'Sie haben entweder Ihr Username/Passwort falsch eingegeben oder Ihre Anmeldung liegt zu lange zur&uuml;ck. Bitte versuchen Sie es noch einmal!';
+$lang->logout = 'Sie wurden abgemeldet. Vielen Dank f&uuml;r die Benutzung von IMP! F&uuml;r eine erneute Anmeldung verwenden Sie bitte das anschlie&szlig;ende Formular.';
+$lang->nocert = 'Zur Benutzung dieses Servers ben&ouml;tigen Sie ein g&uuml;ltiges Zertifikat!';
+
+$lang->newuser_link = 'Informationen f&uuml;r neue Benutzer';
+$lang->alert_user_pass = 'Bitte geben Sie Ihren Usernamen und Ihr Passwort ein.';
+
+?>

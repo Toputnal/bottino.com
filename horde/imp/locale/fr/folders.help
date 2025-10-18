@@ -1,0 +1,33 @@
+<?php
+/*
+folders.help
+
+This is the help for the folders screen.
+
+*/
+$help->add(
+	FOLDERS_HELP_SUBSCRIBE,
+	'S\'abonner',
+	'Cette option vous permet de vous "abonner" à un répertoire sur le serveur IMAP distant. Cela vous permet d\'organiser votre courrier selon différentes catégories et de les garder dans des répertoires séparés (vous devez alors avoir la possibilité d\'utiliser un logiciel comme maildrop ou procmail sur le serveur). Contactez votre administrateur système, pour plus d\'informations sur le tri des courriers qui vous sont destinés.'
+);
+$help->add(
+	FOLDERS_HELP_UNSUBSCRIBE,
+	'S\'abonner',
+	'Cette option vous permet d\'annuler l\'abonnement à un répertoire du serveur IMAP distant.'
+);
+$help->add(
+	FOLDERS_HELP_CREATE,
+	'Créer',
+	'Cette option vous permet de créer un nouveau répertoire sur le serveur IMAP distant.'
+);
+$help->add(
+	FOLDERS_HELP_RENAME,
+	'Renommer',
+	'Cette option vous permet de renommer un répertoire existant sur le serveur IMAP distant.'
+);
+$help->add(
+	FOLDERS_HELP_DELETE,
+	'Supprimer',
+	'Cette option vous permet de supprimer un répertoire existant sur le serveur IMAP distant.'
+);
+?>

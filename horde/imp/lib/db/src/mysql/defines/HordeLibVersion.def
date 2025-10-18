@@ -1,0 +1,4 @@
+/* Horde Library Loaded Define */
+define( "MYSQL_HORDE_LIB",             1 );
+/* Library Version */
+define( "MYSQL_HORDE_LIB_VERSION",     '1.0' );

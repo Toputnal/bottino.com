@@ -1,0 +1,26 @@
+<?php
+
+/*
+ 
+ File: select.lang
+ $Author: chuck $
+ $Revision: 1.5.2.2 $
+ $Date: 1999/05/18 21:07:14 $
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+
+$lang = new HordeLocaleLang;
+
+
+$lang->select_title = 'Séléction des répertoires d\'IMP';
+$lang->open_folder = 'Ouvrir ce répertoire :';
+
+?>

@@ -1,0 +1,37 @@
+<?php
+/*
+login.help
+
+This is the help for the login screen.
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+
+*/
+$help->add(
+	LOGIN_HELP_USERNAME,
+	'Meno',
+	'Toto je u&#382;ívate&#318;ské meno (názov konta), ktoré Vás identifikuje v systéme elektronickej po&#353;ty."'
+);
+$help->add(
+	LOGIN_HELP_PASSWORD,
+	'Heslo',
+	'Toto je tajné slovo, ktoré zabezpeèuje Vá&#353;e konto. Bez tohto hesla nemo&#382;ete pracova&#357; s elektronickou po&#353;tou'
+);
+$help->add(
+	LOGIN_HELP_SERVER,
+	'Server',
+	'Toto je vzdialený IMAP server, ktorý uchovávava Va&#353;u po&#353;tu. Port (ak je potrebný) je internetovský port na ktorom imapd poèúva. (napr. 143)'
+);
+$help->add(
+	LOGIN_HELP_FOLDERS,
+	'Prieèinky',
+	'"Prieèinky" sú po&#353;tové prieèinky umiestnené relatívne vo Va&#353;om domovskom adresári, ktoré obsahujú Va&#353;e správy. Ak Vá&#353;e po&#353;tové prieèinky sú v $HOME/Mail/, potom v&#353;etko, èo potrebujete zada&#357; je Mail/. Berte na vedomie, &#382;e unix rozli&#353;uje malé a ve&#318;ké písmená.'
+);
+$help->add(
+        LOGIN_HELP_LANGUAGE,
+        'Jazyk',
+        '"Jazyk" - predvolený jazyk, ktorý chcete pou&#382;íva&#357; poèas práce s elektronickou po&#353;tou.'
+);
+
+?>

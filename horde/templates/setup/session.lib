@@ -1,0 +1,529 @@
+<?php
+
+class HordeCookies {
+   
+   /* the strtr in the cookie functions is NOT encryption. SSL is
+    * relied on for the encryption - if you do not use SSL, NONE of this is
+    * secure. this is just in case cookie values get displayed on the screen,
+    * or something similar. If someone has a better way, please let me know.
+    */
+   
+   /*
+    Cookies managed by this object -
+      chuckmIMPuser ( User/HordeUsername ) :
+         $this->set_user( $username );
+         $this->get_user();
+      chuckmIMPpass ( User Password/Horde password ) :
+         $this->set_password( $password );
+         $this->get_password();
+    */
+   
+   var $trans_fwd;
+   var $trans_bck;
+   var $msie;
+   var $timeout;
+   var $path;
+   var $domain;
+   var $secure;
+   
+   function HordeCookies() {
+      global $default, $SERVER_PORT;
+      
+      /* String translations for "data spooging within the cookie functions */
+      $this->trans_fwd = ' abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890~!@#$%^&*()_+=-';
+      $this->trans_bck = '1234567890-=ABCDEFGHIJKLMNOPQRSTUVWXYZ~!@#$%^&*()_+abcdefghijklm nopqrstuvwxyz';
+      
+      $this->msie = false;
+      $this->timeout = '10000';
+      
+   }
+   
+   function set ($cookie_name, $cookie_value) {
+      setcookie ($cookie_name, strtr($cookie_value, $this->trans_fwd, $this->trans_bck), time()+$this->timeout, $this->path, $this->domain, $this->secure);
+   }
+   
+   function get ($cookie, $default = '') {
+      global $$cookie;
+      
+      if (isset($$cookie)) return strtr($$cookie, $this->trans_bck, $this->trans_fwd);
+      else return $default;
+   }
+   
+   function set_user ($user = '') {
+      global $default;
+      $this->set('chuckmIMPuser', $user);
+      return $user;
+   }
+   
+   function get_user () {
+      global $default;
+      return $this->get('chuckmIMPuser');
+   }
+   
+   function set_password ($password = '') {
+      global $default;
+      $this->set('chuckmIMPpass', $password);
+      return $password;
+   }
+   
+   function get_password() {
+      global $default;
+      return $this->get('chuckmIMPpass');
+   }
+   
+}
+class HordeLang {}
+
+class HordeLocaleLang {
+   
+   var $imp = new HordeLang;
+   
+   function HordeLocaleLang () {
+      global $language, $lang;
+      
+      include("./locale/$language/horde.lang");
+   }
+   
+}
+/* HordeSession object needs db.lib
+ */
+
+class HordeSession 
+{
+    var $session_id; /* The SessionID key string for DB lookups */
+    var $save_flag;  /* Keeps track if any session variables were modified */
+
+    function HordeSession()
+    {
+        /* Assume no session variables have been modified */
+        $this->save_flag = 0;
+
+        /* Try and get the SessionID key from the cookie */
+        $this->get_session_id();
+
+        /* Restore session varibles from the database, 
+         * or start a new session if necessary */
+        $this->load_session(); 
+    }
+
+    function destructor()
+    {
+        /* If any session variables were modified, save them to the DB */
+        $this->save_session();
+    }
+
+    /* Initialize all session variables to a default state 
+     * To be called when a new session begins 
+     * Expected to be overridden in subclass 
+     */ 
+    function initialize()
+    {
+    }
+
+    /* Save all session varables to a text string 
+     * Expected to be overridden in subclass 
+     */
+    function serialize_session()
+    {
+    }
+
+    /* Restore all session variables from a text string
+     * Expected to be overriden in subclass
+     */ 
+    function unserialize_session()
+    {
+    }
+
+    /* Generate a new session ID 
+     * Could use some work, prehaps better random algorithm?
+     */
+    function generate_session_id()
+    {
+        global $REMOTE_ADDR;
+        $myaddr = $REMOTE_ADDR;
+        $mypid = getmypid();
+        srand((double)microtime()*1000000);
+        $myrand = rand();
+        $myprefix = implode(array($myaddr, $mypid, $myrand), ":");
+        $this->session_id = md5(uniqid($myprefix)); 
+    }
+
+    /* Get the session ID from the cookie if available */
+    function get_session_id()
+    {
+         global $CookieSession;
+         if(isset($CookieSession))
+         {
+             $this->session_id = $CookieSession;
+         }
+         else
+         {
+             unset($this->session_id); 
+         }
+    }
+
+    /* Attempts to restore session variables from the text string
+     * stored in the database.  Will create a new session if no
+     * session already exists, or current session is expired.
+     */
+    function load_session()
+    {
+         global $default, $SERVER_PORT;
+
+         /* Assume this will be a new session */
+         $new_session = 1;
+
+         if(isset($this->session_id))
+         {
+             /* We have a session ID, try and restore variables from DB */
+             $time = time();
+         
+             /* Expire all old sessions, could use improvment...
+              * prehaps randomly call only X% of the time,
+              * or 1 out of every X times, user configurable
+              */
+             imp_purge_sessions($time);
+
+             /* Call DB specific function to read serialized 
+              * session variables text string from DB 
+              */
+             $state = imp_get_session($this->session_id, $time);
+             if(isset($state) && (strlen($state) > 0))
+             {
+                 /* Serialized session string was successfuly read, now
+                  * convert text string into the session varaibles 
+                  */
+                 $new_session = 0;
+                 $this->unserialize_session($state);
+             }
+         }
+
+         if($new_session)
+         {
+             /* We need to start a new session */
+             $this->generate_session_id();
+ 
+             /* Initialize all session varibles to a default state 
+              * for a new session
+              */
+             $state = $this->initialize();
+
+             /* Session variables were modified
+              * we will need to save this session
+              */
+             $this->save_flag = 1;
+
+             $timeout = $default->cookie_timeout;
+             $timeout = 0; /* don't timeout session cookies for now */
+
+             $msie = false;
+             $path = $default->root_url;
+             if ($msie) { 
+                 $domain = $default->localhost; 
+             } else { 
+                 $domain = ''; 
+             }
+             if ($SERVER_PORT == 443 && $default->secure) {
+                 $secure = true; 
+             } else  {
+                 $secure = false;
+             }
+
+             /* Save the Session ID into a cookie for next time */
+             SetCookie("CookieSession",$this->session_id,
+                       $timeout, $path, $domain, $secure);
+         }
+    }
+
+    function save_session()
+    {
+        /* Only save session variables to the DB if some were modified */ 
+        if($this->save_flag)
+        {
+            /* Convert session variables into a text string */
+            $state = $this->serialize_session();
+      
+            /* Store the text string into the DB */
+            imp_set_session($this->session_id, $state, time());
+
+            /* Session variables have been saved */
+            $this->save_flag = 0;
+        }
+    }
+}
+class ImpCookies extends HordeCookies {
+   
+   /* the strtr in the cookie functions is NOT encryption. SSL is
+    * relied on for the encryption - if you do not use SSL, NONE of this is
+    * secure. this is just in case cookie values get displayed on the screen,
+    * or something similar. If someone has a better way, please let me know.
+    */
+   
+   /*
+    Cookies managed by this object -
+      chuckmIMPsrvr (Host name of the remote server):
+         $this->set_server($server);
+         $this->get_server();
+      chuckmIMPport (Server Port on the remote server):
+         $this->set_port($port);
+         $this->get_port();
+      chuckmIMPfldr (path to IMAP folders):
+         $this->set_folder($folder);
+         $this->get_folder();
+      chuckmIMPmsgl (Sorted message list):
+         $this->set_msgl($msgl);
+         $this->get_msgl();
+      chuckmIMPlang (Language):
+         $this->set_lang($lang);
+         $this->get_lang();
+    */
+   
+   function ImpCookies() {
+      $this->HordeCookies();
+   }
+   
+   function set_server ($server = '') {
+      global $default;
+      if (!$server) $server = $default->server;
+      $this->set('chuckmIMPsrvr', $server);
+      return $server;
+   }
+   
+   function get_server () {
+      global $default;
+      return $this->get('chuckmIMPsrvr', $default->server);
+   }
+   
+   function set_port ($port = '') {
+      global $default;
+      if (!$port) $port = $default->port;
+      $this->set('chuckmIMPport', $port);
+      return $port;
+   }
+   
+   function get_port () {
+      global $default;
+      return $this->get('chuckmIMPport', $default->port);
+   }
+   
+   function set_folder ($folder = 'NULL') {
+      global $default;
+      if ($folder == '') $folder = 'NULL';
+      $this->set('chuckmIMPfldr', $folder);
+      return $folder;
+   }
+   
+   function get_folder () {
+      global $default;
+      $folder = $this->get('chuckmIMPfldr', $default->folders);
+      if ($folder == 'NULL') return '';
+      else return $folder;
+   }
+   
+   function set_msgl ($msgl) {
+      setcookie('chuckmIMPmsgl', implode($msgl, '.'), 0, $this->path, '', $this->secure);
+   }
+   
+   function get_msgl () {
+      global $chuckmIMPmsgl;
+      return @explode('.', $chuckmIMPmsgl);
+   }
+   
+   function set_lang ($lang) {
+      setcookie('chuckmIMPlang', $lang, 0, $this->path, '', $this->secure);
+   }
+   
+   function get_lang ($lang) {
+      global $chuckmIMPlang;
+      return $chuckmIMPlang;
+   }
+   
+   function initialize() {
+      /* invalidate any previous cookies */
+      setcookie('chuckmIMPuser');
+      setcookie('chuckmIMPpass');
+      setcookie('chuckmIMPsrvr');
+      setcookie('chuckmIMPport');
+      setcookie('chuckmIMPfldr');
+      setcookie('chuckmIMPmsgl');
+   }
+   
+}
+/*
+ * Note there may be concurrency/timing issues between different
+ * HTML Frames trying to create ImpSession objects at the same time.
+ * This may need additional work...
+ */
+class ImpSession extends HordeSession 
+{
+    /* The IMP session variables 
+     * Prehaps user and password should be moved to HordeSession?
+     */
+
+    var $user;
+    var $password;
+    var $server;
+    var $port;
+    var $folder;
+    var $lang;
+    var $msgl;
+
+    function ImpSession()
+    {
+        /* Call the base class constructor */
+        $this->HordeSession();
+    }
+
+    /* Initialize session variables to a default state for a new session */
+    function initalize()
+    {
+        global $default;
+
+        $this->user = '';
+        $this->password = '';
+        $this->server = $default->server;
+        $this->port = $default->port;
+        $this->folder = $default->folders;
+        $this->lang = $default->language;
+        $this->msgl = '';
+    }
+
+    /* Save session variables into a text string 
+     */
+    function serialize_session()
+    {
+         $state = serialize(array(
+             $this->user, 
+             $this->password, 
+             $this->server, 
+             $this->folder, 
+             $this->port,
+             $this->lang,
+             $this->msgl));
+         return $state;
+    }
+
+    /* Restore session variables from a text string 
+     */
+    function unserialize_session($state)
+    {
+        list($this->user, 
+             $this->password, 
+             $this->server, 
+             $this->folder, 
+             $this->port,
+             $this->lang,
+             $this->msgl) = unserialize($state);
+    }
+
+    /*
+     * Methods to access the session variables
+     */
+
+    function get_user() { 
+        return $this->user; 
+    }
+
+    function get_password() { 
+        return $this->password; 
+    }
+
+    function get_server() { 
+        return $this->server; 
+    }
+
+    function get_folder() { 
+        return $this->folder; 
+    }
+
+    function get_port() { 
+        return $this->port; 
+    }
+
+    function get_lang() { 
+        return $this->lang; 
+    }
+
+    function get_msgl() { 
+        return $this->msgl; 
+    }
+
+    /*
+     * Methods to change the session varaibles,
+     * note when a session variable is changed, set the save_flag to
+     * let us know we need to save the session variables to the DB.
+     */
+
+    function set_user($user) { 
+        $this->user = $user; 
+        $this->save_flag = 1;
+        return $user; 
+    }
+
+    function set_password($password) { 
+        $this->password = $password; 
+        $this->save_flag = 1;
+        return $password; 
+    }
+
+    function set_server($server) { 
+        $this->server = $server; 
+        $this->save_flag = 1;
+        return $server;
+    }
+
+    function set_folder($folder) { 
+        $this->folder = $folder; 
+        $this->save_flag = 1;
+        return $folder;
+    }
+
+    function set_port($port) { 
+        $this->port = $port; 
+        $this->save_flag = 1;
+        return $port;
+    }
+
+    function set_lang($lang) { 
+        $this->lang = $lang; 
+        $this->save_flag = 1;
+        return $lang;
+    }
+
+    function set_msgl($msgl) { 
+        $this->msgl = $msgl; 
+        $this->save_flag = 1;
+        return $msgl;
+    }
+
+}
+function create_session_object() {
+   global $default;
+      return new ImpCookies();
+}
+function select_lang () {
+   global $HTTP_ACCEPT_LANGUAGE, $chuckmIMPlang, $default;
+
+   /* If we have already set a cookie, simply use that */
+   if (isset($chuckmIMPlang) && valid_lang($chuckmIMPlang)) return $chuckmIMPlang;
+
+   /* No browser cookie, try browser-given accepted languages, then default */
+   if (isset($HTTP_ACCEPT_LANGUAGE)) {
+
+       /* The browser does supply a list, return the first valid one */
+       $langs = explode(',', $HTTP_ACCEPT_LANGUAGE);
+       for($i = 0; $i < count($langs); $i++) {
+	   $language = trim($language);
+	   if(valid_lang($langs[$i])) return $langs[$i];
+       }
+   }
+   
+   /* No dice auto-detecting, give them the server-default */
+   return 'en';
+}
+function valid_lang ($lang) {
+   if (@is_dir("./locale/$lang")) return true;
+   else return false;
+}
+
+?>

@@ -1,0 +1,20 @@
+<?php
+
+$lang = new HordeLocaleLang;
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>Произошла ошибка; Ваша подпись не была изменена.</th></tr>';
+$lang->language_error = '<tr><th>Произошла ошибка; предпочитаемый Вами язык интерфейса не был изменен.</th></tr>';
+$lang->from_error = '<tr><th>Произошла ошибка; Ваше поле Отправитель: не было изменено.</th></tr>';
+$lang->fullname_error = '<tr><th>Произошла ошибка; Ваше полное имя не было изменено.</th></tr>';
+
+$lang->save_button = ' сохранить настройки ';
+
+$lang->edit_from = 'Ваше поле Отправитель:';
+$lang->edit_fullname = 'Ваше полное имя';
+$lang->edit_lang = 'Предпочитаемый Вами язык интерфейса';
+$lang->edit_sig = 'Отредактируйте Вашу подпись';
+
+$lang->prefs_title = 'Настройки';
+
+?>

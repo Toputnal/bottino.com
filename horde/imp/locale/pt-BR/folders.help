@@ -1,0 +1,33 @@
+<?php
+/*
+folders.help
+
+This is the help for the folders screen.
+
+*/
+$help->add(
+	FOLDERS_HELP_SUBSCRIBE,
+	'Selecionar',
+	'Esta opção permite que voce "selecione" uma pasta IMAP no servidor de correio remoto.  Isto é útil para organizar sua correspondência por categorias e armazena-la em pastas separadas.  Para fazer isto, você pode utilizar uma ferramenta no servidor como o procmail ou o maildrop.  Para maiores informações sobre como ordenar suas mensagens, entre em contato com o administrador do servidor de correio.'
+);
+$help->add(
+	FOLDERS_HELP_UNSUBSCRIBE,
+	'Cancelar Seleção',
+	'Esta opção permite que você "cancele" a seleção de uma pasta IMAP do servidor de correio remoto.'
+);
+$help->add(
+	FOLDERS_HELP_CREATE,
+	'Criar',
+	'Esta opção permite que você crie uma pasta IMAP nova no servidor de correio remoto.'
+);
+$help->add(
+	FOLDERS_HELP_RENAME,
+	'Renomear',
+	'Esta opção permite que você renomeie uma pasta IMAP existente no servidor de correio remoto.'
+);
+$help->add(
+	FOLDERS_HELP_DELETE,
+	'Excluir',
+	'Esta opção permite que você exclua uma pasta IMAP do servidor de correio remoto.'
+);
+?>

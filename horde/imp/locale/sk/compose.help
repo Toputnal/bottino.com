@@ -1,0 +1,46 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Odosielate&#318;:',
+	'Adresa, ktorá sa bude javi&#357; príjemcovi ako adresa odosielate&#318;a.'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'Príjemca:',
+	'Adresa prijemcu tejto správy. Mô&#382;¾ by&#357; zadané adresy viacerých príjemcov, oddelené èiarkami. Správa bude odoslaná na  v¹etky uvedené adresy. '
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Kópia:',
+	'Adresy, na ktoré si &#382;eláte odosla&#357; túto správu, av¹ak neuvedené medzi príjemcami.'
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Skrytá kópia:',
+	'Adresy podobné adresám uvedeným v poli Kópia. Tieto adresy v¹ak nebudú vidite&#318;né v správe urèenej pre príjemcu.'
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Vec:',
+	'Toto pole obsahuje struèný predmet správy.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Prílohy',
+	'Tento zoznam obsahuje súèasné prílohy tejto správy. Ak chcete prida&#357; prílohu k tejto správe, vyberte ju pomocou tlaèítka "Browse" a následne stlaète tlaèidlo Pripoji&#357;.'
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Mo¾nosti',
+	'Tu je zoznam ïal¹ích doplnkových mo¾ností tejto správy.'
+);
+?>

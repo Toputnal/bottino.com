@@ -1,0 +1,19 @@
+function imp_get_addresses ($user, $server) {
+   global $default;
+   
+   /* post: returns a 2d array of addresses where each
+    element is an array in which element 0 is the address,
+    element 1 is the nickname, and element 2 is the fullname.
+    it returns false on failure.
+    */
+   
+   if (!($db = imp_open_pg_db())) { return false; }
+   if (!($result = pg_Exec($db, "select address, nickname, fullname from $default->db_address_table where username='$user@$server' order by nickname"))) { return false; }
+   if (($rowcount = pg_NumRows($result))==0) { return false; }
+   
+   for ($i=0; $i<$rowcount; $i++) {
+      $return[$i]=array(0=>pg_Result($result,$i,"address"),1=>pg_Result($result,$i,"nickname"),2=>pg_Result($result,$i,"fullname"));
+   }
+   
+   return($return);
+}

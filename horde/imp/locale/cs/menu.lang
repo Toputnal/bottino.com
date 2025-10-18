@@ -1,0 +1,22 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require("./locale/cs/openwin.lang");
+
+$lang->login_again = 'Pøihla¹te se, prosím, znovu';
+$lang->contacts = 'Kontakty';
+$lang->login = 'Pøihlá¹ení';
+$lang->check_inbox = 'Pøíchozí po¹ta';
+$lang->compose = 'Napsat';
+$lang->folders = 'Slo¾ky';
+$lang->manage_files = 'Správce souborù';
+$lang->prefs = 'Nastavení';
+$lang->view_log = 'Záznamy';
+$lang->logout = 'Odhlásit';
+$lang->faq = 'FAQ (anglicky)';
+$lang->ldap_search = 'hledání v LDAP';
+$lang->problem = 'Potí¾e?';
+$lang->signup = '®ádost o úèet';
+$lang->horde = 'Horde';
+
+?>

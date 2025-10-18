@@ -1,0 +1,16 @@
+function status($message, $status='green') {
+  global $status_sent;
+  
+  echo '<script language="JavaScript">';
+  echo 'if (parent.impstatus) {';
+  echo 'parent.impstatus.location="status.php3?message=' . urlencode($message) . "&status=$status" . '";';
+  echo '} else if (parent.parent.impstatus) {';
+  echo 'parent.parent.impstatus.location="status.php3?message=' . urlencode($message) . "&status=$status" . '";';
+  echo '} else if( top.opener.parent.impstatus) {';
+  echo 'top.opener.parent.impstatus.location="status.php3?message=' . urlencode($message) . "&status=$status" . '";';
+  echo '}';
+  echo '</script>';
+  echo "\n\n";
+  
+  $status_sent = true;
+}

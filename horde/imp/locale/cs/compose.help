@@ -1,0 +1,43 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Polo¾ka Od:',
+	'Adresa, která se objeví adresátovi v polo¾ce Od:. Toto by mìla být va¹e email adresa.'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'Polo¾ka Komu:',
+	'Adresa nebo adresy pøíjemcù této zprávy. Lze zadat nìkolik adres. Tato zpráva bude zaslána na ka¾dou z nich./
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Polo¾ka Kopie:',
+	'Polo¾ka "kopie" obsahuje adresy, na které chcete tuto zprávu poslat, navíc k adresám z polo¾ky Komu:.'
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Polo¾ka Strytá-kopie:',
+	'Polo¾ka "skrytá kopie" je podobná polo¾ce "kopie", jen¾e pøíjemci zprávy neuvidí v¹echny pøíjemce v hlavièce.'
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Polo¾ka Pøedmìt:',
+	'Tato polo¾ka obsahuje pøedmìt zprávy.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Pøílohy',
+	'Tento seznam obsahuje pøílohy této zprávy. K pøidání pøílohy ke zprávì vyberte soubor pomocí tlaèítka "Procházet" a potom potvrïte tlaèítkem "Pøidat".'
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Volby zprávy',
+	'Dodateèné volby pro zprávu jsou nelzenete zde.'
+);
+?>

@@ -1,0 +1,85 @@
+<?php
+
+/*****************************************************
+ Modificado por Noé Lugo Rojas el 11/Mayo/1999.
+ Para soporte de lenguaje español.
+*****************************************************/
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><th>Ocurrió un error; La entrada no fue eliminada desde tu lista de contacto.</th></tr>';
+$lang->error_address_chars = '<tr><th>Usaste caracteres ilegales en la dirección de correo. Debes de intentarlo sin dichos caracteres; editalo si quieres cambiar el resultado de la entrada.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Usaste caracteres ilegales en el nickname. Debes de intentarlo sin dichos caracteres; editalo si quieres cambiar el resultado de la entrada.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Usaste caracteres ilegales en el nombre completo. Debes de intentarlo sin dichos caracteres; editalo si quieres cambiar el resultado de la entrada.</th></tr>';
+$lang->error_create_address = '<tr><th>Ocurrió un error; La entrada no fue creada.</th></tr>';
+$lang->error_update_address = '<tr><th>Ocurrió un error; La entrada no fue cambiada.</th></tr>';
+
+$lang->addressbook_title = 'Lista de Contactos';
+$lang->address_string = 'Dirección';
+$lang->nickname_string = 'Alias';
+$lang->fullname_string = 'Nombre Completo';
+$lang->new_address_string = 'Nueva Dirección';
+$lang->new_nickname_string = 'Nuevo Alias';
+$lang->new_fullname_string = 'Nuevo Nombre Completo';
+$lang->delete_string = 'Eliminar';
+$lang->change_string = 'Cambiar este contacto';
+
+$lang->insert_into_to = ' Insertar en el campo Para: ';
+$lang->insert_into_cc = ' Insertar en el campo Cc: ';
+$lang->insert_into_bcc = ' Insertar en el campo Bcc: ';
+$lang->close_window = ' Cerrar ventana ';
+$lang->before_search = 'Los reultadoos de la búsqueda LDAP serán encontrados aqui.';
+$lang->action_add_address = 'Agrega un elemento a tu lista de contacto';
+$lang->action_update_address = 'Actualiza un elemento a tu lista de contacto';
+$lang->action_delete_address = 'Borra un elemento a tu lista de contacto';
+$lang->action_insert_address = 'Inserta un elemento a tu ventana de mensaje';
+
+$lang->button_add_address = 'Agrega esta dirección';
+$lang->button_update_address = 'actualiza este contacto';
+$lang->button_delete_address = 'Elimina este contacto';
+$lang->button_insert_address = 'Inserta este contacto';
+
+$lang->alert_no_compose = 'Por favor, nota que solo puedes usar la función de "Insertar" cuando lances tus "Contactos" desde la ventana de Nuevo Mensaje.';
+
+$lang->no_ldap_server = 'No hay un servidor LDAP especificado.';
+$lang->no_ldap_connection = 'No puedo establecer una conección al servidor LDAP.';
+$lang->no_ldap_bind = 'No es posible ligar el servidor LDAP.';
+
+$lang->too_many_results = 'Lo siento, hay muchos resultados. Please try to narrow the search scope.';
+
+$lang->ldap_add = ' Agregar ';
+$lang->ldap_clear = ' Limpiar ';
+$lang->ldap_insertaddr = ' Insertar en Contactos ';
+
+$lang->ldap_no_results = 'No se encontraron entradas apropiadas.';
+
+$lang->search = 'Buscar el/la ';
+$lang->directory = 'directorio';
+$lang->where = 'donde el/la';
+$lang->uid = 'UID';
+$lang->mail = 'Dirección de Correo';
+$lang->sn = 'Apellido';
+$lang->givenname = 'Nombre(s)';
+$lang->ou = 'Unidad Organizacional';
+$lang->cn = 'Nombre';
+$lang->begins = 'comienza con';
+$lang->contains = 'contenidos';
+$lang->ends = 'finaliza con';
+$lang->is_strict = 'es (rigurosamente)';
+$lang->is = 'es';
+$lang->sounds = 'suena como';
+$lang->submit_button = ' Iniciar búsqueda ';
+
+$lang->add_contact = ' Agregar Contacto ';
+$lang->del_contact = ' Eliminar Contacto ';
+$lang->update_contact = ' Actualizar Contacto ';
+$lang->contacts = 'Contactos';
+$lang->ldapsearch = 'Búsqueda LDAP';
+$lang->ldapresults = 'Resultados LDAP';
+$lang->select = 'Selecciona ';
+$lang->add_to_contacts = 'Agregar a Contactos';
+$lang->submit = 'Enviar ' ;
+
+?>

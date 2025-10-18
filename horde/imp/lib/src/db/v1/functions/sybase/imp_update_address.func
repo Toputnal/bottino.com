@@ -1,0 +1,14 @@
+function imp_update_address ($old_address, $address, $nickname, $fullname, $user, $server) {
+   /*   global $imp_db, $db_server, $db_user, $db_pass, $address_table;*/
+   global $default;
+   
+   /* post: changes the entry for $old_address to $address, $nickname, $fullname.
+    returns true on success and false on failure
+    */
+   
+   if (!($db = sybase_pconnect($default->db_server_name, $default->db_user_name, $default->db_password))) { return false; }
+   if (!($imp = sybase_select_db($default->db_name, $db))) { return false; }
+   if (!($result = sybase_query("update $default->db_address_table set address='$address', nickname='$nickname', fullname='$fullname' where username='$user@$server' and address='$old_address'", $db))) { return false; }
+   
+   return true;
+}

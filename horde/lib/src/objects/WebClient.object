@@ -1,0 +1,216 @@
+class WebClient {
+
+   /* Form element caching (bizarre Netscape bug) */
+   var $forms_without_cache;
+
+   /* Javascript */
+   var $js;
+   var $js_1;
+   var $js_1_1;
+   var $js_1_2;
+   var $js_1_3;
+   var $js_1_4;
+
+   /* Java */
+   var $java;
+
+   /* Images */
+   var $images;
+
+   /* Frames */
+   var $frames;
+   
+   /* Layers */
+   var $layers;
+   
+   /* Tables */
+   var $tables;
+   
+   /* Browsers */
+   var $ns;
+   var $ns_3;
+   var $ns_4;
+   var $ns_5;
+ 
+   var $msie;
+   var $msie_3;
+   var $msie_4;
+   var $msie_5;
+    
+   var $lynx;
+
+   var $kde;
+
+   var $hotjava;
+
+   function WebClient() {
+      global $HTTP_USER_AGENT;
+
+      $this->forms_without_cache               = true;
+
+      $this->js                        = true;
+      $this->js_1                      = true;
+      $this->js_1_1                    = true;
+      $this->js_1_2                    = true;
+      $this->js_1_3                    = true;
+      $this->js_1_4                    = true;
+
+      $this->frames                    = true;
+      $this->layers                    = true;
+      $this->tables                    = true;
+
+      $this->ns                        = false;
+      $this->ns_3                      = false;
+      $this->ns_4                      = false;
+      $this->ns_5                      = false;
+
+      $this->msie                      = false;
+      $this->msie_3                    = false;
+      $this->msie_4                    = false;
+      $this->msie_5                    = false;
+      
+      $this->lynx                      = false;
+
+      $this->kde                       = false;
+
+      $this->hotjava                   = false;
+
+      if ((ereg("MSIE ([0-9])+", $HTTP_USER_AGENT, $version)) ||
+      	  (ereg("Internet Explorer/([0-9])+", $HTTP_USER_AGENT, $version))) {
+         $ver = (int)$version[1];
+         switch( $ver ) {
+            case 5:
+               $this->is_ie5(); break;
+            case 4:
+               $this->is_ie4(); break;
+            case 3:
+               $this->is_ie3(); break;
+            default:
+               $this->is_ie3(); break;
+         }
+      } elseif (ereg("Mozilla/([0-9]+)", $HTTP_USER_AGENT, $version)) {
+         $ver = (int)$version[1];
+         switch( $ver ) {
+            case 5:
+               $this->is_ns5(); break;
+            case 4:
+               $this->is_ns4(); break;
+            case 3:
+               $this->is_ns3(); break;
+            default:
+               $this->is_ns3(); break;
+         }
+      } elseif (ereg("Lynx/([0-9]+)", $HTTP_USER_AGENT, $version )) {
+         $ver = (int)$version[1];
+         $this->is_lynx();
+      } elseif (ereg("Konqueror/([0-9]+)", $HTTP_USER_AGENT, $version )) {
+         $ver = (int)$version[1];
+         $this->is_kde();
+      } elseif (ereg("HotJava/([0-9]+)", $HTTP_USER_AGENT, $version )) {
+         $ver = (int)$version[1];
+         $this->is_hotjava();
+      }
+   }
+
+   function is_hotjava() {
+      $this->hotjava      = true;
+      $this->java         = true;
+
+      /* Things it doesn't support */
+      $this->layers	  = false;
+      $this->js_1	  = false;
+      $this->js_1_1       = false;
+      $this->js_1_2       = false;
+      $this->js_1_3       = false;
+      $this->js_1_4       = false;
+   }
+
+   function is_kde() {
+      $this->kde          = true;
+
+      /* Features not supported : */
+      $this->layers       = false;
+      $this->js_1	  = false;
+      $this->js_1_1       = false;
+      $this->js_1_2       = false;
+      $this->js_1_3       = false;
+      $this->js_1_4       = false;
+   }
+
+   function is_ns3() {
+      $this->ns           = true;
+      $this->ns_3         = true;
+
+      /* Features not supported : */
+      $this->js_1_1       = false;
+      $this->js_1_2       = false;
+      $this->js_1_3       = false;
+      $this->js_1_4       = false;
+      $this->layers       = false;
+
+      /* Random Mis-Features */
+      $this->forms_without_cache  = false;
+  }
+   
+
+   function is_ns4() {
+      $this->ns           = true;
+      $this->ns_4         = true;
+      
+      /* Features not supported */
+      $this->js_1_4       = false;
+
+      /* Random Mis-Features */
+      $this->forms_without_cache  = false;
+   }
+   
+   function is_ns5() {
+      $this->ns     = true;
+      $this->ns_5   = true;
+      
+      /* Random Mis-Features: */
+      $this->forms_without_cache  = false;
+   }
+
+   function is_ie3() {
+      $this->msie   = true;
+      $this->msie_3 = true;
+      
+      /* Features not supported */
+      $this->js_1_2       = false;
+      $this->js_1_3       = false;
+      $this->js_1_4       = false;
+      $this->layers       = false;
+   }
+   
+   function is_ie4() {
+      $this->msie   = true;
+      $this->msie_4 = true;
+      
+      /* Features supported : */
+      $this->js_1_3       = false;
+      $this->js_1_4       = false;
+   }
+
+   function is_ie5() {
+      $this->msie   = true;
+      $this->msie_5 = true;
+      
+      /* Features not supported */
+      $this->js_1_3 = true;
+      $this->js_1_4 = true;
+   }
+    
+   function is_lynx() {
+      $this->lynx   = true;
+
+      /* Things it doesn't support */
+      $this->layers	  = false;
+      $this->js_1	  = false;
+      $this->js_1_1       = false;
+      $this->js_1_2       = false;
+      $this->js_1_3       = false;
+      $this->js_1_4       = false;
+   }
+
+} /* End Class WebClient */

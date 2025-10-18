@@ -1,0 +1,251 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"> 
+<!-- ================================================================================  --> 
+<!-- This HTML file was created by AbiWord.                                            --> 
+<!-- AbiWord is a free, Open Source word processor.                                    --> 
+<!-- You may obtain more information about AbiWord at www.abisource.com                --> 
+<!-- ================================================================================  --> 
+<html> 
+ <head> 
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8"> 
+  <title>/home/jim/Documents/HackedStory/hackedstory.html</title> 
+  <style type="text/css"> 
+   <!-- 
+@media print { 
+	body { 
+		padding-top: 1in; 
+		padding-bottom: 1in; 
+		padding-left: 1in; 
+		padding-right: 1in; 
+	} 
+} 
+body { 
+	font-family: 'Nimbus Roman'; 
+	font-variant: normal; 
+	text-indent: 0in; 
+	widows: 2; 
+	font-style: normal; 
+	font-weight: normal; 
+	text-decoration: none; 
+	color: #000000; 
+	text-align: left; 
+	font-size: 12pt; 
+	font-stretch: normal; 
+	background-color: #ffffff; 
+} 
+p, .Normal { 
+	font-family: 'Nimbus Roman'; 
+	margin-top: 0pt; 
+	font-variant: normal; 
+	margin-left: 0pt; 
+	text-indent: 0in; 
+	widows: 2; 
+	font-style: normal; 
+	font-weight: normal; 
+	text-decoration: none; 
+	color: #000000; 
+	text-align: left; 
+	margin-bottom: 0pt; 
+	margin-right: 0pt; 
+	font-size: 12pt; 
+	font-stretch: normal; 
+} 
+     --> 
+  </style> 
+ </head> 
+ <body> 
+  <div> 
+   <hr align="center" size="3" width="100%">
+   <p style="text-align: center"><span style="font-size: 16pt; font-family: 'Courier New'">Chapter One</span></p> 
+   <hr align="center" size="3" width="100%">
+   <br clear="all">
+   <p><span style="font-family: 'Courier New'">I'm not writing this damn thing because I really think you ought to care. &nbsp;In fact, I'm not looking to impress anyone, or even warn them for their own stupid safety. &nbsp;I'm not here wasting my time writing all this as any intended boon for humanity. &nbsp;Fact is, I hate people. &nbsp;Not just some people, not just people with a certain skin color, or religious belief system, or age, or gender, or ethnicity; no, I hate people as a whole; I'm an equal opportunity people hater, a misanthrope, get the idea?</span></p>
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">So, why am I writing this? &nbsp;Why am I putting into words something that must be intended for people to read? &nbsp;I don't know, honestly. &nbsp;Maybe its just to try to get things on paper, to try to kind of draw a perceptual box around something I still can't totally conceptualize. &nbsp;I know that sounds stupid; I guess I'm hoping that when I put it all down, somehow, it'll make more sense. &nbsp;Now, I don't much care for talking, especially to some therapeutic shrink-type jackass, no, not anymore, so this document is about as far as I can go. &nbsp;I view it as sort of talking to an anonymous someone, someone with whom eye-contact is impossible, someone who doesn't expect me to ask how their stupid day was, and care. &nbsp;Someone who will just sit there, and maybe nod, and listen. &nbsp;Maybe, just the act of putting the words on paper will force some kind of organization, impose some limits, and maybe then it'll all start to make more sense. &nbsp;Maybe I'm just writing all this for me.</span></p>
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I'm not going to write all about my stupid childhood, or try to step back through time to some arbitrary point vastly before the events to try to grasp at some reason why what happened happened. &nbsp;I don't think I even know how to do that. &nbsp;If I did, I still wouldn't; I hate psycho-babble crap.</span></p>
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">So, I'm going to start from when I first began to notice stuff happening, out of the blue. &nbsp;I didn't have any warning. &nbsp;There were no portents, no eerie feelings that make slight hairs stand on end. &nbsp;There was just me, working, like I always do, on a computer.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Well, in case anyone but me ever reads this, I guess I ought to write a little about myself. &nbsp;Let's get something straight, I'm not some stupid, hip, web jockey who meanders around the Internet squandering time looking for "cool" web sites and emailing all my stupid AOL friends instantly about the utter stupidity of my stupid discovery of some useless, lame information about a TV show we all saw as kids. &nbsp;I don't waste my time searching for porn and finding ways to delete the history file in the web browser so no one will know I'm a pervert.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">No. &nbsp;I work on the net. &nbsp;I design the computers that house the useless information about 1970's TV shows that sucked even when they were new and cool. &nbsp;I design the networks that the lame-o AOL users use to instantly message their lame-o friends about lame-o garbage. &nbsp;When the masses of stupid losers click on pretty pictures that say "Send" and are all dumbfounded and drooling at just how the stupid message they've struggled to two-finger type manages to ever get anywhere through that big, bad, unknown, the Internet, I'm the one directing traffic. &nbsp;Sure, just like a cop directing cars on the street, I could peek into the cab and see who's who and what's what; read your email without you ever knowing; big deal. &nbsp;I don't do it, generally, because, what the hell do I care about what people do? &nbsp;I don't even like people, remember?</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">If I can pick any point to say "it all started when," I'd have to guess it was three weeks ago, while I was at work. &nbsp;I had just logged into home from work and check who had last logged into my main server when I noticed a username I didn't recognize. &nbsp;This was a bit odd, for though I had a couple of friends, (ie. people who rate one proton above "suck" on my misanthropic table of the elements) to whom I had given elevated privileges, none of them had ever created an account before. &nbsp;So, I started snooping through the log files to see when the account was created, and by whom. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">What I found was that the creator of the account was the super administrator, known as "root". &nbsp;Of course, the only person who had sufficient access to run with that level of privilege without leaving some security trail was me, and I know I didn't make that account. &nbsp;The answer was all too obvious. &nbsp;I had been hacked. &nbsp;Now, some people would get all upset about something like this, feel violated, robbed, vandalized, hell, bleeding heart saps might even begin to lose their faith in humanity. &nbsp;Not me, I just sat back and nodded to myself. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">After investigating for a few more minutes, I found out how it had been done. &nbsp;I had been running several servers, or services or daemons, however you like to refer to them, some more accurately than others. &nbsp;For example, if you browse the web and click on links, you are moving from web server to web server. &nbsp;If the servers are running a unix-like operating system, then the servers are called http daemons. &nbsp;Well, enough of the lesson, I was running a daemon for transferring files, called an ftp server, for file transfer protocol. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I had the server running wide open. &nbsp;That is, any anonymous person, or script or bot can log into it and see what files are there and download them to their own computers. &nbsp;I had some files that I wanted anyone to be able to grab if they wanted to. &nbsp;The files weren't anything really important, just stuff I wanted to put there so I wouldn't have to answer stupid questions. &nbsp;"Get the file from the ftp site in such and such a directory," I'd write in an email, "and your [cough], asinine, [cough, cough] question will be answered." &nbsp;A minimum of human interaction keeps me in the best mood. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Of course, I knew leaving the sever open for any anonymous person to access was something of a security risk, but I didn't have any top secret data on that particular machine, and I wanted to share these programs and files, and, besides all that, no one had ever tried to break in before.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">It's not like it would be all that hard to do. &nbsp;I have no doubt whatsoever I could do it if I tried for a few minutes, but there really no reason to do it, nothing to gain. &nbsp;It would sort of be like trying to break into an abandoned church when the front door is hanging open. &nbsp;I could see trying to break into a bank's computer, or a government computer, to grab some data -- try to steal something, or even trying to break into a high-profile web server like Yahoo or something, just to prove that it could be done, but all the "important" data I had I was already giving away free!</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">So, I guess I was more intrigued about why anyone would bother to break into my server than upset about the fact that it had been done. &nbsp;Overall, it took me just under ten minutes to figure out exactly what had been done to break in, what had been changed, when it had been done, and to totally reverse all the damage and lock out the person who had "broken in". &nbsp;Plus, of course, I cycled the daemon and plugged the NAT hole so the port was shut off to the world.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">But I didn't stop there. &nbsp;Maybe I should have, maybe I should have left well enough alone; maybe then I wouldn't be in this mess, and she would still be alive.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">No, I didn't stop. &nbsp;I decided, mainly out of interest, really, that I wanted to see just how much I could find out about this person, and why they had done what they did. &nbsp;Did they just want to turn my box into a spam relay, or what? &nbsp;I had all the files they had altered, I had gathered all the things they had done into a place on my server for safe keeping and decided I could look at them later. &nbsp;When I wanted to, I would decompress the files in a chrooted jail and examine them in nearly complete safety. &nbsp;Now, I needed to follow the hacker, before the trails of the packets faded in the wires, well, so to speak, anyway.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">They had been logged into my server just 30 minutes before I found them, so all the detailed records were still intact. &nbsp;That, I thought, was strange. &nbsp;I mean, if I were to break into a computer and get myself heightened privileges like they did, the first thing I would to is delete all the log records of when I had broken in and how I had done it. &nbsp;Well, before I even did that, I'd write a quick script to scan all the last accessed and last modified timestamps of all the files I cared about, log files included, dump them to a temp file somewhere in /tmp, make my changes to whatever the hell I wanted, and use the original output of that stupid file in temp to reset all the access and modification timestamps back to their original values; blow away the file in /tmp and leave, almost, no trace. &nbsp;The only way anybody'd be likely to know I replaced the official versions with my own would be to checksum against the originals. &nbsp;&nbsp;I mean, who the hell wouldn't do follow such a strategem, or one just like it? &nbsp;This person hadn't. &nbsp;Either they didn't know how, or they didn't care what trail there was. &nbsp;In my experience, I had found the former to be the case, most often. &nbsp;What I figured happened was that some teenager, some "script-kiddie" had broken in. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">A Script-kiddie is some kid who tries to break into computers for no other reason than mountain climbers climb mountains, because they're there. &nbsp;Typically, they don't really know how to break in, but they can surf the net enough that they can find a real hacker who has written programs or scripts that can break into certain types of daemons. &nbsp;Now writing a program to do that isn't illegal, and handing out a program that can do that for "educational purposes" isn't illegal either. &nbsp;What IS illegal is to actually run the program and attempt to break into someone else's computer. &nbsp;So, that's what I thought had happened. &nbsp;They got access by running one of those scripts, did a few things, as an experiment, and logged out. &nbsp;They didn't edit the log files because they had no idea how, all they knew how to do was to run a program written by a real hacker.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">The first thing I did in my search was look through the logs to see what ip address the hacker had been using. &nbsp;In case you don't know, every computer on the Internet has an ip address, or Internet protocol address. &nbsp;It's a number, sort of like a social security number, and every computer has one while they are connected to the Internet. &nbsp;Well, actually, it's not all that simple, but I think you get the idea. </span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">So, every web server has an ip address. &nbsp;Every person who browses the Internet has an ip address too. &nbsp;The difference is, basically, that the web servers always have the same ip address, people who browse the Internet typically have a different ip address each time. &nbsp;Basically, the average user "borrows" an address from the server they link in to when they connect to the Internet. &nbsp;That's how it works; you can take it from me.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Well, all that being said, what I really wanted to make clear was how rare it is that any ip address actually points to anyone in particular. &nbsp;Of course, www.ford.com shows that it is owned by Ford Motor Company, but out of the more than four billion currently possible public ip addresses, most of them just show that they are owned by America On-line, or some morons like them, and don't ever show you who was "borrowing" the ip address at any given time. &nbsp;The number of "registered" ip addresses is phenomenally smaller than the number of "unregistered" ones.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">The point is, when I used a few geeky tools-of-the-trade, I found, among other things, what ip address the hacker had used. &nbsp;I looked it up and found it registered in one of the Internet directories as morpheme.org. &nbsp;I looked up the owner of the domain and found the address of the owner. &nbsp;Gregory Hampton, 1383 Union Street, Saint Charles, Illinois.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Now, I mean, this </span><span style="font-style: italic; font-family: 'Courier New'">IS</span><span style="font-family: 'Courier New'"> the Internet we're talking about here, not some bulletin board in the local grocery store. &nbsp;The hacker could have been anyone, anywhere. &nbsp;They could have been in Mozambique, wherever the hell that is. &nbsp;Conversely, of course, the hacker could just as easily been the dude next door. &nbsp;As it turns out, the latter was closer to the truth. &nbsp;A fifteen minute drive and I'd be at the doorstep of the hacker.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I guess most people will wonder why I did what I did next. &nbsp;I suppose, to the average person, it would just make sense to call the police. &nbsp;I mean if someone stole your car and you knew who did it, and where they lived, and you had proof they had done it, why in the world w</span><span style="font-style: italic; font-family: 'Courier New'">ouldn't</span><span style="font-family: 'Courier New'"> you call the police? &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I don't know about you, but, where I live, there isn't a cop within 200 miles who would even understand what the hell to do about what had happened. &nbsp;Nobody s</span><span style="font-style: italic; font-family: 'Courier New'">tole</span><span style="font-family: 'Courier New'"> my computer, they didn't even destroy any information, as far as I could tell. &nbsp;If it were just a regular kind of break in, it would be along the lines of something like this.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">In the dark of the night, some dude in a cool black ninja outfit, with red trim, and a blue mask -- just for color, you know -- goes over to your open back window, and, instead of just crawling through it, they break it, and t</span><span style="font-style: italic; font-family: 'Courier New'">hen</span><span style="font-family: 'Courier New'"> crawl through. &nbsp;Once they get inside, they rummage through your stuff, put most of it back where they found it, then crawl the hell out the window without stealing a damn thing.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Besides all that, all I had was an address. &nbsp;Whoever did it, could be anyone who logged in from that computer. &nbsp;It didn't have to be the owner, could be some disgruntled employee. &nbsp;Hell, for that matter, this morpheme.org box could be a zombie, hacked just as a launching place for another assault. &nbsp;Hell, my box might have been turned into one, if I hadn't caught the son-of-a-bitch. &nbsp;Might be that I wasn't the final target; that I was being used, myself, as a launch point to hack somewhere else -- if, of course, this was more than a script-kiddie. &nbsp;I guess I had s</span><span style="font-style: italic; font-family: 'Courier New'">ome</span><span style="font-family: 'Courier New'"> answers, but not all, and, as far as I can tell, I didn't have enough to ensure anyone would get caught, let alone punished for what I think had been done.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">To top it all off, you understand, all I had for evidence was my word for it and a log file. &nbsp;A stinking log file is just a text document -- like I couldn't have fabricated that in two and a half minutes if I'd wanted to. &nbsp;Nothing that would stand up in court, that's for sure.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">So, I decided I'd go and have a little look for myself.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Now, maybe you're still with me. &nbsp;Maybe that didn't sound too far fetched. &nbsp;Maybe it even makes a kind of sense, in some kinda way, but I decided to go that night, all alone, of course, and without so much as dropping a hint in my favorite irc openproject channels.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">You know when you watch some really lame movie, horror movies especially, or fantasy flicks, and the characters do something totally stupid you kind of wish you could just reach into the screen an throttle them, just for a minute. &nbsp;Like when the scantily-clad buxom babe finally shoots the mass murderer, then drops the gun and turns her back on him instead of nailing the other five rounds into his skull, just to be sure; or when the Greek hero slays the monster and leaves that magical sword the freaking </span><span style="font-style: italic; font-family: 'Courier New'">gods</span><span style="font-family: 'Courier New'"> gave him in the carcass and walks away like he could just get another one at Sword-Mart on his way home. &nbsp;Well, ya know, this time that idiot was me.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">What I did was, looked up driving directions on Mapquest, then drove to 1383 Union Street and parked in front. &nbsp;It wasn't exactly what I expected. &nbsp;I thought this would be some kind of business, but the address was just somebody's suburban, cookie-cutter, every-fifth-one -looks-just-like-the-next, pathetic, off-white house. &nbsp;The only obvious thing that made it stand out from the rest is the fact that there were a million cars there, okay, like about ten; parked all over the driveway and in front of the house. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">The house was quiet. &nbsp;From where I was sitting, I couldn't see any lights on in the place, which, I mean, to me, seemed a little weird. &nbsp;Where the hell were all the people who drove the cars?</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">The whole street was quiet; as I sat and waited, just to get a feel for the place, not a car drove past, not a person strolled by in more than twenty minutes. &nbsp;Well, it was almost half an hour since I arrived when I decided to get out and poke around a little, to see what I could see. &nbsp;I had my digital camera with me, for whatever reason. &nbsp;I don't know if I expected to see a bunch of stolen computers or what, but, I thought, maybe there might be something worth snapping a few shots, maybe as evidence, or something.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I got out of the car, and walked the sidewalk for a few minutes. &nbsp;Since the house was on a corner lot and the sidewalk was in a Vee, I got a good look at the front and the north side of the house where there were four windows and a couple of basement ones. &nbsp;Then I cut up the lawn, heading southeast from the corner walk, and headed closer to the north side of the house since the sidewalk was a good distance away. &nbsp;I headed up close to the house and aimed towards the back, where, I assumed, everyone must be. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">From where I was walking, the back of the house looked as black as the front, but, just then, I thought I heard something. &nbsp;It sounded like a moan, but stifled. &nbsp;I couldn't tell if it was male or female, but I thought it had come from the direction of the garage, which was detached, and further west on the lot, so that's where I crept as quietly as I could.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">On my way, I heard the moan again and what sounded like a short scream, again, I thought, from the direction of the garage. &nbsp;It was then that I noticed a faint light from one of the basement windows on the north side of the house, the kind that are sort of below ground, with one of those aluminum troths that hold back the earth just enough to allow the window to be opened. &nbsp;The window was pretty obscured, since that troth had dead leaves piled up nearly to the top. &nbsp;The light snaked through that mound of maple leaves with a soft, quiet glow like a dying camp fire barely licking the embers. &nbsp;Faint slivers of light danced slowly on the nearby grass as the wind tossed the topmost leaves. &nbsp;Yeah, I can be pretty damn poetic, you know, when I want to be. &nbsp;It's one of my diversions. &nbsp;I don't read pulp, just, you know, classic literature -- doesn't have to be old, but winning a few prizes for literary excellence doesn't hurt. &nbsp;When I'm bored I sort of try to write like them, to amuse myself.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">It was the movement of the light on the grass, more than anything else, I think, that drew my attention to that window. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I froze. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">What I heard was another slight scream, high and piercing, but short, then muffled. &nbsp;So short was it, that I began to question whether I had heard it at all, whether it was just a nearby bird, or the tire of a car going too fast for a turn. &nbsp;For a long time there was no more sound, and the light on the grass kept dancing.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I don't know why, exactly, maybe from too many flicks, but instead of just walking, I sort of hunched over and crept very quietly over to the window, and laid down, with my head over the troth trying to peek inside through the leaves. &nbsp;I just lay there, for a while, listening and trying, unsuccessfully, to see inside. &nbsp;I was thinking that maybe I was hearing an echo off the garage, but the sounds were coming from the basement. &nbsp;I felt the wind tossing my hair and blowing coolly in my ear, and began to think of just how I would escape if anyone saw me -- if this place were even occupied, to begin with. &nbsp;The back door to the garage was just ten yards away, so if I was wrong about the echo, and anyone came out there, while I was laying down, I'd be screwed. &nbsp;There didn't seem to be any way to get behind me without me hearing the street and the sidewalk, and there were no other homes so nearby that I wouldn't have some warning. &nbsp;So, I thought, I would keep an eye on that door while I poked around a little at the leaves in the troth.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">What I found was that I couldn't really clear away the leaves just enough to see in; the angle just wasn't right. &nbsp;In order to see in, I'd have to pull out a whole bunch of leaves, which I thought would pretty much guarantee anyone inside would notice my presence. &nbsp;So, genius that I am, I thought of something else. &nbsp;What I did was, sort of snaked the camera past the leaves and up to the glass and took a couple of shots. &nbsp;&nbsp;So, since the camera was digital, what I thought I'd do, is snap a few shots, pull up the camera, look on the screen and see what was what.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">So that's just what I did. &nbsp;And, let me tell you, it worked perfectly. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Now here's the thing; when I pulled up that camera and looked at the pictures, I gasped aloud; I couldn't help it, and as I gasped, I noticed the pattern of light emanating through that window changed, like something was blocking the light source, something inside had now moved between the light and the window. &nbsp;Now, I can only tell you I </span><span style="font-style: italic; font-family: 'Courier New'">felt </span><span style="font-family: 'Courier New'">something on the other side of that glass, like when you have that inexplicable feeling that you're being watched, then that something moved, and just a few seconds later, I heard what must have been the latch on the back door start to click.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I ran, as fast as I could run. &nbsp;I got to my car, unlocked the door ,and had the key in the ignition before my left leg was fully in the cab; &nbsp;then I drove. &nbsp;Fast, at first, the hell out of that housing development, and on to some major, public roads, constantly looking behind me.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I took my time, then, trying to make sure I hadn't been followed. &nbsp;I made stupid turns and reversed direction, several times, pulled into three different parking lots, and waited each time, before I was satisfied.</span></p> 
+   <br clear="all">
+   <p style="text-align: left"></p> 
+   <p style="text-align: left"><span style="font-family: 'Courier New'">Even then, I was certain, I could not go home.</span></p> 
+   <br clear="all"> 
+   <hr align="center" size="3" width="100%">
+   <p style="text-align: center"><span style="font-size: 16pt; font-family: 'Courier New'">Chapter Two</span></p> 
+   <hr align="center" size="3" width="100%">
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Remember what I said about some stupid horror movie, or dumb Greek fantasy flick? &nbsp;Well, of course I didn't have a gun or a sword, but what I think happened, while I was playing Joe-spy-dude was that I must have left that camera somewhere next to the window. &nbsp;Now I'm not saying that losing the damn thing was the end of the world, I mean, really, it's not like I couldn't get another one. &nbsp;The thing was, I had my name and address carved on the back of the stupid thing.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">But that wasn't the only reason I knew I couldn't go home. &nbsp;What I saw in that picture in the back of my camera, that nailed the coffin shut, man. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">There was blood. &nbsp;There was rope. &nbsp;There were limbs from, I'd guess, about three of four people either naked, or mostly so. &nbsp;I saw the face of a pretty, young, blonde, badly bruised. &nbsp;Her arms were tied up at the wrists, and, from what I could tell, she appeared to be hanging by them, with her head mostly down. &nbsp;I couldn't see her eyes; I couldn't tell if she were dead or alive, but even that isn't what got me, really. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Hanging right next to her, in just the same fashion, was me.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I don't mean someone who looks like me; someone with a face like mine, I mean me. &nbsp;Same body, same long red scar on the left shoulder, same bald spot on the top of the head, same nose turned a little to the left from a softball I'd failed to catch as a kid. &nbsp;There was no way in hell anyone could look just like me </span><span style="font-style: italic; font-family: 'Courier New'">and</span><span style="font-family: 'Courier New'"> have the same damn scars. &nbsp;And I don't really know how to explain this, but I </span><span style="font-style: italic; font-family: 'Courier New'">felt</span><span style="font-family: 'Courier New'"> it was me. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Now I'd be lying if I said I wasn't starting to freak. &nbsp;This was way past some moron kid with a Perl script,and I don't even want to begin to guess how I could be there in that basement while I was outside the window snapping a picture of myself.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I had to tell someone; I had to call the police, for chrissake. &nbsp;Of course, I didn't have my cell with me; I'd left that at home with all my damn sense. &nbsp;So, I had to start looking for a pay-phone and hope that 911 would accept collect calls. &nbsp;I mean, they better damn well accept collect calls, right?</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I drove around for like twenty minutes, looking. &nbsp;Did you ever notice that there are fewer freakin' pay phones around then there used to be? &nbsp;After two tries at phone that were non-functional, I found one outside a Seven-Eleven that worked. &nbsp;At least, I got a dial-tone out of it, though I hadn't really thought, up to that point, what exactly I was going to say when I got someone on the line.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I couldn't very well say, "Yes, officer, I was trespassing on someone's property because I think they hacked into my computer, and I saw myself hanging in the basement." &nbsp;For chrissake, I wouldn't believe me. &nbsp;So, I figured I ought to be a bit more vague. &nbsp;Let them go check it out, see if I was, actually, off my rocker, or if that woman and I were really down there.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Whenever I have to speak publicly, and, for me, that would include talking to the police on 911. &nbsp;I always have some vision of what I think I am going to say, but what really comes out of my mouth seldom matches. &nbsp;I'm going to try to write down what I think I said, as closely as I can.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">"911."</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">"Yes, emergency? &nbsp;I need to report a, a, a, possibly a murder, but I'm not sure they're dead. &nbsp;It's at 1383 Union Street in Saint Charles, um. &nbsp;I was walking around there, and I think I heard screams a couple of times, maybe. &nbsp;And, and, well, I took some pictures through the basement window and I saw people hanging, tied up, bloody, bruised. &nbsp;And there are a lot of cars around the house. &nbsp;Good-bye."</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I hug up. &nbsp;I don't know if it was my intention, initially, to leave an anonymous message, but it had occurred to me, while I was speaking, that I wasn't about to be all that anonymous if the police found that camera with my damn name scratched into the back of it. &nbsp;It had also occurred to me that if that person down there were somehow me, then I would probably have fingerprints somewhere in that basement. &nbsp;I certainly had some on my camera.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I had to think. &nbsp;I had to cool down; chill out, and think. &nbsp;And I had to get out of that damn car I had used to drive away from the scene.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">But I couldn't chill. &nbsp;I had to get that camera back, then, I had to see what, exactly that hacker had done to my box; see if there were any hint as to what was going on. &nbsp;I had to get that camera, and get my ass to work before anyone knew what was up, then, from there, log into my server at home and see if I could find some clues.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I really had no way of getting a different car just then, especially since I had to get that camera before the police got there. &nbsp;Of course, I should have thought of that before I called the police, but I was sort of panicked at the time. &nbsp;So, to calm down I did something I hadn't done for three years. &nbsp;Now, of course, I know it wasn't the smartest thing to do, but at the time, as I said, I wasn't thinking clearly. &nbsp;So, I strolled on in to the Seven-Eleven and bought a pack of Salem Light Kings and a Bic. </span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I ripped open the pack, tapped one out, rolled it between my pointer and thumb, pulled the cigarette up to my nose and sniffed it before I stuck it in my mouth and lit it. &nbsp;&nbsp;The cool, mentholated drag of that first cigarette was a moment of bliss. &nbsp;I began to relax, a little. &nbsp;I'm sure there are tons of studies to prove that just breathing deeply is just as relaxing as smoking a cigarette. &nbsp;Screw 'em. &nbsp;I can't blow mentholated smoke out my nose from just breathing, buddy.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">It was when I began to relax that it occurred to me that I had just called, not from a cell-phone, but from a public phone, which would most likely be traced. &nbsp;I had sort of known that from the start, but what I hadn't thought about is that now that I just bought the smokes, the cashier guy had just seen my face.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I got back in my car with the Salem hanging out of my mouth and drove the hell out of there.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Okay. &nbsp;So, I want to get back to the place before the cops do. &nbsp;That would be pretty damn easy if I hadn't called them, for sure. &nbsp;As it was, I didn't have a lot of time. &nbsp;I started driving like I do when I'm a bit drunk. &nbsp;You know, don't want to drive </span><span style="font-style: italic; font-family: 'Courier New'">exactly</span><span style="font-family: 'Courier New'"> the speed limit because, somehow, that would be conspicuous. &nbsp;Couldn't drive fast, because that </span><span style="font-style: italic; font-family: 'Courier New'">would</span><span style="font-family: 'Courier New'"> be conspicuous. &nbsp;I drove just a little over the limit, thinking all the way of which was the shortest route and what the hell I'd do when I got there.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">What I decided was, I'd park at a diagonal from the house, a couple of blocks west a couple blocks off to the south, somewhere where there were other cars parked, then I'd hoof it over to the window, grab the camera and get the hell to work.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">The plan was decent, my timing wasn't. &nbsp;I had walked half the distance from my car to the house when a squad car pulled up. &nbsp;I report a murder and they send one squad? &nbsp;Okay, okay, I guess I reported a "maybe" murder. &nbsp;Anyway, I didn't know exactly what to do. &nbsp;I couldn't very well get the camera now, and I couldn't stand there on the sidewalk, just watching. &nbsp;I thought about climbing a tree, but someone might see me and what the hell would I do if they found me there? &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">What I decided was certainly risky, but it followed a methodology that has worked for me before. &nbsp;I sort of casually walked a few feet more, then walked the hell up to someone's porch, opened the screen door, closed it, quietly, and sat on a chair they had out there. &nbsp;Yes, if the owners stepped out to see what was up, I'd be seen, at the very least, but anyone else watching would probably not give me a second thought. &nbsp;I mean someone climbing a friggin' tree, or hiding in the bushes, or scrambling up a trellis for a better view would be certain to catch someone's eye. &nbsp;This way I thought, I'd have a chance.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">From where I sat, I could see the cop getting out and walking along the property. &nbsp;He was using one of those big-ass cop flashlights and looking briefly at each of the cars, then, I guess, he went to the front door. &nbsp;From where I was sitting, I could see the window where my camera was, and the back door. &nbsp;I noticed that the basement lights were off. &nbsp;Come to think of it, all the lights in the neighborhood seemed to be off.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">In a residential, suburban neighborhood, I'd have thought heads would start appearing in windows seeing the cop car's rotating lights bouncing all over the damn place. &nbsp;Nothing. &nbsp;No bedroom lights clicking on. &nbsp;No heads in windows, no one on their front porches. &nbsp;That part sort of relieved me, to tell the truth, but where were all the neighbors?</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">The cop came around the house again, from the other side. &nbsp;The side I'd never seen, and approached the back door. &nbsp;I heard him knock and wait, and knock again. &nbsp;I don't know what I wanted more, to get a glimpse of who might answer, or for the cop to give up and leave. &nbsp;If he didn't find anything, I thought, he'd chalk it up to a prank call.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">No one answered, but he didn't give up. &nbsp;Maybe he noticed the same thing I had, because he left that house and went to the next one, and the next, knocking on doors, getting no answers. &nbsp;If he kept at it, he'd reach my porch, or at least get close enough to see me running the hell away.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">It did cross my mind, then, that I really hadn't done anything really wrong. &nbsp;I did trespass, but what the hell would they do to me for that, really? &nbsp;I made the call. &nbsp;Okay, things weren't looking too normal at the moment and maybe I did see what I thought I saw so who could blame me for that? &nbsp;I could just walk out of the porch and walk up to the cop and spill the beans. &nbsp;I could.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I don't know; the thought of talking to him scared me. &nbsp;It scared me because I kept thinking, what about those bodies? &nbsp;What about fingerprints? &nbsp;Was I really dead, or hurt down in that basement? &nbsp;I certainly couldn't come up with any explanation.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Honestly, though it sounds stupid now, I really didn't want to get involved. &nbsp;Having to talk to people, all sorts of questions, probably friggin' interviews, pictures, time-lines, who knows what the hell else? &nbsp;Then, then, when they find what I saw in that basement, no doubt the damn media would be all over the place. &nbsp;Squirmy, mauling ants with microphones, crawling all over the damn place. &nbsp;I've had enemas more fun than that.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Okay. &nbsp;So here's what I did. &nbsp;I waited for the cop to go across the street about as distant from me as he was likely to get, then I pushed that stupid cheap-ass pine-framed screen door both top and bottom so it wouldn't stick or squeak, held it, crept out, and closed it silently. &nbsp;Then, I kept at a low crouch and crept around the bungalow to the right, getting as far away from the cop as I could and hoping to hell there wasn't a stinking dog in the backyard.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">No fence, no dog, no lights. &nbsp;Perfect. &nbsp;I ran south as quietly as I could manage, staying near trees and whatever else I could find. &nbsp;I know, too many damn movies, but it seemed to work. &nbsp;I kept on this way until I was between the back yard of the house I just got around and the one directly behind it. &nbsp;Through this path, I snaked my way east between all the houses that remained between the one I was at and the one where my camera was. &nbsp;Once, I stepped on a piece of sheet-metal, I think, and it made a crumbling thunder sort of sound, but not too loud, I guess, because that cop's light didn't shine on my ass like I thought it would. &nbsp;I waited a little to make sure I couldn't see his light, then I kept going until I was at the far southwest corner of the house where my camera was. &nbsp;From here I could see the side of the house I hadn't been able to look at before.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">Everything was pretty much like you'd expect, about four windows across the side on the first floor and two basement windows with those metal troths. &nbsp;I saw a couple of reddish bushes between the basement windows and the water meter on the far southeast side. &nbsp;Between the two bushes, though, something didn't look right, there was sort of a shadow from the bushes, but it didn't quite fit. &nbsp;</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I figured I needed to run past that part of the house anyway, creep around the front, crawl down the side were I had snapped the picture and grab my camera out of the leaves in that troth there. &nbsp;So I looked around again, and started jogging down the property line using the house itself as a shield from line-of-site to where I figured the cop must be. &nbsp;Now, when I got up to those two bushes I had a clearer view of that shadow and could tell it wasn't a shadow at all.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">It was sort of a design, painted I think, in red paint. &nbsp;Somehow I think I'd seen that design before, but I couldn't think of where. &nbsp;For sure, it wasn't a design I'd ever seen painted on the side of a house. &nbsp;Just then I heard the cop knocking at another door, and I took off running across the front yard, and hit the dirt just as I reached the northeast corner of the house.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I could see the cop about four houses down, knocking and waiting. &nbsp;I didn't think he could see me lying down there and figured I have some time to crawl to the window and dig around.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">It was just then that I heard more sirens, and I caught a glimpse of the flashing blues and reds of another cop car coming through the neighborhood a few blocks off to the north.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">I scrambled on my hands and knees up to that damn window, dug my hands in the leaves, and caught the strap of the camera. &nbsp;I yanked it the hell out of there, tossing leaves in the air, and took off in a dead run back down the side of the house, back across the front of the house into a neighbor's side yard, then back yard, west, west, and south, back to my car where I crouched down by the driver's door and listened.</span></p> 
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">If anybody'd seen me they'd have been here, I thought. &nbsp;Still, I waited. &nbsp;I could see two more cop cars parking out in front of the house from the rotating lights bouncing off the neighboring homes. &nbsp;I waited until I heard two car-doors open and slam, then I opened my door, slid in, started the engine, threw it into drive, spun the wheel to the right, closed the door once I was going and started driving off west as quickly as I could without racing the engine or squealing the tires.</span></p> 
+   <br clear="all"> 
+   <hr align="center" size="3" width="100%">
+   <p style="text-align: center"><span style="font-size: 16pt; font-family: 'Courier New'">Chapter Three</span></p> 
+   <hr align="center" size="3" width="100%">
+   <br clear="all"> 
+   <p><span style="font-family: 'Courier New'">To be continued . . .</span></p> 
+   <br clear="all"> 
+   <br clear="all"> 
+   <br clear="all"> 
+   <br clear="all"> 
+   <br clear="all"> 
+  </div> 
+  <div> 
+   <p style="text-align: right"><span class="ABI_FIELD_page_number">15</span></p> 
+  </div> 
+ </body> 
+</html> 

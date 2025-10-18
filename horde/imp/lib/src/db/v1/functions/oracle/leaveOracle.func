@@ -1,0 +1,10 @@
+/* Disconnect from Oracle and return results.. */
+function leaveOracle($conn, $cursor, $result)
+{
+   if ($cursor)
+     Ora_Close($cursor);
+   
+   Ora_Logoff($conn);
+   
+   return $result;
+}

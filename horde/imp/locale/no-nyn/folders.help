@@ -1,0 +1,38 @@
+<?php
+/*
+folders.help
+
+This is the help for the folders screen.
+
+*/
+$help->add(
+	FOLDERS_HELP_SUBSCRIBE,
+	'Abonnener',
+	'Dette valet gjer at du kan "abonnere" på ei IMAP mappe på e-post tenaren. Dette er nyttig for å sortere eposten i forskjellige kategoriar.'
+
+);
+$help->add(
+	FOLDERS_HELP_UNSUBSCRIBE,
+	'Oppseiing',
+	'Dette valet gjer det mogleg å "seie opp" abonnementet ditt på ei IMAP mappe på epost-tenaren.'
+
+);
+$help->add(
+	FOLDERS_HELP_CREATE,
+	'Opprett',
+	'Med dette valet kan du opprette ei ny IMAP mappe på e-post tenaren.'
+
+);
+$help->add(
+	FOLDERS_HELP_RENAME,
+	'Omdøyp',
+	'Med dette valet kan du gitt nytt namn til ei allereide eksisterande mappe på epost-tenaren.'
+
+);
+$help->add(
+	FOLDERS_HELP_DELETE,
+	'Slett',
+	'Med dette valet kan du slette ei allereide eksisterande mappe på epost-tenaren.'
+
+);
+?>

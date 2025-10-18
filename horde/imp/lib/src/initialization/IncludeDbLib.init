@@ -1,0 +1,6 @@
+/* Bring in the horde libary for the base and other classes needed */
+if (!defined( "DB_LIB" ) && $need_horde_db) {
+define( "DB_LIB",         1 );
+include( './lib/db.lib' );
+$db_lib_loaded = 1;
+} 

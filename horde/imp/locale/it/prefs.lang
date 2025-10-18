@@ -1,0 +1,20 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>Si &egrave; verificato un errore; la firma non &egrave; stata aggiornata.</th></tr>';
+$lang->language_error = '<tr><th>>Si &egrave; verificato un errore; la selezione del linguaggio &egrave; fallita.</th></tr>';
+$lang->from_error = '<tr><th>Si &egrave; verificato un errore il campo Indirizzo e-mail non &egrave; stato aggiornato.</th></tr>';
+$lang->fullname_error = '<tr><th>Si &egrave; verificato un errore il campo Nome e Cognome non &egrave; stato aggiornato.</th></tr>';
+
+$lang->save_button = ' Registra le modifiche ';
+
+$lang->edit_from = 'Indirizzo e-mail:';
+$lang->edit_fullname = 'Nome e Cognome:';
+$lang->edit_lang = 'Lingua prescelta:';
+$lang->edit_sig = 'Firma:';
+
+$lang->prefs_title = 'Preferenze di IMP';
+
+?>

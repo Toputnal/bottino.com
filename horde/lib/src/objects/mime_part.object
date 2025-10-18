@@ -1,0 +1,36 @@
+class mime_part {
+  var $type = 'applications';
+  var $subtype = 'octet-stream';
+  var $contents = '';
+  var $transfer_encoding = '7bit';
+  var $description = '';
+  var $name = '';
+  
+  function mime_part () {
+  }
+  
+  function parse_full_type ($fulltype) {
+    $arr = explode('/', $fulltype);
+    $this->type = $arr[0];
+    $this->subtype = $arr[1];
+  }
+  
+  function header() {
+    $message  = 'Content-Type: ' . strtolower($this->type . '/' . $this->subtype);
+    if ($this->name != '') $message .= '; name="' . $this->name . '"';
+    $message .= "\n";
+    $this->setEncoding();
+    $message .= "Content-Transfer-Encoding: $this->transfer_encoding\n";
+    if ($this->name != '') $message .= "Content-Disposition: inline; filename=\"$this->name\"\n";
+    if ($this->description != '') $message .= "Content-Description: $this->description\n";
+    return $message;
+  }
+  
+  function setEncoding () {
+    $text = str_replace("\n", ' ', $this->contents);
+    if (imap_8bit($text) != $text && $this->type == 'text') {
+      $this->transfer_encoding = '8bit';
+    }
+  } // setEncoding()
+  
+} // class mime_part

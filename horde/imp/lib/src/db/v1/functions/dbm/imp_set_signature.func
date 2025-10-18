@@ -1,0 +1,20 @@
+function imp_set_signature ($signature, $user, $server) { 
+    global $default;
+    if( !$signature) {
+	$signature ="";
+    }
+    $dbm = dbmopen( $default->db_pref_table, "w");
+    if( ! $dbm) {
+	$dbm = dbmopen( $default->db_pref_table, "n");
+    }
+    if( dbmexists( $dbm, $user)) {
+	$old_array=unserialize( dbmfetch( $dbm, $user));
+	$new_array=array($signature,$old_array[1],$old_array[2],$old_array[3]);
+    }   
+    else {
+	$new_array = array( $signature, "", "", "");
+    }
+    dbmreplace( $dbm, $user, serialize( $new_array));
+    dbmclose( $dbm);
+    return true;
+}

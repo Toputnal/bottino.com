@@ -1,0 +1,24 @@
+/* Connect to oracle and execute the statement */
+function enterOracle($conn, $cursor, $sql)
+{                                     
+   global $default;
+   
+   $conn = Ora_Logon($default->db_user_name, $default->db_password);
+   
+   if ($conn < 0)                                  
+     return leaveOracle($conn, 0, false);
+   
+   $cursor = Ora_Open($conn);
+   
+   if ($cursor < 0)
+     return leaveOracle($conn, $cursor, false);
+   
+   Ora_CommitOff($conn);
+   
+   Ora_Parse($cursor, $sql);
+   
+   if (!Ora_Exec($cursor))
+     return leaveOracle($conn, $cursor, false);
+   
+   return true;
+}

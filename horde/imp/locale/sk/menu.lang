@@ -1,0 +1,34 @@
+<?php
+
+/*
+ 
+ File: menu.lang
+ $Author: rkrusty $
+ $Revision: 1.5.2.1 $
+ $Date: 1999/05/12 01:02:34 $
+ 
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+ 
+ */
+
+$lang = new HordeLocaleLang();
+require("./locale/sk/openwin.lang");
+
+$lang->login_again = 'Prihláste sa prosím znova';
+$lang->contacts = 'Kniha adries';
+$lang->login = 'Prihlásenie';
+$lang->check_inbox = 'Do&#353;lá po&#353;ta';
+$lang->compose = 'Písanie správ';
+$lang->folders = 'Prieèinky';
+$lang->manage_files = 'Správca súborov';
+$lang->prefs = 'Predvo&#318;by';
+$lang->view_log = 'Záznamy';
+$lang->logout = 'Odhlásenie';
+$lang->faq = 'FAQ';
+$lang->ldap_search = 'LDAP - vyh&#318;adávanie';
+$lang->problem = 'Problém?';
+$lang->signup = 'Registrácia';
+$lang->horde = 'Horde';
+
+?>

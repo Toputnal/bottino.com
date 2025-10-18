@@ -1,0 +1,12 @@
+BUGS:
+o  If you reverse the sort order and click on page arrows, sort order is lost
+o  It is possible to get "UNEXPECTED DATA" error information in the "To:" header
+o  Work on encoding of messages that are being sent (currently proclaims to be 7bit only, but passes 8bit chars).
+o  screen addressbook data better (addslashes()?)
+
+
+POSSIBLE ENHANCEMENTS:
+o  Add <META HTTP-EQUIV="Content-Type" CONTENT="text/html;charset=utf-8">
+       in the headers when displaying with mswordview
+o  Add an option to view a message (or an attachment) with an arbitrary
+       MIME handler (ie, html, mswordview, whatever)

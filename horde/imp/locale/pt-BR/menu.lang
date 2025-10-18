@@ -1,0 +1,22 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require("./locale/pt-BR/openwin.lang");
+
+$lang->login_again = 'Por favor, tente novamente';
+$lang->contacts = 'Contatos';
+$lang->login = 'Conectar';
+$lang->check_inbox = 'Checar Correio';
+$lang->compose = 'Compôr';
+$lang->folders = 'Pastas';
+$lang->manage_files = 'Gerenciar Arquivos';
+$lang->prefs = 'Preferências';
+$lang->view_log = 'Ver Registro';
+$lang->logout = 'Desconectar';
+$lang->faq = 'FAQ';
+$lang->ldap_search = 'Pesquisa LDAP';
+$lang->problem = 'Problema?';
+$lang->signup = 'Cadastrar';
+$lang->horde = 'Horde';
+
+?>

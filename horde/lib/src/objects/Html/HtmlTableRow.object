@@ -1,0 +1,27 @@
+class HtmlTableRow {
+   var $bg_color;
+   var $background;
+   var $width;
+   var $height;
+
+   Function generate_table_row() {
+      echo ( '<tr' );
+      if ( $this->bg_color ) {      echo( ' bgcolor="'      . $this->bg_color          . '"' ); }
+      if ( $this->background ) {    echo( ' background="'   . $this->background        . '"' ); }
+      if ( $this->width ) {         echo( ' width="'        . $this->width             . '"' ); }
+      if ( $this->height ) {        echo( ' height="'       . $this->height            . '"' ); }
+      echo ( '>' );
+   }
+
+   Function start() {
+      $this->generate_table_row();
+   }
+
+   Function stop() {
+      $this->end();
+   }
+
+   Function end() {
+      echo( '</tr>' );
+   }
+}

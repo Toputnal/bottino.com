@@ -1,0 +1,25 @@
+<?php
+
+$lang = new HordeLocaleLang;
+require('./config/lang.php3');
+
+$lang->welcome_to_imp = 'Bienvenue a IMP';
+$lang->javascript_needed = 'IMP requi\350re JavaScript pour certaines op\351rations sur les messages.';
+$lang->user_name= 'Utilisateur';
+$lang->password	= 'Mot de Passe';
+$lang->server	= 'Serveur';
+$lang->server_port= 'Port';
+$lang->folders	= 'Dossiers';
+$lang->log_in = 'Entrez';
+$lang->language                 = 'Langue';
+
+$lang->login = '';
+$lang->timeout = 'Soit vous ne vous êtes pas correctement identifié, soit votre authentification a expirée. Merci de vous identifier de nouveau.';
+$lang->logout = 'Merci d\'avoir utiliser IMP.<br>Pour lire votre courrier, il suffit de vous identifier au moyen du formulaire ci-dessous.<br>';
+$lang->nocert = 'Vous devez posséder un certificat en cours de validité pour
+accéder à ce site.';
+
+$lang->newuser_link = 'Première utilisation';
+$lang->alert_user_pass = "Merci de fournir votre nom d'utilisateur et votre mot de passe.";
+
+?>

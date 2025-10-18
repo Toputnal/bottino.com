@@ -1,0 +1,3 @@
+<p align="justify">
+Benvenuto a IMP! (IMAP webMail Program) Grazie ad una interfaccia semplice e intuitiva, sarai in grado di accedere e gestire la tua casella di posta elettronica IMAP utilizzando il tuo navigatore web.
+</p>

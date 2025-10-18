@@ -1,0 +1,20 @@
+<?php
+
+class StatusLocaleLang extends HordeLocaleLang {
+   
+   function mailbox_status ($message, $unread, $recent) {
+      return "$message&nbsp;&nbsp;|&nbsp;&nbsp;$unread непрочитанных, $recent новых";
+   }
+   
+}
+
+
+$lang = new StatusLocaleLang;
+
+
+$lang->status_title = '';
+$lang->newmail_msg = '';
+$lang->login_msg = '';
+$lang->green = '';
+
+?>

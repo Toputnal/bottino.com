@@ -1,0 +1,5 @@
+<?php
+
+$this->imp->selected_messages = 'Valgt besked til:';
+
+?>

@@ -1,0 +1,36 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->alert_no_compose = 'Funkci "Pøidat" lze pou¾ít pouze v oknì Napsat zprávu.';
+
+$lang->no_ldap_server = 'Nebyl zadán ¾ádný LDAP server.';
+$lang->no_ldap_connection = 'Nepodaøilo se spojit s LDAP serverem.';
+$lang->no_ldap_bind = 'Pøihlá¹ení k LDAP serveru neúspì¹né';
+
+$lang->too_many_results = 'Pøíli¹ mnoho výsledkù. Zkuste zù¾it výbìr.';
+
+$lang->ldap_add = ' Pøidat ';
+$lang->ldap_clear = ' Smazat ';
+$lang->ldap_insert = ' Vlo¾it do Komu:';
+$lang->ldap_insertcc = ' Vlo¾it do Kopie:';
+$lang->ldap_insertbcc = ' Vlo¾it do Skrytá kopie:';
+$lang->ldap_insertaddr = ' Vlo¾it do Kontaky ';
+
+$lang->ldap_no_results = '®ádné vhodné záznamy nebyly nalezeny.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'e-mail adresa';
+$lang->sn = 'pøíjmení';
+$lang->givenname = 'køestní jméno';
+$lang->ou = 'organizace';
+$lang->cn = 'jméno';
+$lang->begins = 'zaèíná na';
+$lang->contains = 'obsahuje';
+$lang->ends = 'konèí na';
+$lang->is_strict = 'pøesnì odpovídá';
+$lang->is = 'odpovídá';
+$lang->sounds = 'zní jako';
+
+?>

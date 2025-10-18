@@ -1,0 +1,38 @@
+<?php
+
+/*
+ 
+ File: prefs.lang
+ $Author: chuck $
+ $Revision: 1.8.2.2 $
+ $Date: 1999/05/18 21:07:13 $
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+
+$lang = new HordeLocaleLang;
+require("./config/lang.php3");
+
+
+$lang->signature_error = '<tr><th>Une erreur s\'est produite ; votre signature n\a pas été mise à jour.</th></tr>';
+$lang->language_error = '<tr><th>Une erreur s\'est produite ; votre langue n\'a pas été mise à jour.</th></tr>';
+$lang->from_error = '<tr><th>Une erreur s\'est produite ; votre adresse électronique n\'a pas été mise à jour.</th></tr>';
+$lang->fullname_error = '<tr><th>Une erreur s\'est produite ; votre nom n\'a pas été mis à jour.</th></tr>';
+
+$lang->save_button = ' sauvegarder les préférences ';
+
+$lang->edit_from = 'Editez votre adresse électronique';
+$lang->edit_fullname = 'Editez votre nom';
+$lang->edit_lang = 'Choisissez votre langue';
+$lang->edit_sig = 'Editez votre signature';
+
+$lang->prefs_title = 'IMP Préférences';
+
+?>

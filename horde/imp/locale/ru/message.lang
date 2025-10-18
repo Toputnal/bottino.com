@@ -1,0 +1,67 @@
+<?php
+
+class MessageLocaleLang extends HordeLocaleLang {
+   
+   function MessageLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function message_status ($current_mbox, $msg_index, $num) {
+      return "Почтовый ящик $current_mbox: $msg_index из $num";
+   }
+   
+   function back_to ($current_mbox) {
+      return "Назад в $current_mbox";
+   }
+
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Messages';
+      else $messages = 'Message';
+      
+      $action_text = $lang->$action;
+      return "Почтовый ящик $current_mbox: $action_text $num $messages в $targetMbox";
+   }
+
+}
+
+
+$lang = new MessageLocaleLang();
+$lang->imp->selected_messages = 'this message to:';
+require("./locale/ru/openwin.lang");   
+
+$lang->move_link = '[Переместить]';
+$lang->copy_link = '[Копировать]';
+$lang->moved = 'Перемещено';
+$lang->copied = 'Копировано';
+
+$lang->attachment = 'приложение';
+$lang->source = '(исходный текст)';
+$lang->no_subject = '[без темы]';
+
+$lang->date = 'Дата';
+$lang->to = 'Получатель';
+$lang->from = 'Отправитель';
+$lang->cc = 'Копию';
+$lang->bcc = 'Bcc';
+$lang->replyto = 'Отвечать к';
+$lang->subject = 'Тема';
+$lang->parts = 'Части';
+
+$lang->prev = '[предыдущее]';
+$lang->next = '[следующее]';
+$lang->delete = 'удалить';
+$lang->reply = 'ответить';
+$lang->replyall = 'ответить всем';
+$lang->forward = 'переслать';
+$lang->bounce = 'перенаправить';
+$lang->saveas = 'сохранить как';
+$lang->compose = 'Compose Message';
+$lang->add_to_contacts = 'добавить в Адресную книгу';
+
+$lang->delete_error = '<tr><th colspan=2>Произошла ошибка; сообщение не было удалено.</td></tr>';
+$lang->copy_error = '<B>Копирование не было произведено.</B>';
+$lang->move_error = '<B>Перемещение не было произведено.</B>';
+
+?>

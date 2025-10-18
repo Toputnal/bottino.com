@@ -1,0 +1,3 @@
+function imp_add_address ($address, $nickname, $fullname, $user, $server) {
+   return true;
+}

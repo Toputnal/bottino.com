@@ -1,0 +1,9 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+
+$lang->select_title = 'Výbìr slo¾ky';
+$lang->open_folder = 'Otevøít tuto slo¾ku:';
+
+?>

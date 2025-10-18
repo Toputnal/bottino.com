@@ -1,0 +1,3 @@
+<p align="justify">
+Selamat datang di IMP!  Melalui IMP, Anda dapat mengakses mail account melalui web browser yang standar, Internet Explorer atau Netscape.
+</p>

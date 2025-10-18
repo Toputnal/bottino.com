@@ -1,0 +1,5 @@
+<p align="justify">
+ Après cette rapide vue d'ensemble, c'est à vous d'expérimenter. Comme vous
+ pourrez le constater, IMP facilite la lecture et l'envoi de mail mais aussi 
+ la gestion de votre compte IMAP. 
+</p>

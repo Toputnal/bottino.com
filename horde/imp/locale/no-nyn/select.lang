@@ -1,0 +1,8 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->select_title = 'IMP Mappe Administrasjon';
+$lang->open_folder = 'Opne denne mappa:';
+
+?>

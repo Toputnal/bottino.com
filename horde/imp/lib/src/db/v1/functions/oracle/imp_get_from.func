@@ -1,0 +1,16 @@
+function imp_get_from ($user, $server) {
+   global $default;
+   $result = '';
+
+   /* post: returns the replyto for the database key $user@$server
+    (a string), or false on failure.
+    */
+   
+   if (!enterOracle(&$conn, &$cursor, "SELECT replyto from $default->db_pref_table where username='$user@$server'"))
+     return false;
+   
+   if (Ora_Fetch($cursor))
+     $result = Ora_GetColumn($cursor, 0);
+   
+   return leaveOracle($conn, $cursor, $result);
+}

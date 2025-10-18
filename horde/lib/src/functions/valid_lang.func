@@ -1,0 +1,4 @@
+function valid_lang ($lang, $module) {
+   if (@is_dir("./$module/locale/$lang")) return true;
+   else return false;
+}

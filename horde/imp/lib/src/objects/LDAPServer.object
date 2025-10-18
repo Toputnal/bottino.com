@@ -1,0 +1,30 @@
+class LDAPServer {
+  
+  var $tag;
+  var $name;
+  var $server;
+  var $root;
+  var $sn;
+  var $attribs;
+  var $options;
+  var $org;
+  var $emailattr;
+  var $ldap_prefix;
+  
+  
+  function LDAPServer ($tag, $name, $server, $root, $sn, $attribs, $options, $org='', $prefix='', $emailattr='mail') {
+    $this->tag = $tag;
+    $this->name = $name;
+    $this->server = $server;
+    $this->root = $root;
+    $this->sn = $sn;
+    $this->attribs = $attribs;
+    $this->options = $options;
+    $this->emailattr = $emailattr;
+    
+    if ($org && $prefix) $this->root = "o=$org, c=$prefix";
+    // add name/label to parameters?
+  } // Constructor
+  
+  
+} // End LDAPServer

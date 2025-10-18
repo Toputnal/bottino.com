@@ -1,0 +1,2 @@
+/* Initialize the Horde defaults object if we have to */
+$default = new HordeDefaults();

@@ -1,0 +1,79 @@
+<?php
+
+class ComposeLocaleLang extends HordeLocaleLang {
+   
+   function ComposeLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function forwarded_from ($message_source) {
+      return "----- Forwarded message from $message_source -----";
+   }
+   
+}
+
+$lang = new ComposeLocaleLang();
+require('./config/lang.php3');
+require("./locale/ru/openwin.lang");
+
+/* plain strings */
+
+$lang->action_send = 'Послать сообщение';
+$lang->action_postpone = 'Отложить посылку';
+$lang->action_reply = 'Ответить:';
+$lang->action_reply_all = 'Ответить всем:';
+$lang->action_forward = 'Переслать:';
+$lang->action_add_attach = 'Создание сообщения: Добавлено приложение...';
+$lang->action_del_attach = 'Создание сообщения: Удалено приложение...';
+$lang->action_compose = 'Создать сообщение';
+$lang->action_bounce = 'Перенаправить это сообщение';
+
+$lang->quoting_string = 'Цитирую';
+$lang->date_string = 'Дата';
+$lang->from_string = 'Отправитель';
+$lang->reply_to_string = 'Обратный адрес';
+$lang->subject_string = 'Тема';
+$lang->to_string = 'Получатель';
+$lang->cc_string = 'Копию';
+$lang->bcc_string = 'Bcc';
+$lang->attach_string = 'Приложение';
+$lang->attach_string_plural = 'Приложения';
+
+$lang->file_name = 'Имя файла';
+$lang->file_size = 'Размер файла';
+$lang->total_size = 'Суммарный размер';
+$lang->options = 'Опции';
+$lang->sign_message = 'Подписать сообщение?';
+
+$lang->button_attach = 'Приложить';
+$lang->button_cancel = 'Отменить отправку';
+$lang->button_delete_attach = 'Удалить приложения';
+$lang->button_spellcheck = 'Проверить орфографию';
+$lang->spell_in=' в';
+$lang->button_postpone = 'Отложить посылку';
+$lang->button_send = 'Послать сообщение';
+$lang->button_bounce = 'Перенаправить сообщение';
+
+$lang->fwd_string = 'Пересылка:';
+$lang->forward_end_string = 'Конец пересланного сообщения';
+
+$lang->alert_specify_file = 'Необходимо указывать файл приложения.';
+$lang->alert_select_attach_delete = 'Необходимо указывать приложение(я) для удаления.';
+$lang->alert_need_text = 'Необходимо набрать текст в окне посылки сообщения перед отправлением сообщения.';
+$lang->alert_no_signing_support = 'Подпись поддерживается только в Netscape v4.03+';
+
+$lang->sig_valid_error = "<h2><font color=red>Проверка подписи не прошла успешно. </font> Сообщение <u>НЕ</u> послано!<h2>";
+$lang->status_bounce_success = 'Сообщение удачно перенаправлено.';
+$lang->status_send_success = 'Сообщение удачно послано.';
+$lang->status_send_save_error = 'Сообщение удачно послано, но ОШИБКА: не было сохранено в';
+$lang->status_error_fequired_field = 'Одно или более необходимых поля не были заполнены.';
+$lang->status_postpone_error = 'ОШИБКА: не удалось отложить посылку сообщения';
+$lang->status_message_postponed = 'Посылка сообщения отложена';
+$lang->status_composition = 'Посылка сообщения';
+
+$lang->contacts = 'Адресная книга';
+
+$lang->alert_attach_file = 'Нажмите кнопку Приложить, чтобы приложить этот файл.';
+$lang->alert_need_recipient = 'Необходимо ввести адрес получателя.';
+
+?>

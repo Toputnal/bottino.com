@@ -1,0 +1,65 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+
+<HTML>
+
+<HEAD>
+
+<TITLE>test</TITLE>
+<SCRIPT LANGUAGE="JavaScript">
+
+   { but1_on = new Image(40,43); but1_on.src = "images/home2.gif";
+   but1_off = new Image(40,43); but1_off.src = "images/home1.gif";
+   }
+
+   { but2_on = new Image(40,43); but2_on.src = "images/gbook2.gif";
+   but2_off = new Image(40,43); but2_off.src = "images/gbook1.gif";
+   }
+
+
+   { but3_on = new Image(33,43); but3_on.src = "images/email2.gif";
+   but3_off = new Image(33,43); but3_off.src = "images/email1.gif";
+   }
+
+
+
+   function SwitchGif(imgDocID,ImgObjName)
+   {if (navigator.appName== "Netscape" && parseInt(navigator.appVersion) >= 3)
+   document.images[imgDocID].src = eval(ImgObjName + ".src")
+   else if (navigator.appName != "Netscape" &&
+   parseInt(navigator.appVersion) >= 4) 
+   document.images[imgDocID].src = eval(ImgObjName + ".src")
+   } 
+   </script>
+
+</HEAD>
+
+<BODY BACKGROUND="" BGCOLOR="#000000" TEXT="#ffffff" LINK="#000000" VLINK="#000000" ALINK="#000000">
+
+<A HREF="http://www.bottino.com/" onMouseOver="SwitchGif('doc_but1','but1_on');
+  window.status='Return to the Bottino Home Page'; 
+  return true;" onMouseOut="SwitchGif('doc_but1','but1_off');
+  window.status=' ' ; return true;" TARGET="top">
+  <IMG SRC="images/home1.gif" WIDTH=40 HEIGHT=43
+  BORDER=0  ALT="Bottino Home Page" NAME="doc_but1">
+</A>
+<BR>
+<A HREF="http://www.bottino.com/links/engsh.htm" onMouseOver="SwitchGif('doc_but2','but2_on');
+  window.status='The Bottino English Page'; 
+  return true;" onMouseOut="SwitchGif('doc_but2','but2_off');
+  window.status=' ' ; return true;" TARGET="top">
+  <IMG SRC="images/gbook1.gif" WIDTH=40 HEIGHT=43
+  BORDER=0  ALT="Bottino's English Page" NAME="doc_but2">
+</A>
+<BR>
+<A HREF="http://www.bottino.com/email.html" onMouseOver="SwitchGif('doc_but3','but3_on');
+  window.status='Who is Who at Bottino.com???'; 
+  return true;" onMouseOut="SwitchGif('doc_but3','but3_off');
+  window.status=' ' ; return true;" TARGET="top">
+  <IMG SRC="images/email1.gif" WIDTH=33 HEIGHT=43
+  BORDER=0  ALT="Contact Us" NAME="doc_but3">
+</A>
+<BR>
+
+</BODY>
+
+</HTML>

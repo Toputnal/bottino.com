@@ -1,0 +1,43 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Da:',
+	'Mittente del messaggio. Dovrebbe essere il tuo indirizzo di posta elettronica.'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'A:',
+	'Indirizzo di posta elettronica del destinatario(i) del messaggio. Per inviare questo messagio a diversi destinatari utilizza la virgola come separatore tra gli indirizzi.'
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Cc:',
+	'Copia Carbone. Indirizzo di posta elettronica del destinatario(i) di una copia identica del messaggio.'
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Bcc:',
+	'Copia Carbone Nascosta. Indirizzo di posta elettronica del destinatario(i) di una copia identica del messaggio. I destinatari indicati in questo campo non saranno visibili ai riceventi.'
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Oggetto:',
+	'Oggetto del messaggio.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Allegato',
+	'Lista degli allegati a questo messaggio. Per aggiungere un allegato premere il bottone "Sfoglia", selezionare il file desiderato quindi premere il bottone "Allega".'
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Opzioni Messaggio',
+	'Lista delle opzioni addizionali.'
+);
+?>

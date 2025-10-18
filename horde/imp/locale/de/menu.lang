@@ -1,0 +1,40 @@
+<?php
+
+/*
+ 
+ File: menu.lang
+ $Author: chuck $
+ $Revision: 1.11.4.1 $
+ $Date: 1999/05/18 21:07:07 $
+ 
+ Checked and update 1999/04/18 by Fritz Zaucker <zaucker@ee.ethz.ch>
+
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+ 
+ */
+
+$lang = new HordeLocaleLang();
+require("./locale/de/openwin.lang");
+
+$lang->login_again = 'Bitte melden Sie sich erneut an';
+$lang->contacts = 'Kontakte';
+$lang->login = 'Anmelden';
+$lang->check_inbox = 'Inbox pr&uuml;fen';   # sounds funny
+$lang->compose = 'Erstellen';
+$lang->folders = 'Ordner';
+$lang->manage_files = 'Dateimanagement';
+$lang->prefs = 'Einstellungen';
+$lang->view_log = 'Log ansehen';
+$lang->logout = 'Abmelden';
+$lang->faq = 'FAQ';
+$lang->ldap_search = 'LDAP-Suche';
+$lang->problem = 'Problem?';
+$lang->signup = 'Signup';   # sounds funny
+$lang->horde = 'Horde';
+
+?>

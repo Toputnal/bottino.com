@@ -1,0 +1,67 @@
+<?php
+
+class MessageLocaleLang extends HordeLocaleLang {
+   
+   function MessageLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function message_status ($current_mbox, $msg_index, $num) {
+      return "$current_mbox: $msg_index von $num";   # check, sounds funny
+   }
+   
+   function back_to ($current_mbox) {
+      return "Zur&uuml;ck zu $current_mbox";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Nachrichten';
+      else $messages = 'Nachricht';
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: $action_text $num $messages nach $targetMbox";
+   }
+}
+
+
+$lang = new MessageLocaleLang();
+$lang->imp->selected_messages = 'Diese Nachricht nach:';  # sounds funny
+require("./locale/de/openwin.lang");
+
+$lang->move_link = '[Verschieben]';
+$lang->copy_link = '[Kopieren]';
+$lang->moved = 'Verschoben';
+$lang->copied = 'Kopiert';
+
+$lang->attachment = 'Anlage';
+$lang->source = '(Quelle)';
+$lang->no_subject = '[kein Betreff]';
+
+$lang->date = 'Datum';
+$lang->to = 'An';
+$lang->from = 'Von ';
+$lang->cc = 'Kopie';
+$lang->bcc = 'Bcc';
+$lang->replyto = 'Antworte an';   # sounds funny
+$lang->subject = 'Betreff';
+$lang->parts = 'Teile';
+
+$lang->prev = '[vorige]';
+$lang->next = '[n&auml;chste]';
+$lang->delete = 'L&ouml;schen';
+$lang->reply = 'Antworten';
+$lang->replyall = 'Allen antworten';   # sounds funny
+$lang->forward = 'Weiterschicken';
+$lang->bounce = 'Weiterleiten';
+$lang->saveas = 'Speichern unter'; 
+$lang->compose = 'Nachricht erstellen';
+$lang->add_to_contacts = 'Zu Kontakte zuf&uuml;gen';
+
+$lang->delete_error = '<tr><th colspan=2>Es ist ein Fehler aufgetreten; Ihre Nachricht wurde nicht gel&ouml;scht.</td></tr>';
+
+$lang->copy_error = '<B>Kopieren hat nicht funktioniert.</B>';
+$lang->move_error = '<B>Verschieben hat nicht funktioniert.</B>';
+
+?>

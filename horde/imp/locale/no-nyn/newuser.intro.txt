@@ -1,0 +1,3 @@
+<p align="justify">
+Velkomen til IMAP web epost programmet (IMP)! Ved å nytte IMP sitt inituitive og enkle brukargrensesnitt, vil du kunne lese eposten din, organisere mapper og adressebøker gjennom det enkle grensesnittet til ein nettlesar.
+</p>

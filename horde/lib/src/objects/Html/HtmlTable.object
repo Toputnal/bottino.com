@@ -1,0 +1,30 @@
+class HtmlTable {
+   var $bg_color;       /* Background color */
+   var $bg_file;        /* Background file  */
+   var $cellspacing;    /* Cellspacing */
+   var $cellpadding;    /* Cellpadding */
+   var $border;         /* Table Border */
+
+Function generate_table() {
+   echo( '<table' );
+   if ( $this->bg_file )      { echo( ' background"'   . $this->bg_file     . '"' ); }
+   if ( $this->bg_color )     { echo( ' bgcolor="'     . $this->bg_color    . '"' ); }
+   if ( $this->cellspacing )  { echo( ' cellspacing="' . $this->cellspacing . '"' ); }
+   if ( $this->cellpadding )  { echo( ' cellpadding="' . $this->cellpadding . '"' ); }
+   if ( $this->border )       { echo( ' border="'      . $this->border      . '"' ); }
+   echo( '>' );
+}
+
+Function start() {
+   $this->generate_table();
+}
+
+Function stop() {
+   $this->end();
+}
+
+Function end() {
+   echo( '</table>' );
+}
+
+}

@@ -1,0 +1,14 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->faq = 'FAQ';
+$lang->problem = 'Problèmes?';
+$lang->signup = 'Inscriptions';
+$lang->imp = 'IMP';
+$lang->nag = 'NAG';
+$lang->turba = 'Turba';
+$lang->troll = 'Troll';
+
+
+?>

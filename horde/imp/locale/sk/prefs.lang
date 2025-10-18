@@ -1,0 +1,33 @@
+<?php
+
+/*
+ 
+ File: prefs.lang
+ $Author: rkrusty $
+ $Revision: 1.3.2.1 $
+ $Date: 1999/05/12 01:02:34 $
+ 
+Translated 1999/05/11 by Peter Dordik <dordik@pvt.sk>
+Charset: iso8859-2 and windows-1250
+ 
+ */
+
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>Do&#353;lo k chybe. Va&#353;a signatúra zostala nezmenená.</th></tr>';
+$lang->language_error = '<tr><th>Do&#353;lo k chybe. Zmena nastavenia jazyka sa neuplatní.</th></tr>';
+$lang->from_error = '<tr><th>Do&#353;lo k chybe. Adresa odosielate&#318;a zostala nezmenená.</th></tr>';
+$lang->fullname_error = '<tr><th>Do&#353;lo k chybe. Va&#353;e plné meno zostalo nezmenené.</th></tr>';
+
+$lang->save_button = ' Uplatnit` zmeny ';
+
+$lang->edit_from = 'Zmena adresy odosielate&#318;a';
+$lang->edit_fullname = 'Zmena plného mena';
+$lang->edit_lang = 'Zmena preferovaného jazyka';
+$lang->edit_sig = 'Zmena signatúry';
+
+$lang->prefs_title = 'IMP - Predvo&#318;by';
+
+?>

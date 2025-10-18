@@ -1,0 +1,67 @@
+<?php
+
+class MessageLocaleLang extends HordeLocaleLang {
+   
+   function MessageLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function message_status ($current_mbox, $msg_index, $num) {
+      return "$current_mbox: $msg_index av $num";
+   }
+   
+   function back_to ($current_mbox) {
+      return "Tilbake til $current_mbox";
+   }
+
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Messages';
+      else $messages = 'Message';
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: $action_text $num $messages til $targetMbox";
+   }
+
+}
+
+
+$lang = new MessageLocaleLang();
+$lang->imp->selected_messages = 'denne meldinga til:';
+require('./locale/en/openwin.lang');
+
+$lang->move_link = 'Flytt';
+$lang->copy_link = 'Kopier';
+$lang->moved = 'Flytta';
+$lang->copied = 'Kopiert';
+
+$lang->attachment = 'vedlegg';
+$lang->source = '(kjelde)';
+$lang->no_subject = '[ikkje emne]';
+
+$lang->date = 'Dato';
+$lang->to = 'Til';
+$lang->from = 'Frå';
+$lang->cc = 'Kopi til';
+$lang->replyto = 'Svar til';
+$lang->subject = 'Emne';
+$lang->parts = 'Delar';
+
+$lang->prev = 'Forrige';
+$lang->next = 'Neste';
+$lang->delete = 'Slett';
+$lang->reply = 'Svar';
+$lang->replyall = 'Svar til alle';
+$lang->forward = 'Vidaresend';
+$lang->bounce = 'Bounce';
+$lang->saveas = 'Lagre som';
+$lang->compose = 'Ny melding';
+$lang->add_to_contacts = 'Legg til adresseboka';
+
+$lang->delete_error = '<tr><th colspan=2>Ein feil oppstod; meldingen din har ikkje vorte sletta.</td></tr>';
+
+$lang->copy_error = '<B>Kopieringa feila.</B>';
+$lang->move_error = '<B>Flyttinga feila.</B>';
+
+?>

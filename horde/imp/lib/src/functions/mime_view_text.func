@@ -1,0 +1,37 @@
+function mime_view_text( $mime ) {
+   global $mbox, $default;
+   $mime->fetch_contents();
+
+   $Message = $mime->contents;
+
+   if ($qprint_msg = imap_qprint($Message)) { $Message = $qprint_msg; }
+   $Message = wrap_message($Message, 85);
+
+   $paras = explode("\n", $Message);
+   
+   $result = array();
+   $i = 0;
+   while ($i < count($paras)) {
+      if (strlen($paras[$i]) <= 85) {
+	 $result[] = $paras[$i];
+	 $i++;
+      } else {
+	 $result[] = substr($paras[$i], 0, 85);
+	 $new = trim(substr($paras[$i], 85, strlen($paras[$i]) - 85));
+	 if ($new != '') $paras[$i] = $new;
+	 else $i++;
+      }
+   }
+   $Message = implode("\n<BR>", $result);
+
+
+   $Message = eregi_replace("(http|https|ftp)://([[:alnum:]/\n+-=%&:_.~?]+[#[:alnum:]+]*)",
+			 "<a href=\"\\1://\\2\" target=\"_blank\">\\1://\\2</a>", $Message);
+   $Message = htmlspecialchars($Message);
+   $Message = str_replace('&lt;a href=&quot;', '<a href="', $Message);
+   $Message = str_replace('&quot; target=&quot;_blank&quot;&gt;', '" target="_blank">', $Message);
+   $Message = str_replace('&lt;/a&gt;', '</a>', $Message);
+   $Message = str_replace('&lt;BR&gt;', '<BR>', $Message);
+   
+   return $Message;
+}

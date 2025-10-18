@@ -1,0 +1,41 @@
+<?php
+
+/*
+ 
+ File: menu.lang
+ $Author: mhardy $
+ $Revision: 1.6.2.2 $
+ $Date: 1999/06/12 12:16:56 $
+ 
+ IMP: Copyright 1998 Charles J. Hagenbuch <chuck@horde.org>
+ 
+ You should have received a copy of the GNU Public
+ License along with this package; if not, write to the
+ Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ Boston, MA 02111-1307, USA.
+
+ This language is by K.Karlson <karlson@ncport.ru> 
+ 
+ */
+
+
+$lang = new HordeLocaleLang;
+require("./locale/ru/openwin.lang");   
+
+$lang->login_again = 'Пожалуйста, войдите снова';
+$lang->contacts = 'Адресная книга';
+$lang->login = 'Вход';
+$lang->check_inbox = 'Проверить наличие новой почты';
+$lang->compose = 'Создать сообщение';
+$lang->folders = 'Папки сообщений';
+$lang->manage_files = 'работа с файлами';
+$lang->prefs = 'Настройки';
+$lang->view_log = 'просмотреть логи';
+$lang->logout = 'Выход';
+$lang->faq = 'ЧАВО';
+$lang->ldap_search = 'поиск ldap';
+$lang->problem = 'Проблемы?';
+$lang->signup = 'Подписаться';
+$lang->horde = '';
+
+?>

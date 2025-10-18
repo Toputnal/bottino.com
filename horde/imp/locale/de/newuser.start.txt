@@ -1,0 +1,34 @@
+<b>Anmelden</b>
+<p align="justify">
+Jede IMP Sitzung beginnt mit dem Login-Fenster. Bevor Sie den webMailer benutzen k&ouml;nnen, m&uuml;ssen Sie sich mit dem Benutzernamen und Passwort, das Sie von Ihrem Netzwerk-Administrator erhalten haben, f&uuml;r Ihr IMAP Konto anmelden.
+</p>
+<p align="justify">
+Beginnen Sie, indem Sie Username und Passwort in die entsprechenden Felder eintragen. Danach m&uuml;ssen Sie den IMAP Mail-Server angeben, mit dem Sie Verbindung aufnehmen wollen.
+</p>
+<p align="justify">
+Sobald Sie diese Felder ausgef&uuml;llt haben, dr&uuml;cken Sie bitte den "Login" Knopf um fortzufahren.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Die Mailbox-Liste</b>
+<p align="justify">
+Der Inhalt Ihres  Inbox Ordners wird sofort nach dem Anmelden angezeigt werden. Die Mailbox-Liste zeigt die Kopfzeilen jeder Nachricht an (Status, Sendedatum, Absender, Betreff-Zeile und Gr&ouml;sse). Jede Spalte hat eine &Uuml;berschrift. Wenn Sie auf diese Dr&uuml;cken wird die Liste nach dieser Spalte sortiert.
+</p>
+<p>
+Um eine Nachricht anzuzeigen, dr&uuml;cken Sie bitte auf die Betreff-Zeile der Nachricht. Damit gelangen Sie zum "Nachricht-Fenster".
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Der Nachricht-Fenster</b>
+<p align=justify">
+Der Nachricht-Fenster zeigt den Inhalt der ausgew&auml;hlten Nachricht an. Von dort k&ouml;nnen Sie die Anlagen der Nachricht anschauen, auf die angezeigte Nachricht antworten, diese l&ouml;schen, oder zur n&auml;chsten Nachricht des ausgew&auml;hlten Ordners weiterschalten.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Der Erstellen-Fenster</b>
+<p align="justify">
+Sie k&ouml;nnen auf verschiedene Arten Nachrichten verschicken. Sie k&ouml;nnen eine neue Nachricht schreiben oder vielleicht auf eine erhaltene Nachricht antworten. In jedem Fall wird dazu der ERstellen-Fenster ge&ouml;ffnet.
+</p>
+<p align="justify">
+Der Erstellen-Fenster erlaubt Ihnen unter anderem, die Empf&auml;nger-Adresse (an den Sie die Nachricht schicken), die Betreff-Zeile und den Inhalt der Nachricht anzugeben. F&uuml;llen Sie einfach die entsprechenden Felder im oberen Teil des Fensters aus (nur die An: Zeile ist obligatorisch, aber die Betreff: Zeile wird angeraten) und geben Sie Ihre Nachricht im grossen unteren Feld des Fensters ein. Wenn Sie fertig sind mit der Eingabe der Nachricht, k&ouml;nnen Sie die Rechtschreibung der Nachricht kontrollieren lassen. Wenn Sie die Erstellung der Nachricht beendet haben dr&uuml;cken Sie bitte den "Absenden" Knopf, um Ihre Nachricht an den Empf&auml;nger abzuschicken.
+</p>

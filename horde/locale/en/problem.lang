@@ -1,0 +1,34 @@
+<?php
+
+class ProblemLocaleLang extends HordeLocaleLang {
+   
+   function ProblemLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+}
+
+
+$lang = new ProblemLocaleLang();
+require('./config/lang.php3');
+
+/* plain strings */
+
+$lang->action_send = 'Send Problem Report';
+$lang->action_compose = 'Describe a Problem';
+
+$lang->date_string = 'Date';
+$lang->from_string = 'From';
+$lang->reply_to_string = 'Reply-To';
+$lang->subject_string = 'Subject';
+
+$lang->button_cancel = 'Cancel Problem Report';
+$lang->button_send = 'Send Problem Report';
+
+$lang->alert_need_text = 'You must describe the problem before you can send the problem report.';
+
+$lang->status_send_success = 'Problem report sent successfully.';
+$lang->status_error_required_field = 'One or more required fields were left empty.';
+$lang->status_composition = 'Problem Description';
+$lang->problem_subject = '[Problem Report] ';
+
+?>

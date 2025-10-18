@@ -1,0 +1,14 @@
+function imp_update_address ($old_address, $address, $nickname, $fullname, $user, $server) {
+  global $default;
+  $databasename = $default->db_address_table . $user;
+  $dbm = dbmopen($databasename, "w");
+  if (!isset($dbm)) {
+    dbmclose($dbm);
+    $dbm = dbmopen($databasename,"n");
+  }
+  dbmdelete($dbm, $old_address);
+  $full_string = array($nickname, $fullname);
+  dbmreplace($dbm, $address, serialize($full_string));
+  dbmclose($dbm);
+  return true;
+}

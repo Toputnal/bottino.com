@@ -1,0 +1,100 @@
+<?php
+
+class MailboxLocaleLang extends HordeLocaleLang {
+   
+   function MailboxLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function error ($current_mbox, $action) {
+      global $lang;
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: Feil: Melding $action_text Failed";
+   }
+   
+   function success1 ($current_mbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Meldingar';
+      else $messages = 'Melding';
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: $action_text $num $messages";
+   }
+   
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'Meldingar';
+      else $messages = 'Melding';
+      
+      $action_text = $lang->$action;
+      return "Mailbox: $current_mbox: $action_text $num $messages to $targetMbox";
+   }
+   
+   function pagenav ($page, $page_count) {
+      global $this_client;
+      if ($this_client == '') { $this_client = new WebClient; }
+
+      if ($this_client->lynx) {
+	 return "Side $page av $page_count";
+      } else {
+	 return "page <input type=\"text\" name=\"page\" value=\"$page\" size=\"2\"> of $page_count";
+      }
+   }
+   
+   function overview ($begin, $end, $nummsgs) {
+       if ($nummsgs == 0) {
+	  return "0 Meldingar";
+       } elseif ($nummsgs == 1) {
+	  return "1 Melding";
+       } else {
+	  return "$begin - $end av $nummsgs Meldingar";
+       }
+   }
+   
+}
+
+
+$lang = new MailboxLocaleLang();
+require('./locale/en/openwin.lang');
+
+$lang->delete_link = 'Slett';
+$lang->undelete_link = 'Gjenopprett';
+$lang->move_link = 'Flytt';
+$lang->copy_link = 'Kopier';
+$lang->selected_mail = 'valgte meldingar';
+
+$lang->sort_by_label =  'Sorter på';
+$lang->date_label = 'Dato';
+$lang->from_label = 'Frå';
+$lang->subject_label = 'Emne';
+$lang->size_label = 'Storleik';
+$lang->to_label = 'Til';
+
+$lang->select_all = 'Velg alle';
+$lang->select_none = 'Velg ingen';
+$lang->empty_trash = 'Tøm søppelkorga';
+
+$lang->no_subject = '[Ikkje emne]';
+$lang->undisclosed_recipients = 'Mottakar(ar) blir ikkje vist';
+$lang->mailbox = 'Mailbox';
+
+$lang->message = 'Melding';
+$lang->messages = 'Meldingar';
+
+$lang->deletion = 'Sletting';
+$lang->deleted = 'Slettet';
+$lang->undeletion = 'Gjenoppretting';
+$lang->undeleted = 'Usletta';
+$lang->move = 'Flytt';
+$lang->moved = 'Flytta';
+$lang->copy = 'Kopier';
+$lang->copied = 'Kopiert';
+$lang->expunge = 'Tøm';
+$lang->expunged = 'Tømt';
+
+$lang->reverse_sort = 'Motsett (nyast eller størst til eldst eller minst) sorteringsrekkefølge.';
+
+?>

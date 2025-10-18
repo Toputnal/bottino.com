@@ -1,0 +1,28 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->welcome_to_horde		= 'Víta Vás HORDE';
+$lang->user_name		= 'Po&#382;adované meno';
+$lang->user_name1               = 'Prvá vo&#318;ba';
+$lang->user_name2               = 'Druhá vo&#318;ba';
+$lang->user_name3               = 'Tretia vo&#318;ba';
+$lang->password			= 'Po&#382;adované heslo';
+$lang->password1                = 'Zadajte heslo';
+$lang->password2                = 'Zopakujte heslo';
+$lang->sign_up                  = 'registrácia';
+$lang->email			= 'Email adresa';
+$lang->real_name                = 'Skutoèné meno';
+$lang->horde_signup             = 'Registrácia u&#382;ívate&#318;ského úètu';
+$lang->personal_info            = 'Osobné informácie';
+$lang->alert                    = 'Prosíme, vyplòte v&#353;etky polo&#382;ky';
+$lang->alert_pass               = 'Heslá sa nezhodujú';
+$lang->button_signup            = 'Zaregistrovat`';
+$lang->button_cancel_signup     = 'Stornovat` registráciu';
+$lang->status_send_success      = 'Registrácia bola úspe&#353;ne odoslaná';
+$lang->signup = '';
+$lang->intro  = 'Aby ste tu získali u&#382;ívate&#318;ský úèet, potrebujeme od Vás niektoré informácie. Potrebujeme, aby ste udali  v&#353;etky nami po&#382;adované informácie. Zoberte na vedomie, &#382;e vytvorenie u&#382;ívate&#318;ského úètu trvá urèitý èas. O jeho vytvorení budete informovaný elektronickou po&#353;tou.';
+$lang->signup_subject            = '[Horde registrácia] ';
+$lang->signup_message            = 'Výsledky vyplneného formulára registrácie';
+
+?>

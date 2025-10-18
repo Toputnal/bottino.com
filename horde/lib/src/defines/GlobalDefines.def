@@ -1,0 +1,2 @@
+/* Defines for user state items : */
+define( 'DENY_LOGIN',               80001 );  /* Denied login due to ImpUser->deny_login = true */

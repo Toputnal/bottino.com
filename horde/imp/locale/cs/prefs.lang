@@ -1,0 +1,20 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>Chyba; signatura nezmìnìna.</th></tr>';
+$lang->language_error = '<tr><th>Chyba; preferovaný jazyk nezmìnìn.</th></tr>';
+$lang->from_error = '<tr><th>Chyba; hlavièka Odkud nezmìnìna.</th></tr>';
+$lang->fullname_error = '<tr><th>Chyba; plné jméno nezmìnìho.</th></tr>';
+
+$lang->save_button = ' Ulo¾ nastavení ';
+
+$lang->edit_from = 'Zmìna hlavièky Od:';
+$lang->edit_fullname = 'Zmìna plného jména';
+$lang->edit_lang = 'Výbìr upøedòostnovaného jazyka';
+$lang->edit_sig = 'Zmìna signatury';
+
+$lang->prefs_title = 'Nastavení IMPu';
+
+?>

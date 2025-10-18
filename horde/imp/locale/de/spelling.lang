@@ -1,0 +1,10 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->spelling_title = ' Vorschl&auml;ge zur Rechtschreibung ';
+$lang->select_lang_for_ispell = 'Sprache';
+
+$lang->no_errors = 'Keine Rechtschreibfehler gefunden.';
+?>

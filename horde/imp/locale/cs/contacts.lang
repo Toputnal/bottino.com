@@ -1,0 +1,82 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><th>Chyba; polo¾ka nebyla odstranìna ze seznamu kontaktù.</th></tr>';
+$lang->error_address_chars = '<tr><th>Neplatný znak v email-adrese. Tento znak nebyl vlo¾en; mù¾ete zmìnit výslenou podobu.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Neplatný znak v pøezdívce. Tento znak nebyl vlo¾en.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Neplatný znak v celém jménì. Tento znak nebyl vlo¾en.</th></tr>';
+$lang->error_create_address = '<tr><th>Chyba; polo¾ka nebyla vytvoøena.</th></tr>';
+$lang->error_update_address = '<tr><th>Chyba; polo¾ka nebyla zmìnìna.</th></tr>';
+
+$lang->addressbook_title = 'Seznam kontaktù';
+$lang->address_string = 'Adresa';
+$lang->nickname_string = 'Pøezdívka';
+$lang->fullname_string = 'Celé jméno';
+$lang->new_address_string = 'Nová adresa';
+$lang->new_nickname_string = 'Nová pøezdívka';
+$lang->new_fullname_string = 'Nové celé jméno';
+$lang->delete_string = 'Smazat';
+$lang->change_string = 'Zmìnit tento kontakt';
+
+$lang->insert_into_to = ' Vlo¾it do Komu: ';
+$lang->insert_into_cc = ' Vlo¾it do Kopie: ';
+$lang->insert_into_bcc = ' Vlo¾it do Skrytá kopie: ';
+$lang->close_window = ' Zavøít okno ';
+$lang->before_search = 'Výsledky z LDAP hledání budou zde vypsány.';
+
+$lang->action_add_address = 'Pøidat záznam do seznamu kontaktù';
+$lang->action_update_address = 'Zmìnit záznam v seznamu kontaktù';
+$lang->action_delete_address = 'Odstranit záznam ze seznamu kontaktù';
+/*$lang->action_insert_address = 'Insert an entry into your compose window';*/
+$lang->action_insert_address = 'Vlo¾it záznam do okna Napsat';
+
+$lang->button_add_address = 'Pøidat tuto adresu';
+$lang->button_update_address = 'Opravit tento kontakt';
+$lang->button_delete_address = 'Smazat tento kontakt';
+$lang->button_insert_address = 'Vlo¾it tento kontakt';
+
+$lang->alert_no_compose = 'Funkci "Pøidat" lze pou¾ít pouze v oknì Napsat zprávu.';
+
+$lang->no_ldap_server = 'Nebyl zvolen LDAP server.';
+$lang->no_ldap_connection = 'Nelze navázat spojení s LDAP serverem.';
+$lang->no_ldap_bind = 'Nelze se pøipojit k LDAP serveru.';
+
+$lang->too_many_results = 'Pøíli¹ mnoho výsledkù. Zpøesnìte vyhledávaná data.';
+
+$lang->ldap_add = ' Pøidat ';
+$lang->ldap_clear = ' Smazat ';
+$lang->ldap_insertaddr = ' Pøidat do kontaktù ';
+
+$lang->ldap_no_results = 'Vyhovující záznamy nenalezeny.';
+
+$lang->search = 'Prohledat';
+$lang->directory = 'adresáø';
+$lang->where = 'kde';
+$lang->uid = 'UID';
+$lang->mail = 'e-mail adresa';
+$lang->sn = 'Pøíjmení';
+$lang->givenname = 'Køestní jméno';
+$lang->ou = 'Organizace';
+$lang->cn = 'Jméno';
+$lang->begins = 'zaèíná na';
+$lang->contains = 'obsahuje';
+$lang->ends = 'konèí na';
+$lang->is_strict = 'pøesnì odpovídá';
+$lang->is = 'odpovídá';
+$lang->sounds = 'zní jako';
+$lang->submit_button = ' Provést hledání ';
+
+$lang->add_contact = ' Pøidat kontakt ';
+$lang->del_contact = ' Smazat kontakt ';
+$lang->update_contact = ' Upravit kontakt ';
+$lang->contacts = 'Kontakty';
+$lang->ldapsearch = 'LDAP hledání';
+$lang->ldapresults = 'LDAP výsledky';
+$lang->select = 'Zvolit ';
+$lang->add_to_contacts = 'Pøidat do kontaktù';
+$lang->submit = 'Submit';
+
+?>

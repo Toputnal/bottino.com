@@ -1,0 +1,14 @@
+class HordeLang {}
+
+class HordeLocaleLang extends HordeLang {
+  
+  var $imp;
+  
+  function HordeLocaleLang () {
+    global $language;
+    
+    $this->imp = new HordeLang;
+    include "./locale/$language/horde.lang";
+  }
+  
+}

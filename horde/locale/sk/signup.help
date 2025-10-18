@@ -1,0 +1,49 @@
+<?php
+/*
+signup.help
+
+This is the help for the signup screen.
+
+
+*/
+$help->add(
+	SIGNUP_HELP_USERNAME1,
+	'Meno',
+	'U&#382;ívate&#318;ské meno (názov konta), ktoré Vás má identifikova&#357; v systéme elektronickej po&#353;ty (napr. ochmonek).'
+);
+$help->add(
+        SIGNUP_HELP_USERNAME2,
+        'Meno',
+        'Va&#353;a druhá vo&#318;ba. Uplatní sa vtedy, ak predchádzajúci názov konta u&#382; vlastní niekto iný (napr. ochmonekt). '
+);
+$help->add(
+        SIGNUP_HELP_USERNAME3,
+        'Meno',
+        'Va&#353;a tretia vo&#318;ba. Uplatní sa vtedy, ak oba predchádzajúce názvy kônt vlastní niekto iný (napr. tochmonek).'
+);
+
+$help->add(
+	SIGNUP_HELP_PASSWORD1,
+	'Heslo',
+	'Toto je tajné slovo, ktoré bude zabezpeèova&#357; Va&#353;e konto. Bez tohto hesla nemo&#382;ete pracova&#357; s elektronickou po&#353;tou.'
+);
+
+$help->add(
+        SIGNUP_HELP_PASSWORD2,
+        'Heslo',
+        'Toto je tajné slovo, ktoré bude zabezpeèova&#357; Va&#353;e konto. Bez tohto hesla nemo&#382;ete pracova&#357; s elektronickou po&#353;tou.'
+);
+
+$help->add(
+        SIGNUP_HELP_EMAIL,
+        'Email',
+        'Toto je názov u&#382; existujúceho konta elektronickej po&#353;ty, na ktoré Vám mô&#382;eme zasla&#357; potvrdenie o Va&#353;ej regstrácii a ïal&#353;ie informácie.'
+);
+
+$help->add(
+        SIGNUP_HELP_REAL_NAME,
+        'Skutoèné meno',
+        'Va&#353;e skutoèné meno.  Musíte uvies&#357; Va&#353;e celé skutoèné meno pre získanie tohto u&#382;ívate&#318;ského úètu. To neznamená, &#382;e toto meno sa bude objavova&#357; vo Vami odoslaných správach. Je to len pre na&#353;e vlastné záznamy.'
+);
+
+?>

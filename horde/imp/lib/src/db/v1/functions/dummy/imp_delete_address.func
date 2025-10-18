@@ -1,0 +1,3 @@
+function imp_delete_address ($address, $user, $server) {
+   return true;
+}

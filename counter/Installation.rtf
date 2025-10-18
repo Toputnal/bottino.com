@@ -1,0 +1,276 @@
+{\rtf1\ansi\ansicpg1252\uc1 \deff0\deflang1033\deflangfe1033{\fonttbl{\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman;}{\f2\fmodern\fcharset0\fprq1{\*\panose 02070309020205020404}Courier New;}
+{\f16\froman\fcharset238\fprq2 Times New Roman CE;}{\f17\froman\fcharset204\fprq2 Times New Roman Cyr;}{\f19\froman\fcharset161\fprq2 Times New Roman Greek;}{\f20\froman\fcharset162\fprq2 Times New Roman Tur;}
+{\f21\froman\fcharset186\fprq2 Times New Roman Baltic;}{\f28\fmodern\fcharset238\fprq1 Courier New CE;}{\f29\fmodern\fcharset204\fprq1 Courier New Cyr;}{\f31\fmodern\fcharset161\fprq1 Courier New Greek;}{\f32\fmodern\fcharset162\fprq1 Courier New Tur;}
+{\f33\fmodern\fcharset186\fprq1 Courier New Baltic;}}{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;\red255\green255\blue0;\red255\green255\blue255;
+\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0;\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;\red128\green128\blue128;\red192\green192\blue192;}{\stylesheet{\nowidctlpar\widctlpar\adjustright \cgrid \snext0 Normal;}
+{\*\cs10 \additive Default Paragraph Font;}{\s15\nowidctlpar\widctlpar\adjustright \f2\fs20\cgrid \sbasedon0 \snext15 Plain Text;}}{\*\listtable{\list\listtemplateid67698703\listsimple{\listlevel\levelnfc0\leveljc0\levelfollow0\levelstartat1\levelspace0
+\levelindent0{\leveltext\'02\'00.;}{\levelnumbers\'01;}\fbias0 \fi-360\li360\jclisttab\tx360 }{\listname ;}\listid1988510335}}{\*\listoverridetable{\listoverride\listid1988510335\listoverridecount0\ls1}}{\info
+{\title JavaCounter and SuperClock installation and use instructions}{\author Paul Lutus}{\operator Paul Lutus}{\creatim\yr1997\mo7\dy5\hr16}{\revtim\yr1997\mo7\dy5\hr16}{\version2}{\edmins0}{\nofpages8}{\nofwords1664}{\nofchars9490}{\*\company  }
+{\nofcharsws11654}{\vern71}}\margl1319\margr1319 \widowctrl\ftnbj\aenddoc\hyphcaps0\formshade\viewkind4\viewscale100\pgbrdrhead\pgbrdrfoot \fet0\sectd \linex0\endnhere\sectdefaultcl {\*\pnseclvl1\pnucrm\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl2
+\pnucltr\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl3\pndec\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl4\pnlcltr\pnstart1\pnindent720\pnhang{\pntxta )}}{\*\pnseclvl5\pndec\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl6
+\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl7\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl8\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl9\pnlcrm\pnstart1\pnindent720\pnhang
+{\pntxtb (}{\pntxta )}}\pard\plain \s15\qc\nowidctlpar\widctlpar\adjustright \f2\fs20\cgrid {\b\f0\fs32 JavaCounter and SuperClock installation and use instructions.
+\par }\pard \s15\nowidctlpar\widctlpar\adjustright {\f0\fs24 
+\par }{\i\f0\fs24 JavaCounter and SuperClock are Copyright 1997, P. Lutus - http://www.arachnoid.com.
+\par }{\f0\fs24 
+\par The standard package includes these files:
+\par 
+\par installation.doc (this file)
+\par 
+\par }{\b\f0\fs24 For JavaCounter:
+\par }{\f0\fs24 
+\par counter.class
+\par segNums.class
+\par jcount.cgi
+\par 
+\par }{\b\f0\fs24 For SuperClock:
+\par }{\f0\fs24 
+\par clock.class
+\par complxnum.class
+\par clockframe.class
+\par 
+\par }\pard \s15\qc\nowidctlpar\widctlpar\adjustright {\b\f0\fs32 JavaCounter Installation
+\par }\pard \s15\nowidctlpar\widctlpar\adjustright {\f0\fs24 
+\par }{\f0\fs28 NOTE: This installation is not for the faint of heart. It requires knowledge of UNIX and Internet server technology.
+\par }{\f0\fs24 
+\par The JavaCounter class file (counter.class) and the perl script jcount.cgi should be placed in a separate directory (if possible). Let's say for this example that we have named our directory "counter" (it can be given any name).
+\par 
+\par }{\b\i\f0\fs24 Simple Installation (relatively speaking)
+\par }{\f0\fs24 
+\par Place the three counter files (counter.class, segNums.class, jcount.cgi) in the counter directory you have created. In the simple installation, you don\rquote 
+t have to acquire graphic files for digits. Instead, you can use text mode or the built-in character generator for a digital-clock display style. 
+\par 
+\par If you plan to use the counter features of JavaCounter, create a single subdirectory to your counter directory. Name this subdirectory \ldblquote data.\rdblquote  Now skip ahead to the \ldblquote operation\rdblquote  instructions.
+\par 
+\par }{\b\i\f0\fs24 Advanced Installation}{\f0\fs24 
+\par 
+\par Make two subdirectories to your counter directory - "digits" and "data."
+\par 
+\par The data directory will contain the automatically created counter files, one for each file and/or user.
+\par 
+\par The digits directory will contain the character sets in subdirectories with letters of the alphabet for names.
+\par 
+\par NOTE: The digit files are optional -- you can use the counter's text mode or internally generated digits instead. The setup is much simpler. }{\i\f0\fs24 More on this choice below.}{\f0\fs24 
+\par 
+\par But I digress. Browse the Web and acquire some character sets. Character sets with numbers 0-9 are OK for hit counting, but for clock displays you need to have colon, am and pm characters.
+\par 
+\par Most character sets will require unZIPping and renaming for use with JavaCounter. Create a subdirectory under the "digits" d
+irectory for each character set, make the name a single letter of the alphabet, and make the letter uppercase (an exception to the general rule that directory and file names should be in lowercase on UNIX server systems).
+\par 
+\par Rename the digit files and give them these names: "zero.gif", "one.gif" through "nine.gif", and "colon.gif", "am.gif", and "pm.gif" if your character set has these clock-display characters.
+\par 
+\par Or, if you are lazy (as I am) and you are downloading a bunch of different sets, use the following
+ batch file (Windows/DOS) to automate the process. This batch file assumes that the file's first character is the digit it represents (this is true for the sets at DigitMania - www.digitmania.holowww.com):
+\par 
+\par }{@echo off
+\par if not exist 0*.gif goto error
+\par rename p*.gif pm.gif
+\par rename a*.gif am.gif
+\par rename c*.gif colon.gif
+\par rename 0*.gif zero.gif
+\par rename 1*.gif one.gif
+\par rename 2*.gif two.gif
+\par rename 3*.gif three.gif
+\par rename 4*.gif four.gif
+\par rename 5*.gif five.gif
+\par rename 6*.gif six.gif
+\par rename 7*.gif seven.gif
+\par rename 8*.gif eight.gif
+\par rename 9*.gif nine.gif
+\par goto end
+\par :error
+\par echo no .GIF digit files found.
+\par :end
+\par }{\f0\fs24 
+\par Just copy this block of text into a new file and save it as (for example) "renamegif.bat." Run it in the directory where the digits are located.
+\par 
+\par At this stage we should have created a counter directory, placed the files counter.class and jcount.cgi in it, created two subdirectories "data" and "digits" and placed one or more character sets in lettered subdirectories under "digits."
+\par 
+\par }{\b\i\f0\fs24 Operation
+\par }{\f0\fs24 
+\par Now we can test the counter. Upload the entire "counter" directory tree to your Web server and put it in a convenient location. Make sure that the Perl script "jcount.cgi" correctly identifies the location of the system's Perl interpreter.
+\par 
+\par In your test page, make an HTML tag that looks like this:
+\par 
+\par }{\b\i\f0\fs24\ul Example 1: Simple clock
+\par }{\f0\fs24 
+\par }{<applet
+\par codebase=(relative path to "counter" directory. See below) 
+\par code=counter.class
+\par name=counter
+\par width=96
+\par height=21>
+\par <param name=\rdblquote clock\rdblquote  value=\rdblquote ampm\rdblquote >
+\par </applet>
+\par }{\f0\fs24 
+\par There are many options listed below for clock displays.
+\par 
+\par }{\b\i\f0\fs24\ul Example 2: Simple Counter
+\par }{\f0\fs24 
+\par }{<applet
+\par codebase=(relative path to "counter" directory. See below) 
+\par code=counter.class
+\par name=counter
+\par width=96
+\par height=21>
+\par <param name="counter" value="counter_file_name">
+\par <param name="style" value="a">
+\par </applet>
+\par }{\f0\fs24 
+\par The "width" and "height" values should be changed, depending on the size of your characters and the number of digits on display.
+\par 
+\par The \ldblquote codepage\rdblquote  tag is not necessary if the calling page is located in the same directory as the class files.
+\par 
+\par The "style" value is the nam
+e of the letter subdirectory where the desired character set is located. The counter file name will be created in the "data" subdirectory if it does not exist, and this file will contain the current count. If you decide not to use graphic digits, simply l
+eave off the \ldblquote style\rdblquote  tag, and JavaCounter will revert to using its own internal character generator.
+\par 
+\par When JavaCounter is used as a page counter, a subdirectory named \ldblquote data\rdblquote  must exist for the counter files.
+\par 
+\par There are a number of additional option parameters:
+\par 
+\par }\pard \s15\qc\nowidctlpar\widctlpar\adjustright {\b\f0\fs28 All modes
+\par }\pard \s15\nowidctlpar\widctlpar\adjustright {\f0\fs24 
+\par }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx9708\pard \s15\qc\nowidctlpar\widctlpar\intbl\adjustright {\b\f0\fs24 Parameter (use lowercase)\cell Default setting\cell Meaning\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\b \row }\trowd 
+\trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx9708\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24  Minsize\cell 6\cell Minimum size of digital display, pads with zeros to set this size.\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Oneclick\cell Message\cell Message visitors see when they click the counter once.\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Twoclicks\cell Destination\cell URL of destination to take the visitor to when he clicks twice.\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Clock\cell Undefined\cell "ampm" for 12 hour display, "24" for military style. Disables counting functions.\cell 
+}\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Timezone\cell Undefined\cell 
+Enter an hour time zone to change to that zone, otherwise local time. Range: -12 to 12.\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Count\cell 
+Undefined\cell Enter a specific count for demonstration purposes -- does not increment a counter file.\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {
+\f0\fs24 Cgiscript\cell Jcount.cgi\cell Path and name to counter cgi script.\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr
+\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb
+\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx9708\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {
+\f0\fs24 Bgcolor\cell #000000\cell Background color for counter applet\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\adjustright \f2\fs20\cgrid {\f0\fs24 
+\par }\pard \s15\qc\nowidctlpar\widctlpar\adjustright {\b\f0\fs28 Text Mode
+\par }\pard \s15\nowidctlpar\widctlpar\adjustright {\f0\fs24 
+\par }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx9708\pard \s15\qc\nowidctlpar\widctlpar\intbl\adjustright {\b\f0\fs24 Parameter (use lowercase)\cell Default setting\cell Meaning\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\b \row }\trowd 
+\trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx9708\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Textmode\cell False\cell if true, chooses text-generated numbers (very simple, no graphic digits required)\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Fontcolor\cell #ff0000\cell Font color for text mode \cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright 
+\cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Fontname\cell Courier\cell One of Courier, TimesRoman, Helvetica, Dialog, DialogInput. Must be entered in mixed case as shown here.\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Fontsize\cell 20\cell Font size for text mode\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row 
+}\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Fontmargin\cell 5\cell Internal margin for font display\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain 
+\s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Fontbold\cell False\cell Use }{\b\f0\fs24 bold}{\f0\fs24  style of chosen font\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain 
+\s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Fontitalic\cell False\cell Use }{\i\f0\fs24 italic}{\f0\fs24  style of chosen font\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain 
+\s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Shadowoffset\cell 0\cell Offset in pixels for shadow behind text. If 0, no shadow is drawn.\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain 
+\s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Shadowcolor\cell #000000\cell Black\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 
+\trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl
+\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx9708\pard\plain 
+\s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 \cell \cell \cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\adjustright \f2\fs20\cgrid {\f0\fs24 
+\par 
+\par }\pard \s15\qc\nowidctlpar\widctlpar\adjustright {\b\f0\fs28 Internal Digits Mode
+\par }\pard \s15\nowidctlpar\widctlpar\adjustright {\f0\fs24 
+\par }{\i\f0\fs24 To use this mode, simply do not define a style specification (style="letter") and don't turn on text mode (above). The digits are internally generated digital clock-style numbers that save download time over using graphics for this purpose.
+
+\par }{\f0\fs24 
+\par }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx9708\pard \s15\qc\nowidctlpar\widctlpar\intbl\adjustright {\b\f0\fs24 Parameter (use lowercase)\cell Default setting\cell Meaning\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\b \row }\trowd 
+\trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx9708\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Digitscale\cell 1\cell at scale 1, the internal digits are 16 x 21 pixels. An integer value is required.\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Fancy\cell True\cell fancy digits have more shading and look very much like a digital clock.\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Fontcolor\cell #ff0000\cell font color for internal digits mode.\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 
+\clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx3164\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx6436\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl
+\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx9708\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Hicolor\cell Undefined\cell this choice gives you more control of the default "fancy" mode 
+\endash  it is the color of the brightest parts of the digits. If this option is not set, an automatic highlight computation is performed, based on the "fontcolor" choice.\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row 
+}\pard\plain \s15\nowidctlpar\widctlpar\adjustright \f2\fs20\cgrid {\f0\fs24 
+\par 
+\par Experiment with these options. The "oneclick" and "twoclicks" options are particularly interesting, because the message "oneclick" provides appears o
+n the browser's status line, and the visitor is taken to the "twoclicks" destination URL when he clicks twice.
+\par 
+\par }{\b\i\f0\fs24\ul Troubleshooting the Counter Perl Script
+\par }{\f0\fs24 
+\par I have gotten a LOT of e-mail from people having trouble making the counter work. So here is a brief list of requirements.
+\par 
+\par The Perl counter script requires many kinds of server resources, and must be run on a Web server that is CGI-enabled. Beyond this, installation requires that many conditions be met, including, but not limited to:
+\par 
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 1.\tab}}\pard\plain \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright \cgrid {You must place the CG
+I file in the correct directory, 
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 2.\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright {
+You must mark it as world-accessible and world-executable,
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 3.\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright {
+There must be a working Perl interpreter in the system,
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 4.\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright {
+The location of the Perl interpreter must correspond to the first line of the CGI script, or
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 5.\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright {The first line
+ of the script must be edited to reflect the actual location of the Perl interpreter,
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 6.\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright {
+The counter system can only work on a server machine, not on your home machine unless you have a server and a Perl interpreter running,
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 7.\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright {Your ISP must allow CGI,
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 8.\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright {The direc
+tory in which the CGI script appears must be CGI-enabled,
+\par {\pntext\pard\plain\cgrid \hich\af0\dbch\af0\loch\f0 9.\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls1\adjustright {
+The counter data directory must be read-write world-accessible.
+\par }\pard\plain \s15\nowidctlpar\widctlpar\adjustright \f2\fs20\cgrid {\f0\fs24 
+\par Most of these requirements can be met only if you have a reasonable knowledge of UNIX and your ISP allows you to directly access your
+ site directory, create directories and so forth. There are other, less likely things that can go wrong, but this list contains the most frequent problem areas.
+\par 
+\par Because of the number of possible server configurations, and because of the number of possible user skill levels, I cannot provide individual assistance installing the counter.
+\par }\pard \s15\qc\nowidctlpar\widctlpar\adjustright {\f0\fs24 
+\par \page }{\b\f0\fs32 SuperClock Installation
+\par }\pard \s15\nowidctlpar\widctlpar\adjustright {\f0\fs24 
+\par SuperClock is easier to install and use than JavaCounter, because (1) it is self-contained, requiring no character sets, and (2) it doesn't require the cooperation of a Perl script.
+\par 
+\par Simply place the three SuperClock class files (clock.class, complxnum.class, clockframe.class) in any convenient location and make your "codebase" value point to that location. Here is an example.
+\par 
+\par Let's say you create a subdirectory called "clock" and install the clock files there. Most of your pages are located in the main directory "above" this subdirectory. You would create an applet tag like this:
+\par 
+\par }{<applet
+\par codebase=clock
+\par     code=clock.class
+\par     name=clock
+\par     width=200
+\par     height=200 >
+\par <param name="timezone" value="0">
+\par <param name="bcolor" value="#c0c0ff">
+\par <param name="shadowoffset" value="12">
+\par </applet>
+\par }{\f0\fs24 
+\par In this example, I have included three optional parameter tags, although none are required to run the clock in i
+ts default mode. The "timezone" parameter is set to 0, meaning GMT (London time). You may enter any timezone hour you require, including fractional hours for those places that require them (example: 6.5).
+\par 
+\par Here are all the options for SuperClock:
+\par 
+\par }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx2970\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx5130\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx9450\pard \s15\nowidctlpar\widctlpar\intbl\adjustright {\b\f0\fs24 Parameter (use lowercase)}{\f0\fs24 \cell }\pard \s15\qc\nowidctlpar\widctlpar\intbl\adjustright {\b\f0\fs24 Default setting\cell Meaning\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 
+\clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx2970\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx5130\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl
+\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx9450\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 TimeZone\cell System\cell Sets special time zone: -12 to 12 hours inc. half-hours\cell 
+}\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 ShadowColor\cell Black\cell Sets color of shadow behind objects\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 BColor\cell White\cell Sets color of background\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {
+\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 SmallMarkColor\cell Red\cell Sets color of small dial marks\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain 
+\s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 BigMarkColor\cell Blue\cell Sets color of big dial marks\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain 
+\s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 HourColor\cell #204020\cell The color of the hour hand\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright 
+\f2\fs20\cgrid {\f0\fs24 MinuteColor\cell #4040ff\cell The color of the minute hand\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 SecondColor
+\cell Red\cell The color of the second hand\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 ShadowOffset\cell 8\cell 
+Relative shadow offset units (changes with clock size)\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 DigitalTime\cell True\cell 
+Show digital time display at bottom of analog display\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 DigitColor\cell Black\cell 
+The color of the optional digital display\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 DigitBColor\cell #e0e0e0\cell 
+Background color for digital time display area\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Ampm\cell True\cell 
+If false show 24 hour digital time display\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 FontSize\cell 12\cell Font size for digital display\cell 
+}\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 FontName\cell TimesRoman\cell Font name for digital display\cell }\pard\plain 
+\nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Noclicks\cell Message\cell message for no clicks\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {
+\row }\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Oneclick\cell Message\cell message for one click\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\trowd \trgaph108\trleft-108\trbrdrt
+\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx2970
+\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx5130\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx9450
+\pard\plain \s15\nowidctlpar\widctlpar\intbl\adjustright \f2\fs20\cgrid {\f0\fs24 Twoclicks\cell URL\cell destination site for two clicks\cell }\pard\plain \nowidctlpar\widctlpar\intbl\adjustright \cgrid {\row }\pard\plain 
+\s15\nowidctlpar\widctlpar\adjustright \f2\fs20\cgrid {\f0\fs24 
+\par 
+\par Notice that, unlike JavaCounter, you may enter common colors by name, or any color by using the HTML color tag convention.
+\par 
+\par If you change Superclock's size with the applet tag width and height specifications, the entire clock display will scale up or down accordingly.
+\par 
+\par 
+\par }}

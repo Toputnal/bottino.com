@@ -1,0 +1,67 @@
+<?php
+
+class MessageLocaleLang extends HordeLocaleLang {
+   
+   function MessageLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+
+   function message_status ($current_mbox, $msg_index, $num) {
+      return "$current_mbox: $msg_index z $num";
+   }
+   
+   function back_to ($current_mbox) {
+      return "Zpìt na $current_mbox";
+   }
+
+   function success2 ($current_mbox, $targetMbox, $action, $num, $plural = false) {
+      global $lang;
+      
+      if ($plural) $messages = 'zpráv';
+      else $messages = 'zpráva';
+      
+      $action_text = $lang->$action;
+      return "Schránka: $current_mbox: $action_text $num $messages do $targetMbox";
+   }
+
+}
+
+
+$lang = new MessageLocaleLang();
+$lang->imp->selected_messages = 'tuto zprávu do:';
+require("./locale/cs/openwin.lang");
+
+$lang->move_link = 'Pøesunout';
+$lang->copy_link = 'Zkopírovat';
+$lang->moved = 'pøesunuto';
+$lang->copied = 'zkopírováno';
+
+$lang->attachment = 'pøíloha';
+$lang->source = '(tìlo)';
+$lang->no_subject = '[Nevyplnìný pøedmìt]';
+
+$lang->date = 'Datum';
+$lang->to = 'Komu';
+$lang->from = 'Od';
+$lang->cc = 'Kopie';
+$lang->replyto = 'Odpovìdìt';
+$lang->subject = 'Pøedmìt';
+$lang->parts = 'Èásti';
+
+$lang->prev = 'Pøedchozí';
+$lang->next = 'Dal¹í';
+$lang->delete = 'Smazat';
+$lang->reply = 'Odpovìdìt';
+$lang->replyall = 'Odpovìdìt v¹em';
+$lang->forward = 'Pøeposlat';
+$lang->bounce = 'Pøeposlat (bez úprav)';
+$lang->saveas = 'Ulo¾it jako';
+$lang->compose = 'Vytvoøit zprávu';
+$lang->add_to_contacts = 'Pøidat do kontaktù';
+
+$lang->delete_error = '<tr><th colspan=2>Chyba; Va¹e zpráva nebyla smazána.</td></tr>';
+
+$lang->copy_error = '<B>Zkopírování se nezdaøilo.</B>';
+$lang->move_error = '<B>Pøesunu se nezdaøil.</B>';
+
+?>

@@ -1,0 +1,10 @@
+<?php
+
+$lang = new HordeLocaleLang;
+require('./config/lang.php3');
+
+$lang->spelling_title = 'Erreurs d\'orthographe possibles';
+$lang->select_lang_for_ispell = 'Langue';
+
+$lang->no_errors = 'Aucune erreur d\'orthographe n\'a été trouvée.';
+?>

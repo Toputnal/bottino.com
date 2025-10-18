@@ -1,0 +1,132 @@
+class HordeDefaults {
+
+    /* URL Configuraton */
+    var $graphics_url;                    /* horde specfic graphics */
+    var $horde_root_url;                  /* horde base url */
+    var $root_url;
+    var $faq_url;                         /* faq url */
+    
+    /* general configuration items */
+    var $horde_include_dir;               /* Where Horde gets its templates */
+    var $language;                        /* The language to use if there is no other default */
+    var $secure;                          /* Use SSL for cookies if it is a secure connection  */    
+    var $error_level;                     /* level of error_reporting()  */
+    var $max_execution_time;              /* number to set exec time to for long operations */
+    var $cache_pages;
+    
+    /* Session handling */
+    var $session_enabled; 
+    var $session_timeout;
+    var $body;
+    
+    /* Various background colors and such : */
+    var $dark_bg;
+    var $light_bg;
+    var $text_bg;
+    var $item_bg;
+    var $nav_bg;
+    var $text_on_dark;
+    var $text_on_light;
+    var $font;
+    var $logo;
+    var $logo_url;
+    var $local_site_logo;               
+    var $local_site_logo_url;               
+
+    /* Signup and Problem Reporting stuff */
+    var $signup;                          /* Whether new signups are allowed or not */
+    var $signup_email;                    /* Who receives new signup requests */
+    var $problem_reporting;               /* Whether problem reporting is on or not */
+    var $problem_email;                   /* Who receives problem reports */
+    var $append_header;                   /* Whether to append headers to the messages or not */
+    var $append_trailer;                  /* Whether to append footers to the messages or not */
+
+    /* Database configuration */
+    var $use_db = false;
+
+    var $db_type;
+    var $db_user_name;
+    var $db_password;
+    var $db_name;
+    var $db_server_name;
+    var $db_server_port;
+    var $db_connect_string;
+    var $db_persistent_mode;
+
+    /* And stuff for pgsql.. */
+    var $db_server_options;
+    var $db_server_tty;
+
+
+    /* Version 2 Database goodies */
+    var $v2_database;
+    
+    /* Module specific things, they will be moving soon */
+    var $have_imp = true;
+    var $imp_root = './imp';
+    var $have_troll = false;
+    var $troll_root = './troll';
+    var $have_nag = false;
+    var $nag_root = './nag';
+    var $have_turba = false;
+    var $turba_root = './turba';
+    var $have_skattek = false;
+    var $skattek_root = './skattek';
+    var $return_link = true;
+
+    Function HordeDefaults() {
+
+	/* URL configuration */
+        $this->horde_root_url     = '/horde';
+        $this->root_url           = '/horde';
+        $this->graphics_url       = '/horde/graphics';
+        $this->faq_url            = 'http://horde.org/faq/';
+
+	/* General configuration items */
+	$this->horde_include_dir  = "./templates";
+	$this->secure             = true;
+	$this->error_level        = 15;
+	$this->max_execution_time = 0;
+	$this->language           = 'en';
+	$this->cache_pages        = false;
+	
+	/* Session handling */
+	$this->session_enabled	  = false;
+	$this->session_timeout	  = 300;
+
+	/* Signup and Problem Reporting stuff */
+	$this->signup             = false;
+	$this->signup_email       = 'webmaster@localhost';
+	$this->problem            = true;
+	$this->problem_email      = 'webmaster@localhost';
+	$this->append_header      = true;
+	$this->append_footer      = true;
+	
+	/* HTML theme stuff */
+	$this->body               = new HtmlDocument;
+	$this->light_theme        = new HtmlDocument;
+	$this->dark_theme         = new HtmlDocument;
+	$this->dark_bg            = '';
+	$this->text_on_dark       = '';
+	$this->text_on_dark       = new HtmlFont;
+	$this->text_on_light      = new HtmlFont; 
+	$this->font               = new HtmlFont;
+        $this->logo                = false;
+        $this->logo_url            = '';      
+        $this->local_site_logo     = false;
+        $this->local_site_logo_url = '';
+
+   /* Init database config */
+   $this->db_type           = '';
+   $this->db_user_name      = '';
+   $this->db_password       = '';
+   $this->db_name           = '';
+   $this->db_server_name     = '';
+   $this->db_server_port     = '';
+   $this->db_connect_string  = '';
+   $this->db_persistent_mode = '';
+
+   $this->v2_database       = false;
+
+   }
+}

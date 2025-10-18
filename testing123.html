@@ -1,0 +1,70 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+
+<HTML>
+
+<HEAD>
+<TITLE>(Type a title for your page here)</TITLE>
+<META NAME="GENERATOR" CONTENT="Arachnophilia 3.4">
+<META NAME="FORMATTER" CONTENT="Arachnophilia 3.4">
+</HEAD>
+
+<BODY BACKGROUND="" BGCOLOR="#000000" TEXT="#ffffff" LINK="#0000ff" VLINK="#ff00ff" ALINK="#ff0000">
+
+<SCRIPT LANGUAGE="JavaScript">
+
+   { but1_on = new Image(40,25); but1_on.src = "testing/homeg.jpg";
+   but1_off = new Image(40,25); but1_off.src = "testing/homeb.jpg";
+   }
+
+   { but2_on = new Image(40,43); but2_on.src = "images/gbook2.gif";
+   but2_off = new Image(40,43); but2_off.src = "images/gbook1.gif";
+   }
+
+
+   { but3_on = new Image(33,43); but3_on.src = "testing/jimmail2.jpg";
+   but3_off = new Image(33,43); but3_off.src = "testing/jimmail1.jpg";
+   }
+
+   function SwitchGif(imgDocID,ImgObjName)
+   {if (navigator.appName== "Netscape" && parseInt(navigator.appVersion) >= 3)
+   document.images[imgDocID].src = eval(ImgObjName + ".src")
+   else if (navigator.appName != "Netscape" &&
+   parseInt(navigator.appVersion) >= 4) 
+   document.images[imgDocID].src = eval(ImgObjName + ".src")
+   } 
+   </script>
+
+</HEAD>
+
+<BODY BACKGROUND="" BGCOLOR="#000000" TEXT="#ffffff" LINK="#000000" VLINK="#000000" ALINK="#000000">
+<center>
+<A HREF="http://www.bottino.com/home.html" onMouseOver="SwitchGif('doc_but1','but1_on');
+  window.status='Return to the Bottino Home Page'; 
+  return true;" onMouseOut="SwitchGif('doc_but1','but1_off');
+  window.status=' ' ; return true;" TARGET="top">
+  <IMG SRC="testing/homeb.jpg" WIDTH=40 HEIGHT=25
+  BORDER=0  ALT="Bottino Home Page" NAME="doc_but1">
+</A>
+<A HREF="http://www.bottino.com/links"  TARGET="_top">
+  <IMG SRC="/jpg/lavalamp2.gif" WIDTH=50 HEIGHT=120  BORDER=0  ALT="J. Bottino's Funky Links on All Subjects">
+</A>
+<A HREF="http://www.bottino.com/links/engsh.htm" onMouseOver="SwitchGif('doc_but2','but2_on');
+  window.status='The Bottino English Page'; 
+  return true;" onMouseOut="SwitchGif('doc_but2','but2_off');
+  window.status=' ' ; return true;" TARGET="top">
+  <IMG SRC="images/gbook1.gif" WIDTH=40 HEIGHT=43
+  BORDER=0  ALT="Bottino's English Page" NAME="doc_but2">
+</A>
+<A HREF="http://www.bottino.com/email.html" onMouseOver="SwitchGif('doc_but3','but3_on');
+  window.status='Who is Who at Bottino.com???'; 
+  return true;" onMouseOut="SwitchGif('doc_but3','but3_off');
+  window.status=' ' ; return true;" TARGET="top">
+  <IMG SRC="testing/jimmail1.jpg" WIDTH=33 HEIGHT=43
+  BORDER=0  ALT="Contact Us" NAME="doc_but3">
+</A>
+</center>
+
+
+</BODY>
+
+</HTML>

@@ -1,0 +1,14 @@
+function imp_add_address ($address, $nickname, $fullname, $user, $server) {
+   global $default;
+   
+   /* post: adds $address, $nickname, $fullname to the addressbook for $user@$server
+    returns true on success and false on failure
+    */
+   
+  if (!($db = imp_open_pg_db())) { return false; }
+  if (!($result = pg_Exec($db, "delete from $default->db_address_table where username='$user@$server' and address='$address'"))) { return true; }
+   if (!($result = pg_exec($db, "insert into $default->db_address_table (username, address, nickname, fullname) values ('$user@$server', '$address', '$nickname', '$fullname')"))) { return false; }
+   pg_exec($db, "COMMIT");
+      
+   return true;
+}

@@ -1,0 +1,81 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+/* plain strings */
+
+$lang->error_delete_address = '<tr><th>Произошла ошибка - запись не была удалена из Вашей адресной книги.</th></tr>';
+$lang->error_address_chars = '<tr><th>Вы использовали недопустимый символ в адресе электронной почты, запись была введена без него. Отредактируйте ее, если Вы не удовлетворены результатом.</th></tr>';
+$lang->error_nickname_chars = '<tr><th>Вы использовали недопустимый символ в мнемоническом имени, запись была введена без него. Отредактируйте ее, если Вы не удовлетворены результатом.</th></tr>';
+$lang->error_fullname_chars = '<tr><th>Вы использовали недопустимый символ в полном имени, запись была введена без него. Отредактируйте ее, если Вы не удовлетворены результатом.</th></tr>';
+$lang->error_create_address = '<tr><th>Произошла ошибка - запись не была создана.</th></tr>';
+$lang->error_update_address = '<tr><th>Произошла ошибка - запись не была изменена.</th></tr>';
+
+$lang->addressbook_title = 'Адресная книга';
+$lang->address_string = 'Адрес';
+$lang->nickname_string = 'Мнемоническое имя';
+$lang->fullname_string = 'Полное имя';
+$lang->new_address_string = 'Новый адрес';
+$lang->new_nickname_string = 'Новое мнемоническое имя';
+$lang->new_fullname_string = 'Новое полное имя';
+$lang->delete_string = 'Удалить';
+$lang->change_string = 'Изменить этот адрес';
+
+$lang->insert_into_to = ' Вставить в поле Получатель: ';
+$lang->insert_into_cc = ' Вставить в поле Копия: ';
+$lang->insert_into_bcc = ' Вставить в поле Скрытая копия: ';
+$lang->close_window = ' Закрыть окно ';
+$lang->before_search = ' Результаты LDAP поиска будут указаны здесь.';
+
+$lang->action_add_address = 'Добавить запись в Вашу адресную книгу';
+$lang->action_update_address = 'Изменить адрес в Вашей адресной книге';
+$lang->action_delete_address = 'Удалить адрес из Вашей адресной книги';
+$lang->action_insert_address = 'Вставить запись в ваше окно Создания сообщения';
+
+$lang->button_add_address = 'Добавить этот адрес';
+$lang->button_update_address = 'Изменить эту запись';
+$lang->button_delete_address = 'Удалить эту запись';
+$lang->button_insert_address = 'Добавить эту запись';
+
+$lang->alert_no_compose = 'Пожалуйста, обратите внимание, что Вы можете использовать функицию Вставить, только когда Вы вызывате Адресную книгу из окна Создания сообщения.';
+
+$lang->no_ldap_server = 'Не было определено сервера LDAP.';
+$lang->no_ldap_connection = 'Не могу установить соединение с сервером LDAP.';
+$lang->no_ldap_bind = 'Не могу найти LDAP сервер.';
+
+$lang->too_many_results = 'Извините, слишком много результатов. Пожалуйста, попробуйте сузить диапазон поиска.';
+
+$lang->ldap_add = ' Добавить ';
+$lang->ldap_clear = ' Очистить ';
+$lang->ldap_insertaddr = ' Ввести в Адресную книгу ';
+
+$lang->ldap_no_results = 'Подходящих записей не найдено.';
+
+$lang->search = 'Поиск в директории ';
+$lang->directory = '';
+$lang->where = 'где';
+$lang->uid = 'UID';
+$lang->mail = 'Адрес электронной почты';
+$lang->sn = 'Фамилия';
+$lang->givenname = 'Имя';
+$lang->ou = 'Организация';
+$lang->cn = 'Имя пользователя';
+$lang->begins = 'начинается с';
+$lang->contains = 'содержит';
+$lang->ends = 'заканчивается на';
+$lang->is_strict = 'является (строгий поиск)';
+$lang->is = 'является';
+$lang->sounds = 'звучит как';
+$lang->submit_button = ' Начать поиск ';
+
+$lang->add_contact = ' Добавить запись ';
+$lang->del_contact = ' Удалить запись ';
+$lang->update_contact = ' Изменить запись ';
+$lang->contacts = 'Адресная книга';
+$lang->ldapsearch = 'LDAP поиск';
+$lang->ldapresults = 'Результаты поиска';
+$lang->select = 'Выбор: ';
+$lang->add_to_contacts = 'Добавить в адресную книгу';
+$lang->submit = 'Приступить' ;
+
+?>

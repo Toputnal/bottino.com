@@ -1,0 +1,41 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->delete_folder_error = '<b>Chyba</b>: schránka nebyla smazána';
+$lang->unsub_folder_error = '<b>Chyba</b>: schránka nebyla odhlá¹ena';
+$lang->create_folder_error = '<b>Chyba</b>: nová schránka nebyla vytvoøena';
+$lang->subscribe_folder_error = '<b>Chyba</b>: schránka nebyla pøihlá¹ena';
+$lang->rename_folder_error = '<b>Chyba</b>: schránka nebyla pøejmenována';
+$lang->none_selected = '<b>Chyba</b>: ¾ádná schránka nebyla vybrána';
+
+$lang->folders_title = 'Po¹tovní schránky';
+$lang->confirm_delete = 'Smazání schránky vyma¾e v¹echny zprávy v ní ulo¾ené.\n Jste si opravdu jist?';
+
+$lang->subscribe_label = 'Pøihlásit se k této schránce';
+$lang->rename_label = 'Pøejmenovat schránku';
+$lang->delete_label = 'Smazat schránku';
+$lang->create_label = 'Vytvoøit novou schránku';
+$lang->unsub_label = 'Odhlásit se od této schránky.';
+
+$lang->available = 'Available folders:';
+$lang->selected = 'Selected folders:';
+$lang->add_caption = "Add folder";
+$lang->remove_caption = "Remove folder";
+
+$lang->unsub = 'Odebrat';
+$lang->subscribe = 'Pøidat';
+$lang->rename = 'Pøejmenovat';
+$lang->renameTo = 'Na';
+$lang->delete = 'Smazat';
+$lang->create = 'Vytvoøit';
+
+$lang->unsub_button = ' Odebrat tuto schránku ';
+$lang->subscribe_button = ' Pøidat tuto schránku ';
+$lang->rename_button = ' Pøejmenovat tuto schránku ';
+$lang->delete_button = ' Smazat tuto schránku';
+$lang->create_button = ' Vytvoøit tuto schránku ';
+
+// musí zaèínat alespoò pìti (5) pomlèkami (-)
+$lang->select_spacer = '------------------------------';
+?>

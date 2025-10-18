@@ -1,0 +1,41 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->delete_folder_error = '<tr><th colspan=5>Si &egrave; verificato un errore; la cartella non &egrave; stata cancellata.</th></tr>';
+$lang->unsub_folder_error = '<tr><th colspan=5>Si &egrave; verificato un errore; la cartella non &egrave; stata rilasciata.</th></tr>';
+$lang->create_folder_error = '<tr><th colspan=5>Si &egrave; verificato un errore; la nuova cartella non &egrave; stata creata.</th></tr>';
+$lang->subscribe_folder_error = '<tr><th colspan=5>Si &egrave; verificato un errore; la cartella non &egrave; stata sottoscritta.</th></tr>';
+$lang->rename_folder_error = '<tr><th colspan=5>Si &egrave; verificato un errore; la cartella non &egrave; stata rinominata.</th></tr>';
+$lang->none_selected = '<tr><th colspan=5>Si &egrave; verificato un errore; non hai selezionato alcuna cartella.</th></tr>';
+
+$lang->folders_title = 'Cartelle';
+$lang->confirm_delete = 'Eliminando una cartella tutti i messaggi in essa contenuti saranno cancellati.\nSei sicuro di voler procedere?';
+
+$lang->subscribe_label = 'Sottoscrivi una cartella';
+$lang->rename_label = 'Rinomina una cartella';
+$lang->delete_label = 'Elimina una cartella';
+$lang->create_label = 'Crea una nuova cartella';
+$lang->unsub_label = 'Rilascia una cartella';
+
+$lang->available = 'Cartelle disponibili:';
+$lang->selected = 'Cartelle selezionate:';
+$lang->add_caption = "Aggiungi una cartella";
+$lang->remove_caption = "Elimina una cartella";
+
+$lang->unsub = 'Rilascia';
+$lang->subscribe = 'Sottoscrivi';
+$lang->rename = 'Nome originale:';
+$lang->renameTo = 'Nuovo nome:';
+$lang->delete = 'Cartella:';
+$lang->create = 'Cartella:';
+
+$lang->unsub_button = ' Rilascia questa cartella ';
+$lang->subscribe_button = ' Sottoscrivi questa cartella ';
+$lang->rename_button = ' Rinomina questa cartella ';
+$lang->delete_button = ' Elimina questa cartella ';
+$lang->create_button = ' Crea questa cartella ';
+
+// must start with at least five (5) hyphens (-)
+$lang->select_spacer = '------------------------------';
+?>

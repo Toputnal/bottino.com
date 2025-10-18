@@ -1,0 +1,2 @@
+/* Init the HordeHelp Object : */
+$help          = new HordeHelp;

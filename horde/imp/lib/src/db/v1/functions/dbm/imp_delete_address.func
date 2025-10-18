@@ -1,0 +1,12 @@
+function imp_delete_address ($address, $user, $server) {
+  global $default;
+  $databasename = $default->db_address_table . $user;
+  $dbm = dbmopen( $databasename, "w");
+  if ( !$dbm) {
+    dbmclose( $dbm);
+    return false;
+  }
+  dbmdelete( $dbm, $address);
+  dbmclose( $dbm);
+  return true;
+}

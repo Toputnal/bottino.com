@@ -1,0 +1,13 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->newuser_title = 'IMP - dokumentace pro nové u¾ivatele';
+$lang->intro_title = 'Úvod do WWW rozhraní';
+
+$lang->header_intro = 'Pøedstavení';
+$lang->header_start = 'Zaèínáme';
+$lang->header_entro = 'Závìr';
+$lang->intro_return = 'Návrat k pøihla¹ovací obrazovce';
+
+?>

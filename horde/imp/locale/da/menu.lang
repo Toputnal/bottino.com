@@ -1,0 +1,22 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./locale/en/openwin.lang');
+
+$lang->login_again = 'Log venligst på igen';
+$lang->contacts = 'Kontakter';
+$lang->login = 'Login';
+$lang->check_inbox = 'Check indbakke';
+$lang->compose = 'Ny email';
+$lang->folders = 'Mapper';
+$lang->manage_files = 'Styre filer';
+$lang->prefs = 'Foretrukne';
+$lang->view_log = 'Se på log';
+$lang->logout = 'Log ud';
+$lang->faq = 'FAQ';
+$lang->ldap_search = 'LDAP søgning';
+$lang->problem = 'Problem?';
+$lang->signup = 'Tilmelde';
+$lang->horde = 'Horde';
+
+?>

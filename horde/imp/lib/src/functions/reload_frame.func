@@ -1,0 +1,10 @@
+/* reload the specified frame */
+function imp_reload_frame ($frame = '', $page = '') {
+   echo "<script language=\"JavaScript\">\n";
+   echo "<!-- Reload $frame to $page\n";
+   echo "if (parent.$frame) {\n";
+   echo "parent.$frame.location=\"$page\";\n";
+   echo "}\n";
+   echo "//-->\n";
+   echo "</script>\n";
+}

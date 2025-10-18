@@ -1,0 +1,34 @@
+<?php
+
+class ProblemLocaleLang extends HordeLocaleLang {
+   
+   function ProblemLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+}
+
+
+$lang = new ProblemLocaleLang();
+require('./config/lang.php3');   
+
+/* plain strings */
+
+$lang->action_send = 'Problembeschreibung einschicken';
+$lang->action_compose = 'Beschreiben Sie das Problem';
+
+$lang->date_string = 'Datum';
+$lang->from_string = 'Con';
+$lang->reply_to_string = 'Antwort-an';
+$lang->subject_string = 'Betreff';
+
+$lang->button_cancel = 'Problembeschreibung abbrechen';
+$lang->button_send = 'Problembeschreibung abschicken';
+
+$lang->alert_need_text = 'Sie m&uuml;ssen zuerst die Problembeschreibung erstellen, bevor Sie sie abschicken k&ouml;nnen.';
+
+$lang->status_send_success = 'Problembeschreibung erfolgreich abgeschickt.';
+$lang->status_error_required_field = 'Ein oder mehrere notwendige Felder sind nicht ausgef&uuml;llt.';
+$lang->status_composition = 'Problembeschreibung';
+$lang->problem_subject = '[Problembeschreibung] ';
+
+?>

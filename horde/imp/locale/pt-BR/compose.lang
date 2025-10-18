@@ -1,0 +1,80 @@
+<?php
+
+class ComposeLocaleLang extends HordeLocaleLang {
+   
+   function ComposeLocaleLang () {
+      $this->HordeLocaleLang();
+   }
+   
+   function forwarded_from ($message_source) {
+      return "----- Mensagem encaminhada por $message_source -----";
+   }
+   
+}
+
+
+$lang = new ComposeLocaleLang();
+require('./config/lang.php3');
+require("./locale/pt-BR/openwin.lang");   
+
+/* plain strings */
+
+$lang->action_send = 'Enviar Mensagem';
+$lang->action_postpone = 'Adiar Mensagem';
+$lang->action_reply = 'Responder:';
+$lang->action_reply_all = 'Responder todos:';
+$lang->action_forward = 'Encaminhar:';
+$lang->action_add_attach = 'Compondo: Anexo adicionado...';
+$lang->action_del_attach = 'Compondo: Anexo excluído...';
+$lang->action_compose = 'Compôr uma mensagem';
+$lang->action_bounce = 'Rejeitar esta mensagem';
+
+$lang->quoting_string = 'Cópia';
+$lang->date_string = 'Data';
+$lang->from_string = 'De';
+$lang->reply_to_string = 'Resposta para';
+$lang->subject_string = 'Assunto';
+$lang->to_string = 'Para';
+$lang->cc_string = 'Cc';
+$lang->bcc_string = 'Cco';
+$lang->attach_string = 'Anexo';
+$lang->attach_string_plural = 'Anexos';
+
+$lang->file_name = 'Nome do Arquivo';
+$lang->file_size = 'Tamanho do Arquivo';
+$lang->total_size = 'Tamanho Total';
+$lang->options = 'Opções';
+$lang->sign_message = 'Assinar a Mensagem Digitalmente?';
+
+$lang->button_attach = 'Anexar';
+$lang->button_cancel = 'Cancelar Mensagem';
+$lang->button_delete_attach = 'Excluir Anexo';
+$lang->button_spellcheck = 'Verificar Ortografia';
+$lang->spell_in = ' em';
+$lang->button_postpone = 'Adiar Mensagem';
+$lang->button_send = 'Enviar Mensagem';
+$lang->button_bounce = 'Rejeitar Mensagem';
+
+$lang->fwd_string = 'En:';
+$lang->forward_end_string = 'Final da mensagem encaminhada';
+
+$lang->alert_specify_file = 'Você deve informar um arquivo para ser anexado.';
+$lang->alert_select_attach_delete = 'Você deve escolher o anexo a ser excluído.';
+$lang->alert_need_text = 'Você deve ter algum texto na janela de composição para poder enviar a mensagem.';
+$lang->alert_no_signing_support = 'Assinatura só é suportada no Netscape v4.03+';
+
+$lang->sig_valid_error = "<h2><font color=red>Validação da Assinatura Falhou. </font> A Mensagem <u>NÃO</u> Foi Enviada!<h2>";
+$lang->status_bounce_success = 'Mensagem devolvida com sucesso.';
+$lang->status_send_success = 'Mensagem enviada com sucesso.';
+$lang->status_send_save_error = 'Mensagem enviada com sucesso, ERRO: não foi possível salvar em';
+$lang->status_error_fequired_field = 'Um ou mais campos obrigatórios foram deixados em branco.';
+$lang->status_postpone_error = 'Erro: Adiamento do Envio de Mensagem falhou';
+$lang->status_message_postponed = 'Envio da Mensagem Adiado';
+$lang->status_composition = 'Composição de Mensagem';
+
+$lang->contacts = 'Contatos';
+
+$lang->alert_attach_file = 'Pressione o botão Anexar para incluir este arquivo';
+$lang->alert_need_recipient = 'Você deve fornecer um destinatário.';
+
+?>

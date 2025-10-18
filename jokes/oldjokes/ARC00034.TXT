@@ -1,0 +1,190 @@
+Special Issue (#1998-30) - Topics This Issue:
+
+     1) Digest (03/30 23:03) Special Issue (#1998-29) {1}
+     2) Steven Wright Quote for March 31
+     3) joke
+     4) Internet Cleaning
+     5) Internet Cleaning
+
+----------------------------------------------------------------------
+
+
+Date: Tue, 31 Mar 1998 07:52:45 -0600
+From: cblum@cwe2.com
+Subject: Re: [CleanJokes] Digest  Special Issue  {1}
+
+Unsubscribe clean jokes.
+
+-Message Break--------------------------------------------------------
+
+Date: Tue, 31 Mar 1998 10:59:43 -0600
+From: jokemaster@bottino.com
+Subject: Steven Wright Quote for March 31
+
+
+Your random Steven Wright quote for March 31 is:
+
+          When I was a kid, I went to the store and asked the guy,
+          "Do you have any toy train schedules?"  -- Steven Wright
+
+--
+-Message Break--------------------------------------------------------
+
+Date: Tue, 31 Mar 1998 22:15:54 -0600
+From: Drew@spinward.com
+Subject: joke
+
+>Date: Tue, 31 Mar 1998 20:17:36 -0600
+>From: Russ <russ@spinward.com>
+>Organization: The Spinward Main
+>To: drew@spinward.com
+>Subject: joke
+>
+>Three blondes just died and are at the pearly gates of heaven.
+>St. Peter tells them that they can enter the gates if they can
+>answer one simple question.
+>
+>St. Peter asks the first blonde, "WHAT IS EASTER?"
+>
+>The blonde replies, "Oh, that's easy, it's the holiday in November
+>when everyone gets together, eats turkey, and are thankful..."
+>
+>"WRONG," replies St. Peter, and proceeds to ask the second blonde
+>the same question, "WHAT IS EASTER?"
+>
+>The second blonde replies, "No, Easter is the holiday in December
+>when we put up a nice tree, exchange presents, and celebrate the...
+>the birth of... of Jesus."
+>
+>St. Peter looks at the second blonde, shakes his head in disgust,
+>looks at the third blonde and asks, "WHAT IS EASTER?"
+>
+>The third blonde smiles and looks St. Pete in the eye.  "I know
+>what Easter is.  Easter is the Christian holiday that coincides
+>with the Jewish celebration of Passover. Jesus and his disciples
+>were eating at the last supper and Jesus was later deceived and
+>turned over to the Romans by one of his disciples. The Romans took
+>him to be crucified and he was stabbed in the side, made to wear a
+>crown of thorns, and was hung on a cross. He was buried in a nearby
+>cave which was sealed off by a large boulder. Every year the boulder
+>is moved aside so that Jesus can come out, and if he sees his shadow
+>there will be six more weeks of winter."
+>
+>
+
+
+-Message Break--------------------------------------------------------
+
+Date: Wed, 1 Apr 1998 09:24:40 -0600
+From: tdrafall@dhoeft.com
+Subject: Fw: Internet Cleaning
+
+
+-----Original Message-----
+From: kaneitd1 <kaneitd1@inil.com>
+To: Shane Dobson <sdobson@prairienet.com>
+Cc: Don Neff <dfduck@aol.com>; Eric Mldozik <em40oz@aol.com>; Ian Mlodzik
+<sxe@execpc.com>; Kim Pompa <kpompa@foxvalley.net>; Nicole Herbst
+<nherbst@hotmail.com>; Todd <tdrafall@dhoeft.com>
+Date: Tuesday, March 31, 1998 2:23 PM
+Subject: Internet Cleaning
+
+
+To: All Internet Users
+From: Kim Dereksen
+      Interconnected Network Maintenance staff
+      Main branch, Massachusetts Institute of Technology
+Subject:  Internet Cleaning
+PLEASE PASS THIS NOTICE TO OTHER USERS WHO MAY NOT SEE IT!
+As many of you know, each year the internet must be shut down for 24 hours
+in order to allow us to clean it.  The cleaning process, which eliminates
+dead e-mail and inactive ftp, www and gopher sites, allows
+for a better-working and faster internet. This year, the cleaning process
+will take place from 12:01 a.m.
+GMT on April 1 until 12:01 a.m. GMT on April 2.  During that 24-hour
+period, five very powerful Japanese built multi-lingual internet-crawling
+robots (Toshiba ML-2274) situated around the world will search the internet
+and delete any data that they find.
+In order to protect your valuable data from deletion we ask that you do the
+following:
+1. Disconnect all terminals and local area networks from their internet
+connections.
+2. Shut down all internet servers, or disconnect them from the internet.
+3. Disconnect all disks and hardrives from any connections to the internet.
+4. Refrain from connecting any computer to the internet in any way.
+5. Avoid placing operating microwave ovens or toaster/toaster ovens near
+your computer modem.
+6. Avoid wearing nylon (or other dielectric fiber) undergarments because of
+the possibility of electrical discharge.
+We understand the inconvenience that this may cause some internet users,
+and we apologize.  However, we are certain that any inconvenience will be
+more than made up for by the increased speed and
+efficiency of the internet, once it has been cleared of electronic flotsam
+and jetsam.
+
+We thank you for your cooperation.
+
+Kim Dereksen
+Interconnected Network Maintenance staff
+Main branch, Massachusetts Institute of Technology
+Sysops and others:  Since the last internet cleaning, the number of
+internet users has grown dramatically.  Please assist us in alerting the
+public of the upcoming internet cleaning by posting
+this message where your users will be able to read it.  Please pass this
+message on to other sysops and internet users as well.
+Thank you.;-)
+
+-Message Break--------------------------------------------------------
+
+Date: Wed, 1 Apr 1998 21:26:51 -0600
+From: jokemaster@bottino.com
+Subject: Internet Cleaning
+
+To: All Internet Users
+From: Kim Dereksen
+      Interconnected Network Maintenance staff
+      Main branch, Massachusetts Institute of Technology
+Subject:  Internet Cleaning
+PLEASE PASS THIS NOTICE TO OTHER USERS WHO MAY NOT SEE IT!
+As many of you know, each year the internet must be shut down for 24 hours
+in order to allow us to clean it.  The cleaning process, which eliminates
+dead e-mail and inactive ftp, www and gopher sites, allows
+for a better-working and faster internet. This year, the cleaning process
+will take place from 12:01 a.m.
+GMT on April 1 until 12:01 a.m. GMT on April 2.  During that 24-hour
+period, five very powerful Japanese built multi-lingual internet-crawling
+robots (Toshiba ML-2274) situated around the world will search the internet
+and delete any data that they find.
+In order to protect your valuable data from deletion we ask that you do the
+following:
+1. Disconnect all terminals and local area networks from their internet
+connections.
+2. Shut down all internet servers, or disconnect them from the internet.
+3. Disconnect all disks and hardrives from any connections to the internet.
+4. Refrain from connecting any computer to the internet in any way.
+5. Avoid placing operating microwave ovens or toaster/toaster ovens near
+your computer modem.
+6. Avoid wearing nylon (or other dielectric fiber) undergarments because of
+the possibility of electrical discharge.
+We understand the inconvenience that this may cause some internet users,
+and we apologize.  However, we are certain that any inconvenience will be
+more than made up for by the increased speed and
+efficiency of the internet, once it has been cleared of electronic flotsam
+and jetsam.
+
+We thank you for your cooperation.
+
+Kim Dereksen
+Interconnected Network Maintenance staff
+Main branch, Massachusetts Institute of Technology
+Sysops and others:  Since the last internet cleaning, the number of
+internet users has grown dramatically.  Please assist us in alerting the
+public of the upcoming internet cleaning by posting
+this message where your users will be able to read it.  Please pass this
+message on to other sysops and internet users as well.
+Thank you.;-)
+
+-Message Break--------------------------------------------------------
+End CleanJokes Digest (04/01 21:26)
+***********************************
+

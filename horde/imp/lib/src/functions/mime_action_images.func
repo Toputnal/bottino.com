@@ -1,0 +1,11 @@
+function mime_action_images( $mime ) {
+    $ret = "<table vspace=0 hspace=0 cellpadding=0 cellspacing=0 border=0><tr><td>";
+    $mime->action["action"] = "default";
+    $ret .= $mime->display();
+    if( $mime->size < 10000 && ( $mime->subtype == "gif" || $mime->subtype == "jpeg" ) ) {
+      $ret .= "</td><td>&nbsp;&nbsp;"; 
+      $ret .= "<img src=view.php3?mailbox=" . urlencode($mime->mailbox) . "&index=$mime->index&bodypart=$mime->partno&actionID=" . VIEW_ATTACH . ">";
+    }
+    $ret .= "</td></tr></table>";
+    return $ret;
+}

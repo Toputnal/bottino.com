@@ -1,0 +1,49 @@
+<?php
+
+/*
+   File: lib/db/mysql.lib.php3
+   $Author: zerodiv $
+   $Revision: 1.1 $
+   $Date: 1998/11/08 02:26:17 $
+
+   IMP : Copyright 1998 Charles J. Hagenbuch chuck@osmos.ml.org
+
+   This code is under the GNU Public License
+   See the file COPYING in this directory
+
+File Purpose:
+This file contains the database support for mysql.
+
+*/
+class HordeMysqlDb_User_ImapServer {
+   var $db_connection_handle;
+
+   /*
+   Function       : HordeMysqlDb_User_ImapServer
+   Parameters     : NONE
+   Return Values  : NONE
+   Purpose        : To instanciate a instance of the HordeMysqlDb_User_ImapServer object.
+   */
+   Function HordeMysqlDb_User_ImapServer() {
+   } /* END HordeMysqlDb_User_ImapServer() */
+
+
+   /* CascadeConnection() -   Cascades the connection handle down to 
+                              the subobjects */
+   Function CascadeConnection() {
+   } /* END CascadeConnection */
+
+   /*
+   Function       : ListAll
+   Parameters     : (HordeUser)
+   Return Values  :
+      TRUE, (Array - ImapServer)
+      FALSE, ERROR_ID
+   Purpose        : To return an array of imap servers that the user has available to them.
+   */
+   Function ListAll() {
+   } /* END ListAll() */
+
+}
+
+?>

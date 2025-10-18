@@ -1,0 +1,4 @@
+/* ignore IMAP subscription settings and get an old-style list */
+function full_mailbox_list($filter = '', $header = false, $options = '') {
+  return mailbox_list ($filter, $header, $options, true);
+}

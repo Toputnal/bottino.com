@@ -1,0 +1,12 @@
+<?php
+
+/******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+******************************************************/
+
+$lang = new HordeLocaleLang();
+
+$lang->before_search = 'En esta ventana verás los resultados de la búsqueda LDAP tan pronto como sea posible.';
+
+?>

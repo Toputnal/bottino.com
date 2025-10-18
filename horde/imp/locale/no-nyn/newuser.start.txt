@@ -1,0 +1,42 @@
+<b>Logge inn</b>
+<p align="justify">
+Kvar gang vi skal nytte oss av IMP, må vi først logge inn. For å logge inn treng vi brukarnamn og passord. Brukarnamn og passord skal du ha fått tildelt av systemadminstrator, viss ikkje kan du ikkje logge inn.
+
+</p>
+<p align="justify">
+Tast inn brukarnamn og passord i felta på framsida. Deretter må du velje kva tenar du vil kople til. Dette kan vere kopla ut av systemadminstrator.
+
+</p>
+<p align="justify">
+Etter at du har fylt inn desse felta, klikkar du "Logg inn" knappen for å fortsette. 
+
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Innboks</b>
+<p align="justify">
+Innhaldet i innboksa di vil vist rett etter at du har logga inn. Utlistinga viser innhaldet i hovudet (header) på kvar melding (status, dato sendt, sendar, emne og storleik). Kvar kolonne har ei overskrift. Ved å trykke på overskrifta vil utlistinga bli sortert etter den kolonna.
+
+</p>
+<p>
+For å vise innhaldet i ei melding, klikk på meldinga sin tittel. Du vil deretter kome til meldingsvisingsskjermen.
+
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Meldingsvising</b>
+<p align=justify">
+Meldingsskjermen viser innhaldet i ei valgt melding. Frå her, kan du undersøke vedlegg, svare på meldinga, slette meldinga eller gå vidare til neste melding i innboksa eller mappa.
+
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>Forfattingsvindauget</b>
+<p align="justify">
+Du kan sende epostar på fleire forskjellige måtar. Du kan forfatte ei ny melding eller kanskje svare på ei eksisterande melding. Uavhengig av kva måte du vel, vil du kome til standard forfattingsvindauget.
+
+</p>
+<p align="justify">
+Forfattingsvindauget gjer at du kan sette, mellom anna, mottakaren på meldinga, emnet på meldinga, og innhaldet i meldinga. Berre Til: er påkrevd, men Emne: er sterkt tilrådd å fylle ut. Meldingsteksta fyller du ut i det store tekstfeltet nede i vindauget. Etter at du er ferdig å skrive ein epost, kan du sende den ved å velje "send meldinga", eventuelt etter å køyrt stavekontroll på meldinga.
+
+</p>

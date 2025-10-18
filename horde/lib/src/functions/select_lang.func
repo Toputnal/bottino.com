@@ -1,0 +1,20 @@
+function select_lang ($module = '') {
+   global $HTTP_ACCEPT_LANGUAGE, $chuckmIMPlang, $default;
+
+   /* If we have already set a cookie, simply use that */
+   if (isset($chuckmIMPlang) && valid_lang($chuckmIMPlang, $module)) return $chuckmIMPlang;
+
+   /* No browser cookie, try browser-given accepted languages, then default */
+   if (isset($HTTP_ACCEPT_LANGUAGE)) {
+
+       /* The browser does supply a list, return the first valid one */
+       $langs = explode(',', $HTTP_ACCEPT_LANGUAGE);
+       for ($i = 0; $i < count($langs); $i++) {
+	   $langs[$i] = trim($langs[$i]);
+	   if (valid_lang($langs[$i], $module)) return $langs[$i];
+       }
+   }
+   
+   /* No dice auto-detecting, give them the server-default */
+   return $default->language;
+}

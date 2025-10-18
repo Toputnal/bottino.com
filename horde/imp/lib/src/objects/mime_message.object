@@ -1,0 +1,91 @@
+class mime_message {
+   
+   var $separator;
+   var $_init;
+   
+   var $end_parts;
+   var $begin_parts;
+   var $middle_parts;
+   
+   function mime_message () {
+      $this->begin_parts = array();
+      $this->middle_parts = array();
+      $this->end_parts = array();
+      $this->_init = false;
+   }
+   
+   function init ($unique_text) {
+      $this->separator = '-MOQ' . (string)date('U') . md5($unique_text);
+      $this->_init = true;
+   }
+   
+   function parts () {
+      return @count($this->begin_parts) + @count($this->middle_parts) + @count($this->end_parts);
+   }    
+   
+   function header () {
+      $hdrs = "MIME-Version: 1.0\n";
+      if ($this->parts() > 1) {
+	 $hdrs .= 'Content-Type: multipart/mixed; boundary="' . $this->separator . "\"\n";
+      } else {
+	 $hdrs .= $this->only_part_header();
+      }
+      return $hdrs;
+   }
+   
+   function _only_part () {
+      if (@count($this->begin_parts) > 0) { return $this->begin_parts[0]; }
+      if (@count($this->middle_parts) > 0) { return $this->middle_parts[0]; }
+      if (@count($this->end_parts) > 0) { return $this->end_parts[0]; }
+   }
+   
+   function only_part_body () { $part = $this->_only_part(); return $part->contents; }
+   function only_part_header () { $part = $this->_only_part(); return $part->header(); }
+   
+   function add_begin_part ($part) { $this->begin_parts[] = $part; }
+   function add_middle_part ($part) { $this->middle_parts[] = $part; }
+   function add_end_part ($part) { $this->end_parts[] = $part; }
+   
+   function generate () {
+      $c_begin = @count($this->begin_parts);
+      $c_middle = @count($this->middle_parts);
+      $c_end = @count($this->end_parts);
+      $message = '';
+      
+      if ($c_begin+$c_middle+$c_end == 1) {
+	 /* There is only one part, no need to make a multi-part message */
+	 $message = $this->only_part_body();
+      } else {
+	 /* Output the multipart stuff.. */
+	 $message = "This message is in MIME format.\n";
+	 
+	 for ($i=0; $i<$c_begin; $i++) {
+	    $part = $this->begin_parts[$i];
+	    $message .= "\n--$this->separator\n";
+	    $message .= $part->header();
+	    $message .= "\n";
+	    $message .= $part->contents;
+	 }
+	 
+	 for ($i=0; $i<$c_middle; $i++) {
+	    $part = $this->middle_parts[$i];
+	    $message .= "\n--$this->separator\n";
+	    $message .= $part->header();
+	    $message .= "\n";
+	    $message .= $part->contents;
+	 }
+	 
+	 for ($i=0; $i<$c_end; $i++) {
+	    $part = $this->end_parts[$i];
+	    $message .= "\n--$this->separator\n";
+	    $message .= $part->header();
+	    $message .= "\n";
+	    $message .= $part->contents;
+	 }
+	 
+	 $message .= "\n--$this->separator--\n";
+      }
+      return $message;
+   }
+   
+} // class mime_message

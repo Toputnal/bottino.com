@@ -1,0 +1,21 @@
+function imp_get_addresses ($user, $server) {
+   global $default;
+   
+   $result = '';
+   
+   /* post: returns a 2d array of addresses where each
+    * element is an array in which element 0 is the address,
+    * element 1 is the nickname, and element 2 is the fullname.
+    * it returns false on failure.
+    */
+   
+   if (!enterOracle(&$conn, &$cursor, "SELECT address, nickname, fullname from $default->db_address_table where username='$user@$server' order by nickname"))
+     return false;
+   
+   for($i = 0; Ora_Fetch($cursor); $i++) {
+     $result[$i] = array(0 => Ora_GetColumn($cursor, 0),
+			 1 => Ora_GetColumn($cursor, 1),
+			 2 => Ora_GetColumn($cursor, 2));
+   }
+   return leaveOracle($conn, $cursor, $result);
+}

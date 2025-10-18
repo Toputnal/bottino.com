@@ -1,0 +1,38 @@
+<!******************************************************
+ Modificado por Noé Lugo Rojas el 12/Mayo/1999.
+ Para soporte de lenguaje español.
+*******************************************************>
+<b>Inicio de sesión</b>
+<p align="justify">
+Todas las sesiones inician con la pantalla de inicio de sesión. Antes de que puedas usar cualquier característica del correo de web, debes conectarte a tu cuenta de usuario IMAP usando el "usuario" y la "contraseña" proporcionados por tu Administrador de Red.
+</p>
+<p align="justify">
+Comienza por escribir tu "usuario" y "contraseña" en los campos apropiados. Tendrás que seleccionar el servidor de correo al que quieras conectarte.
+</p>
+<p align="justify">
+Una vez que hayas llenado esos tres campos, presiona el botón "Entrar".
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>El listado del buzón</b>
+<p align="justify">
+El contenido de tu carpeta Inbox será desplegado inmediatamente después de iniciar sesión. El listado del buzón muestra el contenido de cada cabecera de mensaje (El estado del mensaje, fecha de envio, remitente, asunto, y tamaño). Cada columna tiene una cabecera. Presionando la liga en la cabecera obtendrás el ordenamiento de tus mensajes por columna.
+</p>
+<p>
+Para ver el contenido de un mensaje, presiona la liga del asunto del mensaje. Obtendrás la ventana del mensaje.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>La ventana de mensaje</b>
+<p align=justify">
+La ventana de mensaje despliega el contenido de el mensaje seleccionado. Desde aqui, podrás ver el mensaje adjunto, contestar el mensaje actual, eliminar el mensaje actual, o avanzar al siguiente mensaje en tu actual buzón.
+<hr size="1" width="98%" align="center" noshade>
+</p>
+
+<b>La ventana de mensaje nuevo</b>
+<p align="justify">
+Podrás enviar mensajes en  varias formas. Puedes escoger escribir un nuevo mensaje o contestar un mensaje existente. Cualquier método que elijas, de cualquier forma abrirá la ventana de mensaje nuevo.
+</p>
+<p align="justify">
+La ventana de mensaje nuevo te permitirá colocar, entre otras cosas, la dirección de correo (a quien le enviarás el mensaje), el asunto del mensaje, y el contenido del mensaje. Simplemente llena los campos apropiados en la parte superior de la ventana (solo la dirección de el campo "Para:" es requerida, y el "Asunto" es sugerido) y escribe tu mensaje en el campo más grande de la parte inferior. Una vez que hayas completado tu nuevo mensaje, presiona el botón "Enviar Mensaje" para enviar el mensaje.
+</p>

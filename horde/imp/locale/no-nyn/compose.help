@@ -1,0 +1,46 @@
+<?php
+/*
+compose.help
+
+This is the help for the compose screen.
+
+*/
+$help->add(
+	COMPOSE_HELP_FROM,
+	'Frå: feltet',
+	'I dette feltet står avsendar adressa di.'
+);
+$help->add(
+	COMPOSE_HELP_TO,
+	'Til: feltet',
+	'Dette er adressa til mottakar. Dersom ein skal sende til fleire adressatar, kan ein skilje mellom dei med komma.'
+
+);
+$help->add(
+	COMPOSE_HELP_CC,
+	'Kopi-til: feltet',
+	'Best kjent som Cc: (carbon-copy), blå-kopi. Mottakar som mottek ein kopi av e-posten.'
+);
+$help->add(
+	COMPOSE_HELP_BCC,
+	'Skjult kopi til: feltet',
+	'Mottakarar som mottek ein kopi av e-posten, men som ikkje er oppført som mottakar i e-posten.'
+
+);
+$help->add(
+	COMPOSE_HELP_SUBJECT,
+	'Emne: feltet',
+	'Kva emne e-posten handlar om.'
+);
+$help->add(
+	COMPOSE_HELP_ATTACH,
+	'Vedlegg',
+	'Her kan ein legge ved filer til meldinga. Ein legg til filer frå lokal datamaskin ved å trykke "Browse" og deretter "Vedlegg"'
+
+);
+$help->add(
+	COMPOSE_HELP_OPTIONS,
+	'Meldingsopsjonar',
+	'Ytterligare opsjoner blir spesifisert her.'
+);
+?>

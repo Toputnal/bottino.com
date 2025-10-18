@@ -1,0 +1,36 @@
+<?php
+
+$lang = new HordeLocaleLang();
+
+$lang->alert_no_compose = 'Please note that you can only use the "Insert" function when you are in the Compose Window.';
+
+$lang->no_ldap_server = 'There was no LDAP server specified.';
+$lang->no_ldap_connection = 'Couldn\'t establish connection to LDAP Server.';
+$lang->no_ldap_bind = 'Couldn\'t bind to LDAP server.';
+
+$lang->too_many_results = 'Sorry, too many results.  Please try to narrow the search scope.';
+
+$lang->ldap_add = ' Add ';
+$lang->ldap_clear = ' Clear ';
+$lang->ldap_insert = ' Insert into To: ';
+$lang->ldap_insertcc = ' Insert into Cc: ';
+$lang->ldap_insertbcc = ' Insert into Bcc: ';
+$lang->ldap_insertaddr = ' Insert into Contacts ';
+
+$lang->ldap_no_results = 'No appropriate entries found.';
+
+
+$lang->uid = 'UID';
+$lang->mail = 'E-Mail Address';
+$lang->sn = 'Surname';
+$lang->givenname = 'First Name';
+$lang->ou = 'Organizational Unit';
+$lang->cn = 'Name';
+$lang->begins = 'begins with';
+$lang->contains = 'contains';
+$lang->ends = 'ends with';
+$lang->is_strict = 'is (strict)';
+$lang->is = 'is';
+$lang->sounds = 'sounds like';
+
+?>

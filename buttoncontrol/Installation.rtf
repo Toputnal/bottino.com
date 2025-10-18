@@ -1,0 +1,181 @@
+{\rtf1\ansi\ansicpg1252\uc1 \deff0\deflang1033\deflangfe1033{\fonttbl{\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman;}{\f2\fmodern\fcharset0\fprq1{\*\panose 02070309020205020404}Courier New;}
+{\f3\froman\fcharset2\fprq2{\*\panose 05050102010706020507}Symbol;}{\f16\froman\fcharset238\fprq2 Times New Roman CE;}{\f17\froman\fcharset204\fprq2 Times New Roman Cyr;}{\f19\froman\fcharset161\fprq2 Times New Roman Greek;}
+{\f20\froman\fcharset162\fprq2 Times New Roman Tur;}{\f21\froman\fcharset186\fprq2 Times New Roman Baltic;}{\f28\fmodern\fcharset238\fprq1 Courier New CE;}{\f29\fmodern\fcharset204\fprq1 Courier New Cyr;}{\f31\fmodern\fcharset161\fprq1 Courier New Greek;}
+{\f32\fmodern\fcharset162\fprq1 Courier New Tur;}{\f33\fmodern\fcharset186\fprq1 Courier New Baltic;}}{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;
+\red255\green255\blue0;\red255\green255\blue255;\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0;\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;\red128\green128\blue128;\red192\green192\blue192;}{\stylesheet{
+\nowidctlpar\widctlpar\adjustright \cgrid \snext0 Normal;}{\*\cs10 \additive Default Paragraph Font;}{\s15\qc\nowidctlpar\widctlpar\adjustright \b\cgrid \sbasedon0 \snext15 Title;}{\*\cs16 \additive \ul\cf2 \sbasedon10 Hyperlink;}}{\info
+{\title CuteButtons Installation Instructions}{\author Paul Lutus}{\operator Paul Lutus}{\creatim\yr1997\mo5\dy21\hr21\min58}{\revtim\yr1997\mo5\dy21\hr21\min58}{\version2}{\edmins0}{\nofpages4}{\nofwords934}{\nofchars5325}{\*\company  }{\nofcharsws6539}
+{\vern71}}\margl1440\margr1440 \widowctrl\ftnbj\aenddoc\formshade\viewkind4\viewscale100\pgbrdrhead\pgbrdrfoot \fet0\sectd \linex0\endnhere\sectdefaultcl {\*\pnseclvl1\pnucrm\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl2
+\pnucltr\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl3\pndec\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl4\pnlcltr\pnstart1\pnindent720\pnhang{\pntxta )}}{\*\pnseclvl5\pndec\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl6
+\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl7\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl8\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl9\pnlcrm\pnstart1\pnindent720\pnhang
+{\pntxtb (}{\pntxta )}}\pard\plain \s15\qc\nowidctlpar\widctlpar\adjustright \b\cgrid {\fs32 CuteButtons Installation Instructions
+\par }\pard\plain \nowidctlpar\widctlpar\adjustright \cgrid {
+\par }\pard \qc\nowidctlpar\widctlpar\adjustright {CuteButtons is }{{\field{\*\fldinst SYMBOL 211 \\f "Symbol" \\s 12}{\fldrslt\f3\fs24}}}{ Copyright 1997, P. Lutus.
+\par 
+\par CuteButtons is CareWare. Please see http://www.arachnoid.com/careware.
+\par }\pard \nowidctlpar\widctlpar\adjustright {
+\par The CuteButtons Java applet creates a row of buttons for site navigation. When the visitor passes his
+ mouse cursor over the buttons, they change color and appearance. When a button is clicked, the applet moves to the selected page and the selected button changes color. See }{\field{\*\fldinst { HYPERLINK http://www.arachnoid.com }{{\*\datafield 
+00d0c9ea79f9bace118c8200aa004ba90b02000000170000001900000068007400740070003a002f002f007700770077002e00610072006100630068006e006f00690064002e0063006f006d000000e0c9ea79f9bace118c8200aa004ba90b3400000068007400740070003a002f002f007700770077002e00610072006100
+630068006e006f00690064002e0063006f006d002f000000}}}{\fldrslt {\cs16\ul\cf2 http://www.arachnoid.com}}}{ for an example of the buttons in a typical setting.
+\par 
+\par CuteButtons relies on both frames and Java for its effects \endash  a browser must support both for the applet to work as intended.
+\par 
+\par Here is a typical setup sequence for CuteButtons:
+\par 
+\par 1. }{\b Create a directory for the CuteButtons applet class files and the site index page}{. Let\rquote s say for this example that we have called this directory \ldblquote buttoncontrol.\rdblquote 
+\par 
+\par In this download package you will find the following files:
+\par 
+\par installation.rtf
+\par installation.txt
+\par button.class
+\par mybutton.class
+\par 
+\par The first two files are different versions of the file you are now reading. The other two files are the required class files for the Cute Buttons applet. }{\b Place the two class files in the \ldblquote buttoncontrol\rdblquote  directory you created}{.
+
+\par 
+\par 2. }{\b Create a frames-aware HTML page}{ containing code that looks more or less like this (this is not a complete page):
+\par 
+\par }{\f2\fs20\cgrid0 <FRAMESET ROWS="40,*" frameborder="0" framespacing="0" border="0">
+\par 
+\par <FRAME SRC="buttoncontrol/siteindex.html" NAME="windex"  NORESIZE scrolling="no" marginwidth="0" marginheight="5" frameborder="0" framespacing="0">
+\par 
+\par <FRAME SRC="frontpage.html" NAME="wmain" NORESIZE scrolling="auto" frameborder="0" framespacing="0">
+\par 
+\par <NOFRAMES>
+\par 
+\par <BODY BACKGROUND="" BGCOLOR="#ffffff" TEXT="#000000" LINK="#0000ff" VLINK="#800080" ALINK="#ff0000">
+\par 
+\par <Center>
+\par <Table border=1 width=80% align=Center Colspec="L20 " cellpadding=20 bgcolor="#ffffc0">
+\par <Tr><Td align=center><FONT COLOR=#0000ff>Your browser does not support frames. Tsk, tsk. You will be automatically moved to the non-frames version of my front page in five seconds. But I strongly recommend that you update your browser.
+\par </FONT>
+\par </Td></Tr>
+\par </Table>
+\par 
+\par <meta http-equiv="refresh" content="5; url=frontpage.html">
+\par 
+\par </Center>
+\par </BODY>
+\par 
+\par </NOFRAMES>
+\par 
+\par </FRAMESET>
+\par }{
+\par This code block sets up a frame window at the top of the page for the CuteButtons applet, places the site\rquote s main page in the center of the display, and provides for the possibility that the visitor\rquote s browser doesn\rquote 
+t support frames. It also names the two frame windows \ldblquote windex\rdblquote  and \ldblquote wmain\rdblquote  for future reference.
+\par 
+\par 3. }{\b The above-referenced \ldblquote buttoncontrol/siteindex.html\rdblquote  page contains this code}{ (this is not a complete page):
+\par 
+\par }{\f2\fs20\cgrid0 <BODY BGCOLOR="#000000" TEXT="#000000" LINK="#0000ff" VLINK="#800080" ALINK="#ff0000">
+\par 
+\par <CENTER>
+\par 
+\par <applet
+\par     code=buttons.class
+\par     name=buttons
+\par     width=640
+\par     height=25 >
+\par \tab <param name="b1" value="Top|../frontpage.html|The main www.arachnoid.com page">
+\par \tab <param name="b2" value="Articles|../idx_articles.html|Books, articles, slides, graphic images">
+\par \tab <param name="b3" value="Applications|../idx_applications.html|Online, interactive Java/JavaScript applications">
+\par 
+\par \tab <param name="b4" value="Programming|../idx_programming.html|Programming resources inc. Arachnophilia">
+\par 
+\par \tab <param name="b5" value="Math etc.|../idx_math_etc.html|Math articles, jokes, interesting Web sites">
+\par 
+\par \tab <param name="b6" value="Members|../idx_members.html| Member home pages plus more resources">
+\par 
+\par \tab <param name="b7" value="Feedback|../lutusp/sign_in.htm|Guest book, E-mail">
+\par 
+\par \tab <param name="targetwindow" value="wmain">
+\par \tab <param name="bgcolor" value="#000000">
+\par 
+\par 
+\par <A HREF="../frontpage.html" target="wmain">Top</A> |
+\par <A HREF="../idx_articles.html" target="wmain">Articles</A> |
+\par  <A HREF="../idx_applications.html"  target="wmain">Applications</A> |
+\par  <A HREF="../idx_programming.html"  target="wmain">Programming</A> |
+\par  <A HREF="../idx_math_etc.html"  target="wmain">Math etc.</A> |
+\par  <A HREF="../idx_members.html"  target="wmain">Members</A> |
+\par  <A HREF="../lutusp/sign_in.htm"  target="wmain">Feedback</A><p>
+\par 
+\par </applet>
+\par 
+\par </CENTER>
+\par 
+\par </BODY>
+\par }{
+\par This code block launches the applet if the visitor\rquote s browser supports Java
+, and provides a conventional list of links if the browser does not. In keeping with normal frames coding, all the links and the applet itself are pointed to the main target window \ldblquote wmain.\rdblquote 
+\par 
+\par The \ldblquote targetwindow\rdblquote  parameter show above is required to direct the page changes to the correct window. The \ldblquote bgcolor\rdblquote  parameter sets the background color for the entire applet.
+\par 
+\par Each button is defined in this way:
+\par 
+\par }{\f2\fs20\cgrid0 <param name="b1" value="Top|frontpage.html|The main www.arachnoid.com page">}{
+\par 
+\par The name of the definition must be the lowercase letter \ldblquote b\rdblquote  followed by a digit, as shown in the code example above. In the value field, vertical bars \lquote |\rquote  separate
+ the button label, the target URL and the status line message.
+\par 
+\par Here are some examples of definitions:
+\par 
+\par }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 \clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx2286\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx4680\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr
+\brdrs\brdrw10 \cltxlrtb \cellx7074\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx9468\pard \nowidctlpar\widctlpar\intbl\adjustright {\b Button Index\cell Button Label\cell Target URL
+\cell Status Line Message\cell }\pard \nowidctlpar\widctlpar\intbl\adjustright {\b \row }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 
+\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx2286\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx4680\clvertalt
+\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx7074\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx9468\pard 
+\nowidctlpar\widctlpar\intbl\adjustright {B1\cell Top\cell frontpage.html\cell The main page\cell }\pard \nowidctlpar\widctlpar\intbl\adjustright {\row }\pard \nowidctlpar\widctlpar\intbl\adjustright {B2\cell Articles\cell idx_articles.html\cell 
+Some articles and books\cell }\pard \nowidctlpar\widctlpar\intbl\adjustright {\row }\trowd \trgaph108\trleft-108\trbrdrt\brdrs\brdrw10 \trbrdrl\brdrs\brdrw10 \trbrdrb\brdrs\brdrw10 \trbrdrr\brdrs\brdrw10 \trbrdrh\brdrs\brdrw10 \trbrdrv\brdrs\brdrw10 
+\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx2286\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx4680\clvertalt
+\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx7074\clvertalt\clbrdrt\brdrs\brdrw10 \clbrdrl\brdrs\brdrw10 \clbrdrb\brdrs\brdrw10 \clbrdrr\brdrs\brdrw10 \cltxlrtb \cellx9468\pard 
+\nowidctlpar\widctlpar\intbl\adjustright {B3\cell Applications\cell idx_applications.html\cell Online applications\cell }\pard \nowidctlpar\widctlpar\intbl\adjustright {\row }\pard \nowidctlpar\widctlpar\adjustright {
+\par The button label is the text that appears on the button itself. The target URL is the address of the target for this button. The status line message appears on the browser status line when the mouse cursor is over the button.
+\par 
+\par }{\b 4. Font Face and Size
+\par }{
+\par There are optional specifications for font face and size:
+\par 
+\par }{\f2\fs20\cgrid0 <param name="fontface" value="Helvetica">
+\par <param name="fontsize" value="14">}{
+\par 
+\par The value for \ldblquote fontface\rdblquote  must be one of the following list, and case must be preserved:
+\par 
+\par Dialog
+\par Helvetica
+\par TimesRoman
+\par Courier
+\par DialogInput
+\par ZapfDingbats
+\par 
+\par The default values in CuteButtons are Helvetica and 14 point. If you change the size of the font, each button changes size automatically in response, and you may have to adjust the size of the applet, and the size of the frame window, to compens
+ate for this.
+\par 
+\par }{\b 5. Controlling button color
+\par }{
+\par All the button colors can be customized.
+\par 
+\par The following button states are defined:
+\par \tab 
+\par \tab n = 1 mouse not over
+\par \tab n = 2 mouse over
+\par \tab n = 3 activated
+\par \tab n = 4 activated in the past
+\par \tab 
+\par The following button state color specifications are defined:
+\par \tab 
+\par \tab bc(1-4) background color for state (n)
+\par \tab fc(1-4) foreground (oval) color for state (n)\tab 
+\par \tab tc(1-4) text color for state (n)
+\par 
+\par This example --
+\par 
+\par }\pard \fi720\nowidctlpar\widctlpar\adjustright {\f2\fs20\cgrid0 <param name="fc3" value="#00ff00}{\f2\fs20\cgrid0 ">}{
+\par }\pard \nowidctlpar\widctlpar\adjustright {
+\par -- makes the foreground color for an activated button green.
+\par 
+\par Experiment with these values.
+\par 
+\par }}

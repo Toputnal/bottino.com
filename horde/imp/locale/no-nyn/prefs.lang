@@ -1,0 +1,20 @@
+<?php
+
+$lang = new HordeLocaleLang();
+require('./config/lang.php3');
+
+$lang->signature_error = '<tr><th>Ein feil oppstod ; signaturen vart ikkje oppdatert.</th></tr>';
+$lang->language_error = '<tr><th>Ein feil oppstod ; valg av språk vart ikkje oppdatert.</th></tr>';
+$lang->from_error = '<tr><th>Ein feil oppstod ; Avsendar feltet vart ikkje oppdatert.</th></tr>';
+$lang->fullname_error = '<tr><th>Ein feil oppstod ; Namnet ditt vart ikkje oppdatert.</th></tr>';
+
+$lang->save_button = ' Lagre innstillingane ';
+
+$lang->edit_from = 'Rediger avsendar adressa di';
+$lang->edit_fullname = 'Endre ditt fulle namn';
+$lang->edit_lang = 'Velg språk';
+$lang->edit_sig = 'Rediger signaturen din';
+
+$lang->prefs_title = 'IMP innstillingar';
+
+?>
